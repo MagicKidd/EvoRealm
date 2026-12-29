@@ -1,0 +1,1 @@
+{"event":"tour.director","protocol":"tour.decision.v1","logical":1,"backend_calls":1,"model":"synthetic","action":"hold","photo":false,"fallback":"","reject":"","llm_ms":800}

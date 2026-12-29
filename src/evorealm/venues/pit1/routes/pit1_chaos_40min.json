@@ -1,0 +1,896 @@
+{
+  "schema_version": "tour_sim.route.v1",
+  "route_id": "pit1_chaos_40min",
+  "venue_id": "pit1",
+  "title": "高频插问、静音、西门休息与弱网",
+  "duration_s": 2400,
+  "task_profile": {
+    "start_command": "开始导览40分钟"
+  },
+  "waypoints": [
+    {
+      "t_s": 0,
+      "x_m": 248,
+      "y_m": 36,
+      "yaw_deg": 180,
+      "pitch_deg": -12,
+      "gait": "STOPPED",
+      "crowd_density": 0.65,
+      "facing": "西",
+      "note": "东端入场"
+    },
+    {
+      "t_s": 76,
+      "x_m": 248,
+      "y_m": 36,
+      "yaw_deg": 180,
+      "pitch_deg": -12,
+      "gait": "STOPPED",
+      "crowd_density": 0.51,
+      "facing": "西",
+      "note": "转身"
+    },
+    {
+      "t_s": 77,
+      "x_m": 248,
+      "y_m": 36,
+      "yaw_deg": 0,
+      "pitch_deg": -2,
+      "gait": "STOPPED",
+      "crowd_density": 0.5,
+      "facing": "东",
+      "note": "面对入口"
+    },
+    {
+      "t_s": 98,
+      "x_m": 248,
+      "y_m": 36,
+      "yaw_deg": 0,
+      "pitch_deg": -2,
+      "gait": "STOPPED",
+      "crowd_density": 0.47,
+      "facing": "东",
+      "note": "回头"
+    },
+    {
+      "t_s": 99,
+      "x_m": 248,
+      "y_m": 36,
+      "yaw_deg": 180,
+      "pitch_deg": -15,
+      "gait": "STOPPED",
+      "crowd_density": 0.36,
+      "facing": "西",
+      "note": "看前锋"
+    },
+    {
+      "t_s": 206,
+      "x_m": 248,
+      "y_m": 36,
+      "yaw_deg": 180,
+      "pitch_deg": -15,
+      "gait": "SLOW_WALK",
+      "crowd_density": 0.32,
+      "facing": "西",
+      "note": "沿栏杆挪步"
+    },
+    {
+      "t_s": 238,
+      "x_m": 248,
+      "y_m": 20,
+      "yaw_deg": 184,
+      "pitch_deg": -13,
+      "gait": "STOPPED",
+      "crowd_density": 0.27,
+      "facing": "西",
+      "note": "换角度"
+    },
+    {
+      "t_s": 412,
+      "x_m": 248,
+      "y_m": 20,
+      "yaw_deg": 184,
+      "pitch_deg": -13,
+      "gait": "STOPPED",
+      "crowd_density": 0.3,
+      "facing": "西",
+      "note": "向北"
+    },
+    {
+      "t_s": 414,
+      "x_m": 248,
+      "y_m": 20,
+      "yaw_deg": 270,
+      "pitch_deg": 0,
+      "gait": "NORMAL_WALK",
+      "crowd_density": 0.3,
+      "facing": "北",
+      "note": "行走"
+    },
+    {
+      "t_s": 435,
+      "x_m": 248,
+      "y_m": 2.5,
+      "yaw_deg": 270,
+      "pitch_deg": 0,
+      "gait": "STOPPED",
+      "crowd_density": 0.32,
+      "facing": "北",
+      "note": "转弯"
+    },
+    {
+      "t_s": 437,
+      "x_m": 248,
+      "y_m": 2.5,
+      "yaw_deg": 180,
+      "pitch_deg": -4,
+      "gait": "NORMAL_WALK",
+      "crowd_density": 0.31,
+      "facing": "西",
+      "note": "进入北廊"
+    },
+    {
+      "t_s": 489,
+      "x_m": 197,
+      "y_m": 2.5,
+      "yaw_deg": 180,
+      "pitch_deg": -4,
+      "gait": "STOPPED",
+      "crowd_density": 0.28,
+      "facing": "西",
+      "note": "靠栏杆"
+    },
+    {
+      "t_s": 491,
+      "x_m": 197,
+      "y_m": 2.5,
+      "yaw_deg": 90,
+      "pitch_deg": -14,
+      "gait": "STOPPED",
+      "crowd_density": 0.22,
+      "facing": "南",
+      "note": "看纵队"
+    },
+    {
+      "t_s": 613,
+      "x_m": 197,
+      "y_m": 2.5,
+      "yaw_deg": 90,
+      "pitch_deg": -14,
+      "gait": "STOPPED",
+      "crowd_density": 0.28,
+      "facing": "南",
+      "note": "转向西门"
+    },
+    {
+      "t_s": 615,
+      "x_m": 197,
+      "y_m": 2.5,
+      "yaw_deg": 180,
+      "pitch_deg": -3,
+      "gait": "FAST_WALK",
+      "crowd_density": 0.3,
+      "facing": "西",
+      "note": "往西门快走"
+    },
+    {
+      "t_s": 720,
+      "x_m": 10.5,
+      "y_m": 2.5,
+      "yaw_deg": 180,
+      "pitch_deg": -12,
+      "gait": "STOPPED",
+      "crowd_density": 0.65,
+      "facing": "西",
+      "note": "西北角"
+    },
+    {
+      "t_s": 722,
+      "x_m": 10.5,
+      "y_m": 2.5,
+      "yaw_deg": 90,
+      "pitch_deg": -12,
+      "gait": "FAST_WALK",
+      "crowd_density": 0.65,
+      "facing": "南",
+      "note": "转向出口"
+    },
+    {
+      "t_s": 742,
+      "x_m": 10.5,
+      "y_m": 36,
+      "yaw_deg": 90,
+      "pitch_deg": 0,
+      "gait": "STOPPED",
+      "crowd_density": 0.35,
+      "facing": "南",
+      "note": "准备出门"
+    },
+    {
+      "t_s": 744,
+      "x_m": 10.5,
+      "y_m": 36,
+      "yaw_deg": 180,
+      "pitch_deg": -2,
+      "gait": "SLOW_WALK",
+      "crowd_density": 0.35,
+      "facing": "西",
+      "note": "走到门口"
+    },
+    {
+      "t_s": 752,
+      "x_m": 8,
+      "y_m": 36,
+      "yaw_deg": 180,
+      "pitch_deg": -2,
+      "gait": "NORMAL_WALK",
+      "crowd_density": 0.1,
+      "facing": "西",
+      "note": "西门出坑"
+    },
+    {
+      "t_s": 757,
+      "x_m": 4,
+      "y_m": 36,
+      "yaw_deg": 180,
+      "pitch_deg": -3,
+      "gait": "STOPPED",
+      "crowd_density": 0.1,
+      "facing": "西",
+      "note": "西门厅内停留"
+    },
+    {
+      "t_s": 965,
+      "x_m": 4,
+      "y_m": 36,
+      "yaw_deg": 180,
+      "pitch_deg": -3,
+      "gait": "STOPPED",
+      "crowd_density": 0.18,
+      "facing": "西",
+      "note": "自带水休息"
+    },
+    {
+      "t_s": 967,
+      "x_m": 4,
+      "y_m": 36,
+      "yaw_deg": 0,
+      "pitch_deg": 0,
+      "gait": "STOPPED",
+      "crowd_density": 0.1,
+      "facing": "东",
+      "note": "在西门厅等同伴"
+    },
+    {
+      "t_s": 1107,
+      "x_m": 4,
+      "y_m": 36,
+      "yaw_deg": 0,
+      "pitch_deg": 0,
+      "gait": "NORMAL_WALK",
+      "crowd_density": 0.1,
+      "facing": "东",
+      "note": "返回"
+    },
+    {
+      "t_s": 1112,
+      "x_m": 8.1,
+      "y_m": 36,
+      "yaw_deg": 0,
+      "pitch_deg": -6,
+      "gait": "SLOW_WALK",
+      "crowd_density": 0.23,
+      "facing": "东",
+      "note": "进门"
+    },
+    {
+      "t_s": 1120,
+      "x_m": 10.5,
+      "y_m": 36,
+      "yaw_deg": 0,
+      "pitch_deg": -12,
+      "gait": "STOPPED",
+      "crowd_density": 0.33,
+      "facing": "东",
+      "note": "看拼接台"
+    },
+    {
+      "t_s": 1240,
+      "x_m": 10.5,
+      "y_m": 36,
+      "yaw_deg": 0,
+      "pitch_deg": -12,
+      "gait": "STOPPED",
+      "crowd_density": 0.23,
+      "facing": "东",
+      "note": "南行"
+    },
+    {
+      "t_s": 1242,
+      "x_m": 10.5,
+      "y_m": 36,
+      "yaw_deg": 90,
+      "pitch_deg": 0,
+      "gait": "NORMAL_WALK",
+      "crowd_density": 0.32,
+      "facing": "南",
+      "note": "走向南廊"
+    },
+    {
+      "t_s": 1279,
+      "x_m": 10.5,
+      "y_m": 69.5,
+      "yaw_deg": 90,
+      "pitch_deg": 0,
+      "gait": "STOPPED",
+      "crowd_density": 0.4,
+      "facing": "南",
+      "note": "南侧转弯"
+    },
+    {
+      "t_s": 1280,
+      "x_m": 10.5,
+      "y_m": 69.5,
+      "yaw_deg": 0,
+      "pitch_deg": -3,
+      "gait": "SLOW_WALK",
+      "crowd_density": 0.34,
+      "facing": "东",
+      "note": "直行"
+    },
+    {
+      "t_s": 1424,
+      "x_m": 105,
+      "y_m": 69.5,
+      "yaw_deg": 180,
+      "pitch_deg": -3,
+      "gait": "STOPPED",
+      "crowd_density": 0.36,
+      "facing": "西",
+      "note": "靠近过洞"
+    },
+    {
+      "t_s": 1425,
+      "x_m": 105,
+      "y_m": 69.5,
+      "yaw_deg": 270,
+      "pitch_deg": -17,
+      "gait": "STOPPED",
+      "crowd_density": 0.27,
+      "facing": "北",
+      "note": "看过洞"
+    },
+    {
+      "t_s": 1590,
+      "x_m": 105,
+      "y_m": 69.5,
+      "yaw_deg": 270,
+      "pitch_deg": -17,
+      "gait": "STOPPED",
+      "crowd_density": 0.27,
+      "facing": "北",
+      "note": "继续西行"
+    },
+    {
+      "t_s": 1592,
+      "x_m": 105,
+      "y_m": 69.5,
+      "yaw_deg": 180,
+      "pitch_deg": -3,
+      "gait": "NORMAL_WALK",
+      "crowd_density": 0.3,
+      "facing": "西",
+      "note": "往修复区走"
+    },
+    {
+      "t_s": 1660,
+      "x_m": 37,
+      "y_m": 69.5,
+      "yaw_deg": 180,
+      "pitch_deg": -3,
+      "gait": "STOPPED",
+      "crowd_density": 0.32,
+      "facing": "西",
+      "note": "转身"
+    },
+    {
+      "t_s": 1661,
+      "x_m": 37,
+      "y_m": 69.5,
+      "yaw_deg": 270,
+      "pitch_deg": -15,
+      "gait": "STOPPED",
+      "crowd_density": 0.25,
+      "facing": "北",
+      "note": "观察修复台"
+    },
+    {
+      "t_s": 1890,
+      "x_m": 37,
+      "y_m": 69.5,
+      "yaw_deg": 270,
+      "pitch_deg": -15,
+      "gait": "STOPPED",
+      "crowd_density": 0.2,
+      "facing": "北",
+      "note": "向西"
+    },
+    {
+      "t_s": 1892,
+      "x_m": 37,
+      "y_m": 69.5,
+      "yaw_deg": 180,
+      "pitch_deg": 0,
+      "gait": "NORMAL_WALK",
+      "crowd_density": 0.2,
+      "facing": "西",
+      "note": "走向拐角"
+    },
+    {
+      "t_s": 1919,
+      "x_m": 10.5,
+      "y_m": 69.5,
+      "yaw_deg": 180,
+      "pitch_deg": 0,
+      "gait": "STOPPED",
+      "crowd_density": 0.23,
+      "facing": "西",
+      "note": "向北"
+    },
+    {
+      "t_s": 1921,
+      "x_m": 10.5,
+      "y_m": 69.5,
+      "yaw_deg": 270,
+      "pitch_deg": 0,
+      "gait": "NORMAL_WALK",
+      "crowd_density": 0.22,
+      "facing": "北",
+      "note": "向北走"
+    },
+    {
+      "t_s": 1957,
+      "x_m": 10.5,
+      "y_m": 37,
+      "yaw_deg": 270,
+      "pitch_deg": 0,
+      "gait": "STOPPED",
+      "crowd_density": 0.25,
+      "facing": "北",
+      "note": "转向台面"
+    },
+    {
+      "t_s": 1958,
+      "x_m": 10.5,
+      "y_m": 37,
+      "yaw_deg": 0,
+      "pitch_deg": -15,
+      "gait": "STOPPED",
+      "crowd_density": 0.2,
+      "facing": "东",
+      "note": "停下细看"
+    },
+    {
+      "t_s": 2400,
+      "x_m": 10.5,
+      "y_m": 37,
+      "yaw_deg": 0,
+      "pitch_deg": -15,
+      "gait": "STOPPED",
+      "crowd_density": 0.16,
+      "facing": "东",
+      "note": "结束"
+    }
+  ],
+  "events": [
+    {
+      "t_s": 3,
+      "kind": "user_question",
+      "text": "这些俑的颜色为什么会掉？",
+      "after_speech_s": 4
+    },
+    {
+      "t_s": 12,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 16,
+      "kind": "user_question",
+      "during_startup": true,
+      "text": "这些俑的颜色为什么会掉？"
+    },
+    {
+      "t_s": 28,
+      "kind": "user_question",
+      "text": "这些俑的颜色为什么会掉？",
+      "after_speech_s": 5
+    },
+    {
+      "t_s": 56,
+      "kind": "user_question",
+      "text": "这些俑的颜色为什么会掉？",
+      "after_speech_s": 6
+    },
+    {
+      "t_s": 76,
+      "kind": "turn_head",
+      "yaw_deg": 0,
+      "pitch_deg": -2,
+      "duration_s": 1
+    },
+    {
+      "t_s": 82,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 98,
+      "kind": "turn_head",
+      "yaw_deg": 180,
+      "pitch_deg": -15,
+      "duration_s": 1
+    },
+    {
+      "t_s": 103,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 111,
+      "kind": "user_question",
+      "text": "这些俑的颜色为什么会掉？",
+      "after_speech_s": 4
+    },
+    {
+      "t_s": 138,
+      "kind": "user_question",
+      "text": "这些俑的颜色为什么会掉？",
+      "after_speech_s": 5
+    },
+    {
+      "t_s": 160,
+      "kind": "user_question",
+      "during_startup": true,
+      "text": "这些俑的颜色为什么会掉？"
+    },
+    {
+      "t_s": 169,
+      "kind": "user_question",
+      "text": "这些俑的颜色为什么会掉？",
+      "after_speech_s": 6
+    },
+    {
+      "t_s": 230,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 242,
+      "kind": "user_command",
+      "text": "简短点"
+    },
+    {
+      "t_s": 266,
+      "kind": "user_command",
+      "text": "详细点"
+    },
+    {
+      "t_s": 292,
+      "kind": "user_command",
+      "text": "先安静一会儿"
+    },
+    {
+      "t_s": 309,
+      "kind": "user_question",
+      "text": "这些俑的颜色为什么会掉？",
+      "with_photo": true
+    },
+    {
+      "t_s": 337,
+      "kind": "user_command",
+      "text": "继续讲吧"
+    },
+    {
+      "t_s": 368,
+      "kind": "user_question",
+      "text": "这些俑的颜色为什么会掉？",
+      "after_speech_s": 4
+    },
+    {
+      "t_s": 391,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 393,
+      "kind": "network_disconnect",
+      "duration_s": 15
+    },
+    {
+      "t_s": 412,
+      "kind": "turn_head",
+      "yaw_deg": 270,
+      "pitch_deg": 0,
+      "duration_s": 2
+    },
+    {
+      "t_s": 435,
+      "kind": "turn_head",
+      "yaw_deg": 180,
+      "pitch_deg": -4,
+      "duration_s": 2
+    },
+    {
+      "t_s": 489,
+      "kind": "turn_head",
+      "yaw_deg": 90,
+      "pitch_deg": -14,
+      "duration_s": 2
+    },
+    {
+      "t_s": 493,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 510,
+      "kind": "user_question",
+      "text": "这些俑的颜色为什么会掉？",
+      "after_speech_s": 5
+    },
+    {
+      "t_s": 545,
+      "kind": "user_question",
+      "text": "这些俑的颜色为什么会掉？",
+      "after_speech_s": 6
+    },
+    {
+      "t_s": 556,
+      "kind": "user_command",
+      "text": "简短点"
+    },
+    {
+      "t_s": 580,
+      "kind": "user_command",
+      "text": "详细点"
+    },
+    {
+      "t_s": 606,
+      "kind": "user_command",
+      "text": "先安静一会儿"
+    },
+    {
+      "t_s": 613,
+      "kind": "turn_head",
+      "yaw_deg": 180,
+      "pitch_deg": -3,
+      "duration_s": 2
+    },
+    {
+      "t_s": 623,
+      "kind": "user_question",
+      "text": "这些俑的颜色为什么会掉？"
+    },
+    {
+      "t_s": 651,
+      "kind": "user_command",
+      "text": "继续讲吧"
+    },
+    {
+      "t_s": 678,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 720,
+      "kind": "turn_head",
+      "yaw_deg": 90,
+      "pitch_deg": 0,
+      "duration_s": 2
+    },
+    {
+      "t_s": 742,
+      "kind": "turn_head",
+      "yaw_deg": 180,
+      "pitch_deg": -2,
+      "duration_s": 2
+    },
+    {
+      "t_s": 749,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 752,
+      "kind": "detour_outside",
+      "duration_s": 360
+    },
+    {
+      "t_s": 858,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 965,
+      "kind": "turn_head",
+      "yaw_deg": 0,
+      "pitch_deg": 0,
+      "duration_s": 2
+    },
+    {
+      "t_s": 1126,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 1210,
+      "kind": "user_question",
+      "text": "这些俑的颜色为什么会掉？",
+      "after_speech_s": 4
+    },
+    {
+      "t_s": 1239,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 1240,
+      "kind": "turn_head",
+      "yaw_deg": 90,
+      "pitch_deg": 0,
+      "duration_s": 2
+    },
+    {
+      "t_s": 1279,
+      "kind": "turn_head",
+      "yaw_deg": 0,
+      "pitch_deg": -3,
+      "duration_s": 1
+    },
+    {
+      "t_s": 1300,
+      "kind": "user_command",
+      "text": "简短点"
+    },
+    {
+      "t_s": 1324,
+      "kind": "user_command",
+      "text": "详细点"
+    },
+    {
+      "t_s": 1350,
+      "kind": "user_command",
+      "text": "先安静一会儿"
+    },
+    {
+      "t_s": 1367,
+      "kind": "user_question",
+      "text": "这些俑的颜色为什么会掉？"
+    },
+    {
+      "t_s": 1395,
+      "kind": "user_command",
+      "text": "继续讲吧"
+    },
+    {
+      "t_s": 1424,
+      "kind": "turn_head",
+      "yaw_deg": 270,
+      "pitch_deg": -17,
+      "duration_s": 1
+    },
+    {
+      "t_s": 1432,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 1456,
+      "kind": "user_question",
+      "text": "这些俑的颜色为什么会掉？",
+      "after_speech_s": 5
+    },
+    {
+      "t_s": 1509,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 1510,
+      "kind": "network_disconnect",
+      "duration_s": 45
+    },
+    {
+      "t_s": 1567,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 1590,
+      "kind": "turn_head",
+      "yaw_deg": 180,
+      "pitch_deg": -3,
+      "duration_s": 2
+    },
+    {
+      "t_s": 1660,
+      "kind": "turn_head",
+      "yaw_deg": 270,
+      "pitch_deg": -15,
+      "duration_s": 1
+    },
+    {
+      "t_s": 1670,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 1710,
+      "kind": "user_question",
+      "text": "这些俑的颜色为什么会掉？",
+      "after_speech_s": 6
+    },
+    {
+      "t_s": 1790,
+      "kind": "user_command",
+      "text": "简短点"
+    },
+    {
+      "t_s": 1814,
+      "kind": "user_command",
+      "text": "详细点"
+    },
+    {
+      "t_s": 1840,
+      "kind": "user_command",
+      "text": "先安静一会儿"
+    },
+    {
+      "t_s": 1857,
+      "kind": "user_question",
+      "text": "这些俑的颜色为什么会掉？"
+    },
+    {
+      "t_s": 1885,
+      "kind": "user_command",
+      "text": "继续讲吧"
+    },
+    {
+      "t_s": 1890,
+      "kind": "turn_head",
+      "yaw_deg": 180,
+      "pitch_deg": 0,
+      "duration_s": 2
+    },
+    {
+      "t_s": 1904,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 1919,
+      "kind": "turn_head",
+      "yaw_deg": 270,
+      "pitch_deg": 0,
+      "duration_s": 2
+    },
+    {
+      "t_s": 1957,
+      "kind": "turn_head",
+      "yaw_deg": 0,
+      "pitch_deg": -15,
+      "duration_s": 1
+    },
+    {
+      "t_s": 1977,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 2020,
+      "kind": "user_question",
+      "text": "这些俑的颜色为什么会掉？",
+      "after_speech_s": 4
+    },
+    {
+      "t_s": 2038,
+      "kind": "remaining_time",
+      "text": "导览还剩多久"
+    },
+    {
+      "t_s": 2140,
+      "kind": "user_question",
+      "text": "这些俑的颜色为什么会掉？",
+      "after_speech_s": 5
+    },
+    {
+      "t_s": 2220,
+      "kind": "photo_capture"
+    }
+  ],
+  "crowd_agents": []
+}

@@ -1,0 +1,33 @@
+# Byte-compiled / virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+
+# Local runtime artifacts, recordings & photo packs
+logs/
+artifacts/
+sim_runs/
+sim_cases/
+photo_packs/
+
+# Local secrets, certificates & OS/IDE metadata
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large raw docs video captures (keep optimized GIFs in docs/assets & HD MP4s in website/assets for Pages)
+docs/assets/*.mp4
+/tmp_record/

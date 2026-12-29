@@ -1,0 +1,178 @@
+{
+  "venue_id": "pit1",
+  "display_name": "兵马俑一号坑",
+  "nodes": [
+    {
+      "zone_id": "east_platform",
+      "display_name": "东端高台",
+      "order": 1,
+      "adjacent": [
+        "north_corridor_front"
+      ],
+      "next": "north_corridor_front",
+      "beacon_ids": [
+        "580"
+      ],
+      "landmark": "横列步兵与纵队交界",
+      "walk_span_m": 45.0,
+      "hall_id": "pit1"
+    },
+    {
+      "zone_id": "north_corridor_front",
+      "display_name": "北廊前段",
+      "order": 2,
+      "adjacent": [
+        "east_platform",
+        "north_corridor_mid"
+      ],
+      "next": "north_corridor_mid",
+      "beacon_ids": [],
+      "landmark": "侧面车马与步兵",
+      "hall_id": "pit1"
+    },
+    {
+      "zone_id": "north_corridor_mid",
+      "display_name": "北廊中后段发掘区",
+      "order": 3,
+      "adjacent": [
+        "north_corridor_front",
+        "west_restoration"
+      ],
+      "next": "west_restoration",
+      "beacon_ids": [],
+      "landmark": "裸土探方与土壁",
+      "hall_id": "pit1"
+    },
+    {
+      "zone_id": "west_restoration",
+      "display_name": "西端修复区",
+      "order": 4,
+      "adjacent": [
+        "north_corridor_mid",
+        "south_corridor"
+      ],
+      "next": "south_corridor",
+      "beacon_ids": [],
+      "landmark": "修复台、土方与远景主阵",
+      "hall_id": "pit1"
+    },
+    {
+      "zone_id": "south_corridor",
+      "display_name": "南廊回程与出口",
+      "order": 5,
+      "adjacent": [
+        "west_restoration",
+        "outside"
+      ],
+      "next": "outside",
+      "beacon_ids": [],
+      "landmark": "隔坑回望的队列和南侧步道",
+      "hall_id": "pit1"
+    }
+  ],
+  "outside": {
+    "zone_id": "outside",
+    "display_name": "馆外出口",
+    "beacon_ids": [
+      "585"
+    ]
+  },
+  "forward_order": [
+    "east_platform",
+    "north_corridor_front",
+    "north_corridor_mid",
+    "west_restoration",
+    "south_corridor"
+  ],
+  "current_beacons": {
+    "east_platform": [
+      "580"
+    ],
+    "north_corridor_front": [],
+    "north_corridor_mid": [],
+    "west_restoration": [],
+    "south_corridor": [],
+    "outside": [
+      "585"
+    ]
+  },
+  "dense_future_beacons": {
+    "east_platform": [
+      "580",
+      "581",
+      "582",
+      "583",
+      "584"
+    ],
+    "north_corridor": [
+      "586",
+      "587",
+      "588",
+      "589",
+      "590",
+      "591",
+      "592",
+      "593",
+      "594"
+    ],
+    "west_restoration": [
+      "604",
+      "605",
+      "606",
+      "607",
+      "608",
+      "609",
+      "610"
+    ],
+    "south_corridor": [
+      "595",
+      "596",
+      "597",
+      "598",
+      "599",
+      "600",
+      "601",
+      "602",
+      "603"
+    ],
+    "outside": [
+      "585"
+    ]
+  },
+  "dense_shared_zones": {
+    "north_corridor": [
+      "north_corridor_front",
+      "north_corridor_mid"
+    ]
+  },
+  "position_policy": {
+    "T_hall": 2400,
+    "L_hall": 533.33,
+    "route_polyline": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        -80
+      ],
+      [
+        0,
+        -210
+      ],
+      [
+        -60,
+        -210
+      ],
+      [
+        -60,
+        0
+      ]
+    ],
+    "T_zone": 600
+  },
+  "halls": {
+    "pit1": "兵马俑一号坑"
+  }
+}

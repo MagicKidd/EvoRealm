@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="296" viewBox="0 0 1040 296" fill="none">
+  
+  <defs>
+    <pattern id="grid52" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M 52 0 L 0 0 0 52" fill="none" stroke="#FFFFFF" stroke-opacity="0.038" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="topGlow" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#6BFF4F" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#6BFF4F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#101628"/>
+      <stop offset="100%" stop-color="#0B0F1C"/>
+    </linearGradient>
+    <linearGradient id="greenCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11221D"/>
+      <stop offset="100%" stop-color="#0C1322"/>
+    </linearGradient>
+    <linearGradient id="redCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#21131D"/>
+      <stop offset="100%" stop-color="#0D1220"/>
+    </linearGradient>
+    <linearGradient id="btnGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6BFF4F"/>
+      <stop offset="100%" stop-color="#8EFF75"/>
+    </linearGradient>
+    
+  </defs>
+  <rect x="1" y="1" width="1038" height="294" rx="20" fill="url(#cardBg)" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1038" height="294" rx="20" fill="url(#grid52)"/>
+  <rect x="1" y="1" width="1038" height="294" rx="20" fill="url(#topGlow)"/>
+  
+  <text x="32" y="32" fill="#6BFF4F" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.5" font-weight="800" letter-spacing="1.2">核心重点 03 · 三权分立闭环 · 支持剧本、AI 虚拟人与真人亲自操控角色</text>
+  <text x="32" y="62" fill="#F5F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="20.5" font-weight="800">三、递归自我进化：找茬、盲评、改代码全自动循环，一代更比一代强</text>
+  <text x="32" y="86" fill="#C2CEE6" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.8" font-weight="400">在仿真三维物理世界里，除了跑仿真剧本和靠 AI 驱动虚拟人自动找茬，你也可以随时亲自操作角色走动、转头、拍照与插话打断；</text>
+  <text x="32" y="106" fill="#C2CEE6" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.8" font-weight="400">EvoRealm 把「进场测试方」「盲评裁判」和「改代码的编程 Agent」彻底分开，杜绝自己给自己打分的自我表扬：</text>
+  
+  <g transform="translate(32, 126)">
+    <rect x="0" y="0" width="226" height="104" rx="14" fill="#11211D" stroke="#6BFF4F" stroke-opacity="0.42" stroke-width="1.4"/>
+    <text x="14" y="23" fill="#6BFF4F" font-family='"SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="10.5" font-weight="800">STEP A</text>
+    <text x="14" y="46" fill="#F4F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="14" font-weight="800">当前第 N 代 Agent</text>
+    <text x="14" y="69" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8">剧本测试 / AI 虚拟人找茬</text>
+    <text x="14" y="87" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8">或你亲自操控角色进场实测</text>
+  </g>
+  <text x="269" y="183" text-anchor="middle" fill="#6BFF4F" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="17" font-weight="900">→
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="1.6s" begin="0.0s" repeatCount="indefinite"/>
+  </text>
+  <g transform="translate(280, 126)">
+    <rect x="0" y="0" width="226" height="104" rx="14" fill="#12182B" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.4"/>
+    <text x="14" y="23" fill="#6BFF4F" font-family='"SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="10.5" font-weight="800">STEP B</text>
+    <text x="14" y="46" fill="#F4F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="14" font-weight="800">盲评裁判（不听借口）</text>
+    <text x="14" y="69" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8">抹掉后台日志，只看真实</text>
+    <text x="14" y="87" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8">人类体验打分并定位真因</text>
+  </g>
+  <text x="517" y="183" text-anchor="middle" fill="#6BFF4F" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="17" font-weight="900">→
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="1.6s" begin="0.35s" repeatCount="indefinite"/>
+  </text>
+  <g transform="translate(528, 126)">
+    <rect x="0" y="0" width="226" height="104" rx="14" fill="#12182B" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.4"/>
+    <text x="14" y="23" fill="#6BFF4F" font-family='"SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="10.5" font-weight="800">STEP C</text>
+    <text x="14" y="46" fill="#F4F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="14" font-weight="800">翻车点存为永久考题</text>
+    <text x="14" y="69" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8">把露怯现场锁进考题库</text>
+    <text x="14" y="87" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8">考题越攒越厚不忘老教训</text>
+  </g>
+  <text x="765" y="183" text-anchor="middle" fill="#6BFF4F" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="17" font-weight="900">→
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="1.6s" begin="0.7s" repeatCount="indefinite"/>
+  </text>
+  <g transform="translate(776, 126)">
+    <rect x="0" y="0" width="226" height="104" rx="14" fill="#11211D" stroke="#6BFF4F" stroke-opacity="0.42" stroke-width="1.4"/>
+    <text x="14" y="23" fill="#6BFF4F" font-family='"SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="10.5" font-weight="800">STEP D</text>
+    <text x="14" y="46" fill="#F4F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="14" font-weight="800">自动改码升级 N+1 代</text>
+    <text x="14" y="69" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8">新毛病修好且老考题不丢分</text>
+    <text x="14" y="87" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8">才准升级，改坏自动退回</text>
+  </g>
+  <rect x="32" y="242" width="976" height="36" rx="11" fill="#0F1D1B" stroke="#6BFF4F" stroke-opacity="0.30" stroke-width="1.1"/>
+  <text x="520" y="265" text-anchor="middle" fill="#9CFF87" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.3" font-weight="700">↺ 真正的递归进化闭环：一旦改坏老功能自动回退；通过全部新老考题则晋升为新一代基线，继续向更深处找茬进化。</text>
+
+</svg>

@@ -1,0 +1,3 @@
+{"ms":1000,"direction":"up","frame":{"type":"user.event","payload":{"requestId":"sample","text":"我眼前这条土墙是干什么的？","scene":"intention","captureId":"sample-frame"}}}
+{"ms":1500,"direction":"down","frame":{"type":"presentation.command","messageId":"first","payload":{"requestId":"sample","text":"我看看。","metadata":{"ack_filler":true}}}}
+{"ms":3900,"direction":"down","frame":{"type":"presentation.command","messageId":"second","payload":{"requestId":"sample","text":"你看它把两边的俑分开了。这道隔梁还支撑过顶部的棚木。"}}}

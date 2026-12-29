@@ -1,0 +1,535 @@
+{
+  "version": "sf-gallery-10min-sim-v1",
+  "language": "zh-CN",
+  "deployment_id": "asian-art-sf-simulation",
+  "area_labels": [
+    "asian_art_sf",
+    "旧金山亚洲艺术博物馆"
+  ],
+  "subzone_labels": [
+    "陶器厅",
+    "织物厅",
+    "书画厅"
+  ],
+  "subzone_depths_m": [
+    14,
+    32
+  ],
+  "required_core_nodes": [
+    "轮廓",
+    "纹样",
+    "山水"
+  ],
+  "resume_bridge_text": "接着看展。",
+  "return_bridge_text": "咱们接着看。",
+  "compact_order": [
+    "SF01",
+    "SF02",
+    "SF04",
+    "SF05",
+    "SF07",
+    "SF08",
+    "SF10"
+  ],
+  "review_status": "simulated_pending_review",
+  "source_file": "venue.json",
+  "source_sha256": "53474faddc5e5eb97c4ce7c8d2b7c02b0f54eeeecfc1fee4ef8b6ec172fb0df2",
+  "sources": {
+    "simulation": "venue.json#scene_3d/visual_anchors，虚构展陈，仅供离线仿真，不代表现场馆藏或布局。"
+  },
+  "cards": [
+    {
+      "id": "SF01",
+      "title": "轮廓",
+      "topic": "轮廓",
+      "pool": "A",
+      "visual_dep": "none",
+      "scene_description": "陶器厅的青釉罐展柜",
+      "reference_images": [
+        {
+          "image_id": "SF01-ref",
+          "caption": "青釉罐展柜",
+          "media_ref": "pending_capture/SF01.jpg",
+          "viewpoint_scope": "陶器厅"
+        }
+      ],
+      "node_id": null,
+      "entry_id": null,
+      "tier": "must",
+      "core_node": "轮廓",
+      "arc_stage": "opening",
+      "source_card_id": null,
+      "qa_only": false,
+      "opening_hook": true,
+      "baton_pass_hint": null,
+      "window_start_minute": 0,
+      "last_ten_reserve": false,
+      "preferred_subzone": "陶器厅",
+      "review_status": "simulated_pending_review",
+      "text": "先把展品想成一块剪纸，留意外沿的转折。拿罐子来说，口沿、肩部和底足各占多少，决定了轮廓看起来是挺拔还是敦实。",
+      "first_sentence": "先把展品想成一块剪纸，留意外沿的转折。",
+      "source_refs": [
+        "simulation"
+      ],
+      "required_qualifiers": [],
+      "fact_ids": [
+        "sample-SF01"
+      ],
+      "coverage_anchors": [
+        [
+          "剪纸"
+        ],
+        [
+          "轮廓"
+        ]
+      ],
+      "forbidden_deixis_check": true,
+      "char_count": 48,
+      "closing_finale": false,
+      "short_text": "把展品想成一块剪纸。罐子口沿、肩部和底足各占多少，决定了轮廓看起来挺拔还是敦实。"
+    },
+    {
+      "id": "SF02",
+      "title": "釉色",
+      "topic": "釉色",
+      "pool": "A",
+      "visual_dep": "none",
+      "scene_description": "陶器厅的青釉罐展柜",
+      "reference_images": [
+        {
+          "image_id": "SF02-ref",
+          "caption": "青釉罐展柜",
+          "media_ref": "pending_capture/SF02.jpg",
+          "viewpoint_scope": "陶器厅"
+        }
+      ],
+      "node_id": null,
+      "entry_id": null,
+      "tier": "formal",
+      "core_node": null,
+      "arc_stage": "craft",
+      "source_card_id": null,
+      "qa_only": false,
+      "opening_hook": false,
+      "baton_pass_hint": null,
+      "window_start_minute": 0,
+      "last_ten_reserve": false,
+      "preferred_subzone": "陶器厅",
+      "review_status": "simulated_pending_review",
+      "text": "青釉罐可以从最亮的一小块开始看。把视线从高光慢慢移到罐腹，颜色深浅的变化会让圆润的表面有了层次。",
+      "first_sentence": "青釉罐可以从最亮的一小块开始看。",
+      "source_refs": [
+        "simulation"
+      ],
+      "required_qualifiers": [],
+      "fact_ids": [
+        "sample-SF02"
+      ],
+      "coverage_anchors": [
+        [
+          "罐腹"
+        ],
+        [
+          "高光"
+        ]
+      ],
+      "forbidden_deixis_check": true,
+      "char_count": 45,
+      "closing_finale": false
+    },
+    {
+      "id": "SF03",
+      "title": "口沿",
+      "topic": "口沿",
+      "pool": "B",
+      "visual_dep": "node",
+      "scene_description": "陶器厅的青釉罐展柜",
+      "reference_images": [
+        {
+          "image_id": "SF03-ref",
+          "caption": "青釉罐展柜",
+          "media_ref": "pending_capture/SF03.jpg",
+          "viewpoint_scope": "陶器厅"
+        }
+      ],
+      "node_id": "陶器厅",
+      "entry_id": null,
+      "tier": "formal",
+      "core_node": null,
+      "arc_stage": "structure",
+      "source_card_id": null,
+      "qa_only": false,
+      "opening_hook": false,
+      "baton_pass_hint": null,
+      "window_start_minute": 0,
+      "last_ten_reserve": false,
+      "preferred_subzone": "陶器厅",
+      "review_status": "simulated_pending_review",
+      "text": "在模拟展柜里，青釉罐的口沿是个很好的观察点。试着顺着那一道椭圆形的线条绕一圈，再比较它跟罐身最宽处的比例。",
+      "first_sentence": "在模拟展柜里，青釉罐的口沿是个很好的观察点。",
+      "source_refs": [
+        "simulation"
+      ],
+      "required_qualifiers": [],
+      "fact_ids": [
+        "sample-SF03"
+      ],
+      "coverage_anchors": [
+        [
+          "椭圆"
+        ],
+        [
+          "罐身"
+        ]
+      ],
+      "forbidden_deixis_check": true,
+      "char_count": 49,
+      "closing_finale": false
+    },
+    {
+      "id": "SF04",
+      "title": "纹样",
+      "topic": "纹样",
+      "pool": "A",
+      "visual_dep": "none",
+      "scene_description": "织物厅的织锦展柜",
+      "reference_images": [
+        {
+          "image_id": "SF04-ref",
+          "caption": "织锦展柜",
+          "media_ref": "pending_capture/SF04.jpg",
+          "viewpoint_scope": "织物厅"
+        }
+      ],
+      "node_id": null,
+      "entry_id": null,
+      "tier": "must",
+      "core_node": "纹样",
+      "arc_stage": "formation",
+      "source_card_id": null,
+      "qa_only": false,
+      "opening_hook": false,
+      "baton_pass_hint": null,
+      "window_start_minute": 0,
+      "last_ten_reserve": false,
+      "preferred_subzone": "织物厅",
+      "review_status": "simulated_pending_review",
+      "text": "看织锦时，先挑出一个小纹样，再找它下一次出现的位置。相邻两个纹样间隔多远，方向是否变化，都能帮助我们读出图案的节奏。",
+      "first_sentence": "看织锦时，先挑出一个小纹样，再找它下一次出现的位置。",
+      "source_refs": [
+        "simulation"
+      ],
+      "required_qualifiers": [],
+      "fact_ids": [
+        "sample-SF04"
+      ],
+      "coverage_anchors": [
+        [
+          "间隔"
+        ],
+        [
+          "节奏"
+        ]
+      ],
+      "forbidden_deixis_check": true,
+      "char_count": 52,
+      "closing_finale": false,
+      "short_text": "看织锦时先挑一个小纹样，再找下次出现的位置。相邻纹样的距离和方向，能帮我们读出图案的节奏。"
+    },
+    {
+      "id": "SF05",
+      "title": "颜色",
+      "topic": "颜色",
+      "pool": "A",
+      "visual_dep": "none",
+      "scene_description": "织物厅的织锦展柜",
+      "reference_images": [
+        {
+          "image_id": "SF05-ref",
+          "caption": "织锦展柜",
+          "media_ref": "pending_capture/SF05.jpg",
+          "viewpoint_scope": "织物厅"
+        }
+      ],
+      "node_id": null,
+      "entry_id": null,
+      "tier": "formal",
+      "core_node": null,
+      "arc_stage": "craft",
+      "source_card_id": null,
+      "qa_only": false,
+      "opening_hook": false,
+      "baton_pass_hint": null,
+      "window_start_minute": 0,
+      "last_ten_reserve": false,
+      "preferred_subzone": "织物厅",
+      "review_status": "simulated_pending_review",
+      "text": "把织锦上的颜色分成底色和点缀色，再想象把两种颜色调换过来。原来不起眼的空隙，也许就会连成一条醒目的花带。",
+      "first_sentence": "把织锦上的颜色分成底色和点缀色，再想象把两种颜色调换过来。",
+      "source_refs": [
+        "simulation"
+      ],
+      "required_qualifiers": [],
+      "fact_ids": [
+        "sample-SF05"
+      ],
+      "coverage_anchors": [
+        [
+          "底色"
+        ],
+        [
+          "花带"
+        ]
+      ],
+      "forbidden_deixis_check": true,
+      "char_count": 48,
+      "closing_finale": false
+    },
+    {
+      "id": "SF06",
+      "title": "边饰",
+      "topic": "边饰",
+      "pool": "B",
+      "visual_dep": "node",
+      "scene_description": "织物厅的织锦展柜",
+      "reference_images": [
+        {
+          "image_id": "SF06-ref",
+          "caption": "织锦展柜",
+          "media_ref": "pending_capture/SF06.jpg",
+          "viewpoint_scope": "织物厅"
+        }
+      ],
+      "node_id": "织物厅",
+      "entry_id": null,
+      "tier": "formal",
+      "core_node": null,
+      "arc_stage": "structure",
+      "source_card_id": null,
+      "qa_only": false,
+      "opening_hook": false,
+      "baton_pass_hint": null,
+      "window_start_minute": 0,
+      "last_ten_reserve": false,
+      "preferred_subzone": "织物厅",
+      "review_status": "simulated_pending_review",
+      "text": "模拟织锦展柜里，给布面围上一圈边饰，就像给画装了框。沿着边缘找一找，转角处的小花纹是怎样跟相邻两条边接起来的。",
+      "first_sentence": "模拟织锦展柜里，给布面围上一圈边饰，就像给画装了框。",
+      "source_refs": [
+        "simulation"
+      ],
+      "required_qualifiers": [],
+      "fact_ids": [
+        "sample-SF06"
+      ],
+      "coverage_anchors": [
+        [
+          "边饰"
+        ],
+        [
+          "转角"
+        ]
+      ],
+      "forbidden_deixis_check": true,
+      "char_count": 50,
+      "closing_finale": false
+    },
+    {
+      "id": "SF07",
+      "title": "山水",
+      "topic": "山水",
+      "pool": "A",
+      "visual_dep": "none",
+      "scene_description": "书画厅的山水画展柜",
+      "reference_images": [
+        {
+          "image_id": "SF07-ref",
+          "caption": "山水画展柜",
+          "media_ref": "pending_capture/SF07.jpg",
+          "viewpoint_scope": "书画厅"
+        }
+      ],
+      "node_id": null,
+      "entry_id": null,
+      "tier": "must",
+      "core_node": "山水",
+      "arc_stage": "craft",
+      "source_card_id": null,
+      "qa_only": false,
+      "opening_hook": false,
+      "baton_pass_hint": null,
+      "window_start_minute": 0,
+      "last_ten_reserve": false,
+      "preferred_subzone": "书画厅",
+      "review_status": "simulated_pending_review",
+      "text": "欣赏山水画时，可以沿着山脊的线条慢慢移动视线。遇到线条消失的地方，停一停，让空白替你补出一段云雾。",
+      "first_sentence": "欣赏山水画时，可以沿着山脊的线条慢慢移动视线。",
+      "source_refs": [
+        "simulation"
+      ],
+      "required_qualifiers": [],
+      "fact_ids": [
+        "sample-SF07"
+      ],
+      "coverage_anchors": [
+        [
+          "山脊"
+        ],
+        [
+          "云雾"
+        ]
+      ],
+      "forbidden_deixis_check": true,
+      "char_count": 44,
+      "closing_finale": false,
+      "short_text": "沿山水画的山脊线条慢慢移动视线。遇到线条消失的地方，停一停，让空白补出一段云雾。"
+    },
+    {
+      "id": "SF08",
+      "title": "浓淡",
+      "topic": "浓淡",
+      "pool": "A",
+      "visual_dep": "none",
+      "scene_description": "书画厅的山水画展柜",
+      "reference_images": [
+        {
+          "image_id": "SF08-ref",
+          "caption": "山水画展柜",
+          "media_ref": "pending_capture/SF08.jpg",
+          "viewpoint_scope": "书画厅"
+        }
+      ],
+      "node_id": null,
+      "entry_id": null,
+      "tier": "formal",
+      "core_node": null,
+      "arc_stage": "structure",
+      "source_card_id": null,
+      "qa_only": false,
+      "opening_hook": false,
+      "baton_pass_hint": null,
+      "window_start_minute": 0,
+      "last_ten_reserve": false,
+      "preferred_subzone": "书画厅",
+      "review_status": "simulated_pending_review",
+      "text": "把山水画里的墨色由浅到深排个队。很淡的一笔也能留下山的轮廓，最浓的墨点反倒可能只是藏在山间的一丛树。",
+      "first_sentence": "把山水画里的墨色由浅到深排个队。",
+      "source_refs": [
+        "simulation"
+      ],
+      "required_qualifiers": [],
+      "fact_ids": [
+        "sample-SF08"
+      ],
+      "coverage_anchors": [
+        [
+          "墨色"
+        ],
+        [
+          "墨点"
+        ]
+      ],
+      "forbidden_deixis_check": true,
+      "char_count": 47,
+      "closing_finale": false
+    },
+    {
+      "id": "SF09",
+      "title": "留白",
+      "topic": "留白",
+      "pool": "B",
+      "visual_dep": "node",
+      "scene_description": "书画厅的山水画展柜",
+      "reference_images": [
+        {
+          "image_id": "SF09-ref",
+          "caption": "山水画展柜",
+          "media_ref": "pending_capture/SF09.jpg",
+          "viewpoint_scope": "书画厅"
+        }
+      ],
+      "node_id": "书画厅",
+      "entry_id": null,
+      "tier": "formal",
+      "core_node": null,
+      "arc_stage": "formation",
+      "source_card_id": null,
+      "qa_only": false,
+      "opening_hook": false,
+      "baton_pass_hint": null,
+      "window_start_minute": 0,
+      "last_ten_reserve": false,
+      "preferred_subzone": "书画厅",
+      "review_status": "simulated_pending_review",
+      "text": "在模拟山水画展柜里，可以把空白也当成一个形状。沿着墨迹围出的边界细看，一片水面和一段天空就渐渐分开了。",
+      "first_sentence": "在模拟山水画展柜里，可以把空白也当成一个形状。",
+      "source_refs": [
+        "simulation"
+      ],
+      "required_qualifiers": [],
+      "fact_ids": [
+        "sample-SF09"
+      ],
+      "coverage_anchors": [
+        [
+          "墨迹"
+        ],
+        [
+          "水面"
+        ]
+      ],
+      "forbidden_deixis_check": true,
+      "char_count": 47,
+      "closing_finale": false
+    },
+    {
+      "id": "SF10",
+      "title": "回望",
+      "topic": "回望",
+      "pool": "A",
+      "visual_dep": "none",
+      "scene_description": "书画厅的山水画展柜",
+      "reference_images": [
+        {
+          "image_id": "SF10-ref",
+          "caption": "山水画展柜",
+          "media_ref": "pending_capture/SF10.jpg",
+          "viewpoint_scope": "书画厅"
+        }
+      ],
+      "node_id": null,
+      "entry_id": null,
+      "tier": "formal",
+      "core_node": null,
+      "arc_stage": "closing",
+      "source_card_id": null,
+      "qa_only": false,
+      "opening_hook": false,
+      "baton_pass_hint": null,
+      "window_start_minute": 0,
+      "last_ten_reserve": false,
+      "preferred_subzone": "书画厅",
+      "review_status": "simulated_pending_review",
+      "text": "最后，把青釉罐的弧线、织锦的重复纹样和山水画的留白放到一起回想。下次逛展，也可以从一条线、一种节奏或一块空白开始。",
+      "first_sentence": "最后，把青釉罐的弧线、织锦的重复纹样和山水画的留白放到一起回想。",
+      "source_refs": [
+        "simulation"
+      ],
+      "required_qualifiers": [],
+      "fact_ids": [
+        "sample-SF10"
+      ],
+      "coverage_anchors": [
+        [
+          "弧线"
+        ],
+        [
+          "重复纹样"
+        ]
+      ],
+      "forbidden_deixis_check": true,
+      "char_count": 51,
+      "closing_finale": true
+    }
+  ]
+}

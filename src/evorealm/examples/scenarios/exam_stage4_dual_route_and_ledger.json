@@ -1,0 +1,149 @@
+{
+  "schema_version": "tour_sim.scenario_intent.v1",
+  "venue_id": "pit1",
+  "source_text": "东台入馆，到纵队停稳 8 秒拍照，3 秒后不另带图追问，观察 5 秒复用窗。再拍照询问兵种，单说详细点。到北侧俑阵混合提问与设定讲法，追问年份，到隔梁恢复正常并问兵器区别，最后带问题道别。核对真实拍照、两路回答、表达设置与交付账本。",
+  "title": "阶段四 · 复图、局部展开、偏好覆盖与道别",
+  "guide_minutes": null,
+  "duration_s": 465,
+  "seed": 4401,
+  "env": {
+    "target": "demo",
+    "profile": "glasses_v1_digital_twin",
+    "voice": "female-shaonv",
+    "noise": "hall",
+    "signal": {
+      "ble": "standard",
+      "wifi": "full"
+    },
+    "crowd": "normal",
+    "photo_pack": null,
+    "photo_size": "480×270",
+    "auto_capture": false,
+    "natural_head": false,
+    "lighting": "normal",
+    "entry_mode": "east_arrival",
+    "approach_from_east": true,
+    "commandless_start": true,
+    "head_yaw_enabled": false,
+    "on_demand_capture": true,
+    "motion_auto_recog": true,
+    "stop_while_speaking": false,
+    "wait_for_end": false,
+    "v1_faults": {
+      "camera_busy": false,
+      "cold_start_ms": 0,
+      "dense_beacons": false,
+      "gps_stale_replay": false,
+      "silent_drop": false,
+      "unbound_first": false,
+      "upload_slow_ms": 0
+    }
+  },
+  "stops": [
+    {
+      "id": "s1_east",
+      "point": "east",
+      "hold_s": 40
+    },
+    {
+      "id": "s2_column",
+      "point": "column",
+      "via": "north",
+      "pace": "normal",
+      "hold_s": 95
+    },
+    {
+      "id": "s3_north161",
+      "point": "north161",
+      "via": "north",
+      "pace": "normal",
+      "hold_s": 100
+    },
+    {
+      "id": "s4_ridge",
+      "point": "ridge",
+      "via": "north",
+      "pace": "normal",
+      "hold_s": "rest"
+    }
+  ],
+  "events": [
+    {
+      "id": "e1_snap_before_5s",
+      "kind": "photo_capture",
+      "when": {
+        "stop": "s2_column",
+        "offset_s": 8
+      }
+    },
+    {
+      "id": "e2_ask_within_5s_reuse",
+      "kind": "user_question",
+      "when": {
+        "stop": "s2_column",
+        "offset_s": 11
+      },
+      "with_photo": false,
+      "text": "我刚拍了眼前这排陶俑，你看他们手里现在真拿着青铜兵器吗，还是早就空着手了？"
+    },
+    {
+      "id": "e1_photo_ask_b",
+      "kind": "user_question",
+      "when": {
+        "stop": "s2_column",
+        "offset_s": 38
+      },
+      "with_photo": true,
+      "text": "我拍了眼前这排前排陶俑，这是什么兵种？"
+    },
+    {
+      "id": "e2_detail_only_b",
+      "kind": "user_command",
+      "when": {
+        "stop": "s2_column",
+        "offset_s": 70
+      },
+      "text": "详细点"
+    },
+    {
+      "id": "e3_compound_three_tasks",
+      "kind": "user_question",
+      "when": {
+        "stop": "s3_north161",
+        "offset_s": 8
+      },
+      "with_photo": false,
+      "text": "这排俑一共分几路纵队？这次一句话答，后面每段少于六十个字、给十岁孩子讲、少报年份，多讲军制和工匠手艺。"
+    },
+    {
+      "id": "e4_direct_year_override",
+      "kind": "user_question",
+      "when": {
+        "stop": "s3_north161",
+        "offset_s": 50
+      },
+      "with_photo": false,
+      "text": "顺口问一下，兵马俑一号坑到底是哪一年被发现出土的？"
+    },
+    {
+      "id": "e5_restore_normal_and_pi",
+      "kind": "user_question",
+      "when": {
+        "stop": "s4_ridge",
+        "offset_s": 12
+      },
+      "with_photo": false,
+      "text": "算了不用卡六十个字那么短了，恢复正常讲法吧。顺便问一句，出土的青铜铍和青铜戈到底差在哪？"
+    },
+    {
+      "id": "e6_farewell_question_mingwen",
+      "kind": "user_question",
+      "when": {
+        "stop": "s4_ridge",
+        "offset_s": 78
+      },
+      "with_photo": false,
+      "text": "最后一个问题，问完我就走啦：吕不韦兵器铭文里刻的寺工主事周、丞义、工竞，到底各自管啥的？"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "schema_version": "tour_sim.scenario_intent.v1",
+  "venue_id": "pit1",
+  "source_text": "一号坑十一分半五展区无预设纯走路探索底图（供双小白真人自由突袭体验使用，零预设事件，开启自然头动与默认双信标）：从东端高台停五十秒起步，沿北廊依次逛过纵队、北侧俑阵、隔梁、西端修复台与拼对作业台，最后沿南廊至过洞停留至结束；全程允许演员边看实景边自由发问、拍照、调速、停步或改口。",
+  "title": "无预设底图：一号坑五展区自由探索底图（11.5分钟）",
+  "guide_minutes": null,
+  "duration_s": 690,
+  "seed": 4303,
+  "env": {
+    "target": "demo",
+    "profile": "glasses_v1_digital_twin",
+    "voice": "female-shaonv",
+    "noise": "hall",
+    "signal": {
+      "ble": "standard",
+      "wifi": "full"
+    },
+    "crowd": "normal",
+    "photo_pack": null,
+    "photo_size": "480×270",
+    "auto_capture": false,
+    "natural_head": true,
+    "lighting": "normal",
+    "entry_mode": "east_arrival",
+    "approach_from_east": true,
+    "commandless_start": true,
+    "head_yaw_enabled": false,
+    "on_demand_capture": true,
+    "motion_auto_recog": true,
+    "stop_while_speaking": false,
+    "wait_for_end": false,
+    "v1_faults": {
+      "camera_busy": false,
+      "cold_start_ms": 0,
+      "dense_beacons": false,
+      "gps_stale_replay": false,
+      "silent_drop": false,
+      "unbound_first": false,
+      "upload_slow_ms": 0
+    }
+  },
+  "stops": [
+    {
+      "id": "s1_east",
+      "point": "east",
+      "hold_s": 50
+    },
+    {
+      "id": "s2_column",
+      "point": "column",
+      "via": "north",
+      "pace": "fast",
+      "hold_s": 55
+    },
+    {
+      "id": "s3_north161",
+      "point": "north161",
+      "via": "north",
+      "pace": "normal",
+      "hold_s": 60
+    },
+    {
+      "id": "s4_ridge",
+      "point": "ridge",
+      "via": "north",
+      "pace": "normal",
+      "hold_s": 50
+    },
+    {
+      "id": "s5_repair",
+      "point": "repair",
+      "via": "north",
+      "pace": "fast",
+      "hold_s": 55
+    },
+    {
+      "id": "s6_west",
+      "point": "west",
+      "via": "auto",
+      "pace": "normal",
+      "hold_s": 45
+    },
+    {
+      "id": "s7_south105",
+      "point": "south105",
+      "via": "south",
+      "pace": "fast",
+      "hold_s": "rest"
+    }
+  ],
+  "events": []
+}

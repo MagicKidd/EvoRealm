@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0A0D18">
+  <title>EvoRealm — Where Physical-World Agents Evolve Themselves Before Stepping Into Reality</title>
+  <meta name="description" content="An Agent-driven 3D physical-world training ground: Natural-Language Scenario Testing, Zero-Spoiler Live Human Roleplay, and Recursive Self-Evolution.">
+  <link rel="stylesheet" href="styles.css?v=14">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%230A0D18'/><circle cx='32' cy='32' r='18' fill='none' stroke='%236BFF4F' stroke-width='4' stroke-dasharray='84 20'/><path d='M44 16l6 10-11-1' fill='%236BFF4F'/><circle cx='32' cy='32' r='5' fill='%236BFF4F'/></svg>">
+</head>
+<body>
+  <!-- FULL-VIEWPORT-WIDTH EDGE-TO-EDGE DYNAMIC MODERN ANIME GAME-SPLASH BANNER (100% Top Width) -->
+  <header class="fullbleed-splash-header">
+    <div class="splash-media-wrap">
+      <video
+        id="heroBannerVideo"
+        class="splash-video"
+        src="assets/hero_banner_en.mp4?v=14"
+        poster="assets/hero_banner_en.jpg?v=14"
+        autoplay
+        loop
+        muted
+        playsinline
+        preload="auto"
+        aria-label="EvoRealm animated 3D physical-world simulation and self-evolution banner"
+      ></video>
+      <img
+        id="heroImg"
+        class="splash-fallback"
+        src="assets/hero_banner_en.jpg?v=14"
+        alt="EvoRealm 3D physical-world simulation and self-evolution world"
+      >
+      <canvas id="ghibliBreezeCanvas" class="splash-hud-canvas" aria-hidden="true"></canvas>
+    </div>
+
+    <div class="splash-topbar">
+      <div class="splash-topbar-inner splash-topbar-right">
+        <div class="nav-actions">
+          <a class="gh-nav-link" aria-label="GitHub Repository" data-gh-link="repo" href="https://github.com/MagicKidd/EvoRealm" target="_blank" rel="noopener">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+            <span>GitHub</span>
+          </a>
+          <div class="lang-pill" role="group" aria-label="Language switch">
+            <button type="button" data-set-lang="en" class="active" aria-pressed="true">EN</button>
+            <button type="button" data-set-lang="zh" aria-pressed="false">中文</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="git-doc">
+    <main class="readme-sheet">
+      <!-- OPENING HERO -->
+      <section class="hero" id="hero">
+        <div class="eyebrow">
+          <span class="pulse-dot"></span>
+          <span data-i18n="heroEyebrow">Agent-Driven 3D Physical World · Built for AI Agents, Not Manual Menus</span>
+        </div>
+        <h1 class="sr-only" data-i18n="heroTitle">Where Physical-World Agents Evolve Themselves — Before Stepping Into Reality.</h1>
+        <p class="hero-lead" data-i18n="heroLead">
+          A 3D real-world training ground for any agent that sees, hears, and acts in physical space—whether it lives in a robot, a mobile live-camera app, an on-site assistant, or a wearable device. Test how it handles real movement, blocked views, background chatter, and sudden interruptions before ever going outdoors.
+        </p>
+        <div class="value-callout" data-i18n="heroHook">
+          <strong>Unlike traditional software, EvoRealm is driven by Agents—not by clicking menus:</strong> Open this project inside your coding agent (Claude Code, Codex, Cursor, Antigravity) and simply describe what you want in plain words. Your agent writes the <strong>3D test script</strong>, steps inside for <strong>zero-spoiler human roleplay</strong>, and runs <strong>recursive self-evolution</strong> to fix flaws and upgrade your agent automatically.
+        </div>
+
+        <div class="hero-cta">
+          <a href="#demo" class="btn btn-primary" data-i18n="ctaWatch">Watch Real Running Footage</a>
+          <a href="#pillar-script" class="btn btn-ghost" data-i18n="ctaPillars">3 Core Capabilities</a>
+          <a href="#quickstart" class="btn btn-ghost" data-i18n="ctaStart">Start in 60 Seconds</a>
+        </div>
+
+        <div class="hero-metrics">
+          <a href="#pillar-script" class="metric-chip metric-link">
+            <strong data-i18n="m1Strong">1 · Scenario Script Testing</strong>
+            <span data-i18n="m1">No complex UI—describe any real-world test in plain words to your Agent</span>
+          </a>
+          <a href="#pillar-roleplay" class="metric-chip metric-link">
+            <strong data-i18n="m2Strong">2 · Zero-Spoiler Human Roleplay</strong>
+            <span data-i18n="m2">A virtual person steps in blind and reacts on the fly like a real user</span>
+          </a>
+          <a href="#pillar-evolve" class="metric-chip metric-link">
+            <strong data-i18n="m3Strong">3 · Recursive Self-Evolution</strong>
+            <span data-i18n="m3">Blind-score, turn bugs into permanent exams, and auto-upgrade generation by generation</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- SECTION 1 (FIRST SECTION): REAL RUNNING FOOTAGE -->
+      <section id="demo" class="section demo-section">
+        <div class="section-head">
+          <span class="kicker" data-i18n="demoKicker">REAL RUNNING FOOTAGE · ZERO MOCKUPS</span>
+          <h2 data-i18n="demoTitle">First, See What It Looks Like When Your Agent Steps Into the 3D World</h2>
+          <p data-i18n="demoSub">
+            Captured live from a local browser running EvoRealm’s built-in zero-key demo agent. Toggle EN / 中文 at top-right to watch either recording—or clone the repo and run it yourself in 60 seconds.
+          </p>
+        </div>
+
+        <div class="demo-stage">
+          <div class="browser-chrome">
+            <div class="chrome-dots"><i></i><i></i><i></i></div>
+            <div class="chrome-url" id="demoUrlBar">http://127.0.0.1:8780/?lang=en — EvoRealm Local 3D World</div>
+            <div class="chrome-pill" data-i18n="demoLiveTag">100% Local · Zero API Keys</div>
+          </div>
+          <div class="demo-viewport">
+            <video id="demoVideo" autoplay loop muted playsinline preload="metadata" aria-label="EvoRealm live 3D running footage"></video>
+          </div>
+          <div class="demo-acts">
+            <div class="act-card">
+              <span class="act-num">01</span>
+              <div>
+                <h3 data-i18n="act1Title">Moving Space, Crowds &amp; Real Timing</h3>
+                <p data-i18n="act1Desc">People walk past, views get blocked, and distance keeps changing while your model thinks—revealing right away if an answer comes 4 meters too late.</p>
+              </div>
+            </div>
+            <div class="act-card">
+              <span class="act-num">02</span>
+              <div>
+                <h3 data-i18n="act2Title">Live Camera Questions &amp; Mid-Sentence Interrupts</h3>
+                <p data-i18n="act2Desc">Snap what’s in front of you to ask a question, cut the agent off mid-sentence, or tell it to keep quiet—testing real conversational reflexes.</p>
+              </div>
+            </div>
+            <div class="act-card">
+              <span class="act-num">03</span>
+              <div>
+                <h3 data-i18n="act3Title">Instant Replay That Catches Every Mistake</h3>
+                <p data-i18n="act3Desc">Replay any moment to compare what the camera actually saw against what your agent claimed—instantly spotting bluffing when the view was blocked.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CORE PILLAR 1: SCENARIO SCRIPT TESTING (NATURAL LANGUAGE IN YOUR AGENT, NOT A GUI) -->
+      <section id="pillar-script" class="section">
+        <div class="section-head">
+          <span class="kicker" data-i18n="s1Kicker">CORE CAPABILITY 01 · AGENT-DRIVEN, NOT UI-DRIVEN</span>
+          <h2 data-i18n="s1Title">1. Scenario Script Testing: Skip Complex Menus — Just Tell Your Agent What to Test</h2>
+          <p data-i18n="s1Sub">
+            Traditional 3D simulators force humans to learn sprawling control panels, drag timelines, and hand-write config files. EvoRealm flips that upside down: <strong>it relies on the Coding Agent that launches the project, not a manual user interface.</strong>
+          </p>
+        </div>
+
+        <div class="agent-dialog-grid">
+          <div class="dialog-card dialog-human">
+            <span class="dialog-label" data-i18n="s1LeftTag">What You Say in Plain Words (Inside Claude Code / Codex)</span>
+            <p class="dialog-quote" data-i18n="s1PromptExample">
+              “Walk forward for 5 minutes. Halfway through, have a crowd step in front and block the camera, then ask what’s ahead. Two minutes later, cut the network for 8 seconds and interrupt mid-answer—let’s see how our agent handles it.”
+            </p>
+            <span class="dialog-foot" data-i18n="s1LeftFoot">No timeline editors. No YAML by hand. You can even ask the Agent in one sentence to build a brand-new 3D street, store, or office map.</span>
+          </div>
+
+          <div class="dialog-card dialog-engine">
+            <span class="dialog-label label-green" data-i18n="s1RightTag">What the Agent Builds &amp; Runs Automatically</span>
+            <ul class="clean-list">
+              <li data-i18n="s1Bullet1"><strong>Generates a Repeatable 3D Script:</strong> Turns your sentence into an exact 3D walking path, crowd movement, network drop, and timed question.</li>
+              <li data-i18n="s1Bullet2"><strong>100% Identical Replay Every Time:</strong> Locks the exact same physical moment so you can test "before fix" vs. "after fix" fairly—something outdoor walks can never do.</li>
+              <li data-i18n="s1Bullet3"><strong>10 Ready-Made Scripts Included:</strong> Ships with 10 built-in scenario scripts and 2 complete 3D worlds so you can run your first test immediately.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- CORE PILLAR 2: ZERO-SPOILER LIVE HUMAN ROLEPLAY -->
+      <section id="pillar-roleplay" class="section">
+        <div class="section-head">
+          <span class="kicker" data-i18n="s2Kicker">CORE CAPABILITY 02 · IMPROVISING LIKE A REAL PERSON</span>
+          <h2 data-i18n="s2Title">2. Zero-Spoiler Human Roleplay: Step Inside Blind and React on the Fly</h2>
+          <p data-i18n="s2Sub">
+            Fixed test scripts only check problems you thought of in advance. Real users are unpredictable—they get impatient, wander off, interrupt when bored, and ask follow-up questions on a whim.
+          </p>
+        </div>
+
+        <div class="contrast-grid">
+          <article class="bento-card card-old">
+            <div class="card-tag tag-red" data-i18n="s2OldTag">Why Ordinary AI Roleplay Feels Fake</div>
+            <h3 data-i18n="s2OldTitle">The Test AI Secretly Reads the Whole Script Ahead of Time</h3>
+            <ul class="clean-list">
+              <li data-i18n="s2Old1"><strong>Peeking at Future Answers:</strong> Most test bots read the entire route and full text reply at once—so they never experience awkward pauses or slow responses.</li>
+              <li data-i18n="s2Old2"><strong>Polite Turn-Taking Only:</strong> Scripted bots patiently wait for your agent to finish a 40-second monologue instead of cutting it off like an annoyed human.</li>
+            </ul>
+          </article>
+
+          <article class="bento-card card-new">
+            <div class="card-tag tag-green" data-i18n="s2NewTag">EvoRealm’s Zero-Spoiler Virtual Human</div>
+            <h3 data-i18n="s2NewTitle">Sees Only This Second’s View · Hears Only Words Actually Spoken So Far</h3>
+            <ul class="clean-list">
+              <li data-i18n="s2New1"><strong>Strictly Zero Future Spoilers:</strong> An isolated Virtual-Human Agent is locked to live human senses—it only sees the current camera view and hears syllables spoken up to this exact moment.</li>
+              <li data-i18n="s2New2"><strong>13 Spontaneous Human Reactions:</strong> If your agent rambles, it interrupts; if something looks interesting, it snaps a photo to ask; if it gets annoyed, it speeds up, mutes, or puts the device away.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- CORE PILLAR 3: RECURSIVE SELF-EVOLUTION -->
+      <section id="pillar-evolve" class="section flywheel-section">
+        <div class="section-head">
+          <span class="kicker" data-i18n="fwKicker">CORE CAPABILITY 03 · AGENTS EVOLVING AGENTS</span>
+          <h2 data-i18n="fwTitle">3. Recursive Self-Evolution: Find Flaws, Turn Them Into Exams, Fix Code, and Upgrade</h2>
+          <p data-i18n="fwSub">
+            When the same AI grades its own work, "self-evolution" quickly turns into self-praise. Inside EvoRealm’s 3D physical world, <strong>beyond running automated scenario scripts and AI-driven virtual humans, you can also control the character yourself—walking, looking around, snapping photos, and interrupting live</strong>. Every flaw uncovered feeds into separate <strong>Tester</strong>, <strong>Blind Judge</strong>, and <strong>Coding Agent</strong> roles so every generation genuinely gets stronger:
+          </p>
+        </div>
+
+        <div class="cyber-pipeline" aria-label="Recursive Self-Evolution Loop">
+          <div class="pipe-row">
+            <div class="pipe-node pipe-gen">
+              <span class="pipe-tag" data-i18n="p0Tag">STEP A</span>
+              <strong data-i18n="p0Title">Current Agent (Gen N)</strong>
+              <small data-i18n="p0Desc">Tested in 3D via scenario scripts, AI virtual humans, or your own direct character control</small>
+            </div>
+            <div class="pipe-arrow" aria-hidden="true">→</div>
+            <div class="pipe-node">
+              <span class="pipe-tag" data-i18n="p1Tag">STEP B</span>
+              <strong data-i18n="p1Title">Blind Judge (No Excuses)</strong>
+              <small data-i18n="p1Desc">Hides internal logs; scores pure human experience &amp; pinpoints the cause</small>
+            </div>
+            <div class="pipe-arrow" aria-hidden="true">→</div>
+            <div class="pipe-node">
+              <span class="pipe-tag" data-i18n="p2Tag">STEP C</span>
+              <strong data-i18n="p2Title">Save Failure as Exam</strong>
+              <small data-i18n="p2Desc">Locks the exact failure moment into a permanent exam question</small>
+            </div>
+            <div class="pipe-arrow" aria-hidden="true">→</div>
+            <div class="pipe-node pipe-ratchet">
+              <span class="pipe-tag" data-i18n="p3Tag">STEP D</span>
+              <strong data-i18n="p3Title">Auto-Patch &amp; Upgrade Gen N+1</strong>
+              <small data-i18n="p3Desc">Coding Agent edits code; upgrades only if new &amp; old exams all pass</small>
+            </div>
+          </div>
+          <div class="pipe-feedback" data-i18n="pipeLoopBack">
+            ↺ True Recursive Loop: If an edit breaks old behavior, it rolls back automatically; if it passes, Gen N+1 becomes the new baseline and the next round hunts for deeper flaws.
+          </div>
+        </div>
+
+        <div class="flywheel-layout">
+          <div class="flywheel-art">
+            <img id="flywheelImg" src="assets/flywheel_evorealm.jpg?v=9" alt="EvoRealm 4-stage recursive self-evolution illustration">
+          </div>
+          <div class="flywheel-steps">
+            <div class="fw-step">
+              <div class="fw-badge">1</div>
+              <div>
+                <h3 data-i18n="fw1Title">Blind Scoring Without Internal Excuses</h3>
+                <p data-i18n="fw1Desc">All behind-the-scenes logs are wiped clean before judging. The Judge sees only what a real person saw and heard—giving an honest score with zero self-bias.</p>
+              </div>
+            </div>
+            <div class="fw-step">
+              <div class="fw-badge">2</div>
+              <div>
+                <h3 data-i18n="fw2Title">Clear Blame: Brain Bug, Blocked View, or Network Drop?</h3>
+                <p data-i18n="fw2Desc">Instead of vague low scores, EvoRealm tells your Coding Agent the exact cause—so it knows whether to fix reply logic, blocked-camera honesty, or disconnect recovery.</p>
+              </div>
+            </div>
+            <div class="fw-step">
+              <div class="fw-badge">3</div>
+              <div>
+                <h3 data-i18n="fw3Title">Growing Exam Bank That Never Forgets</h3>
+                <p data-i18n="fw3Desc">Every newly discovered mistake is saved as a permanent exam. As your agent evolves across generations, its exam bank grows tougher and more comprehensive.</p>
+              </div>
+            </div>
+            <div class="fw-step">
+              <div class="fw-badge">4</div>
+              <div>
+                <h3 data-i18n="fw4Title">Strict Side-by-Side Proof Before Upgrading</h3>
+                <p data-i18n="fw4Desc">Claude Code or Codex modifies your agent and runs side-by-side comparison against the previous generation—keeping only changes that fix the bug without losing a single point elsewhere.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BUILT FOR ALL PHYSICAL-WORLD AGENTS -->
+      <section id="why" class="section">
+        <div class="section-head">
+          <span class="kicker" data-i18n="whyKicker">WORKS ACROSS EVERY PHYSICAL-WORLD DEVICE</span>
+          <h2 data-i18n="whyTitle">Not Just for One Device — Train Any Agent That Lives in the Physical World</h2>
+          <p data-i18n="whySub">Any Python, Node, Go, or Rust agent connects over one simple WebSocket and can test across two built-in real-world interaction views:</p>
+        </div>
+
+        <div class="dual-view-grid">
+          <div class="showcase-card">
+            <img id="stillAr" alt="Live first-person camera and voice view">
+            <div class="showcase-body">
+              <span class="pill-mini" data-i18n="modeAiTag">Interaction View 1 · Live Camera + Voice</span>
+              <h3 data-i18n="modeAiTitle">Robots, Mobile Live-Camera Assistants &amp; Voice Devices</h3>
+              <p data-i18n="modeAiDesc">Train proactive timing, honesty when views are blocked, filtering out nearby chatter, and natural recovery when interrupted mid-sentence.</p>
+            </div>
+          </div>
+          <div class="showcase-card">
+            <img id="stillArc" alt="Spatial floating cards and multi-angle look view">
+            <div class="showcase-body">
+              <span class="pill-mini pill-cyan" data-i18n="modeArTag">Interaction View 2 · Floating Visual Cards + Multi-Angle Look</span>
+              <h3 data-i18n="modeArTitle">Spatial Computing, Head-Up Displays &amp; AR Terminals</h3>
+              <p data-i18n="modeArDesc">Preview floating info cards, voice-and-visual pacing, and 5-direction looking (Front / Left / Right / Up / Down) right in your browser.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="world-strip">
+          <div class="world-strip-head">
+            <strong data-i18n="worldsTitle">Ready for Every Real-World Scenario</strong>
+            <span data-i18n="worldsSub">Includes 2 playable 3D worlds out of the box—and your Coding Agent can build new 3D worlds from a single sentence:</span>
+          </div>
+          <div class="world-pills">
+            <span data-i18n="wp1">🤖 Embodied &amp; Patrol Robots</span>
+            <span data-i18n="wp2">📱 Mobile Live-Camera Apps</span>
+            <span data-i18n="wp3">🏭 Factory &amp; Campus Inspection</span>
+            <span data-i18n="wp4">🧭 Spatial Guides &amp; Wearables</span>
+            <span data-i18n="wp5">⚡ 1-Sentence New 3D World Builder</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- AGENT-FIRST QUICKSTART -->
+      <section id="quickstart" class="section">
+        <div class="section-head">
+          <span class="kicker" data-i18n="qsKicker">NO HARDWARE · NO API KEYS · START IN 60 SECONDS</span>
+          <h2 data-i18n="qsTitle">How to Use It: Open in Your Coding Agent and Just Talk</h2>
+          <p data-i18n="qsSub">Requires Python 3.11+, Node.js 22.12+, and Chrome or Edge. Everything runs locally on <code>127.0.0.1</code>.</p>
+        </div>
+
+        <div class="terminal-card terminal-highlight">
+          <div class="term-head">
+            <span data-i18n="qsTabAgent">Recommended · Open This Repo in Claude Code / Codex / Cursor and Speak Naturally</span>
+            <button type="button" class="copy-btn" data-copy-target="cmdAgentPrompt" data-i18n="copyBtn">Copy</button>
+          </div>
+          <pre id="cmdAgentPrompt"><code data-i18n="codeAgentPrompt">Start EvoRealm and connect my agent at ws://127.0.0.1:8790/api/evorealm/v1/realtime/ws.
+Create a 5-minute 3D test script where a crowd blocks the camera halfway through and the network drops for 8 seconds, then send a zero-spoiler virtual human in to test it, blind-score the run, and evolve one improved version of my agent.</code></pre>
+          <p class="term-note" data-i18n="qsNoteAgent">Because EvoRealm ships with built-in Agent Skills (<code>.agents/skills/</code> &amp; <code>.claude/skills/</code>), your coding agent already knows every tool—no manual menu-clicking needed.</p>
+        </div>
+
+        <div class="code-grid code-grid-spaced">
+          <div class="terminal-card">
+            <div class="term-head">
+              <span data-i18n="qsTab1">1 · 60-Second Install &amp; Live 3D Window (Zero Keys)</span>
+              <button type="button" class="copy-btn" data-copy-target="cmdQuickstart" data-i18n="copyBtn">Copy</button>
+            </div>
+            <pre id="cmdQuickstart"><code data-i18n="codeQuickstart">git clone https://github.com/MagicKidd/EvoRealm.git
+cd EvoRealm
+python3 -m venv .venv &amp;&amp; source .venv/bin/activate
+pip install -e .
+evorealm bootstrap --verify
+evorealm studio --port 8780</code></pre>
+            <p class="term-note" data-i18n="qsNote1">Open <code>http://127.0.0.1:8780</code> to watch the 3D world live or walk around yourself with the built-in zero-key demo brain.</p>
+          </div>
+
+          <div class="terminal-card">
+            <div class="term-head">
+              <span data-i18n="qsTab2">2 · Connect Your Own Agent in Any Language</span>
+              <button type="button" class="copy-btn" data-copy-target="cmdByok" data-i18n="copyBtn">Copy</button>
+            </div>
+            <pre id="cmdByok"><code data-i18n="codeByok"># Terminal 1: Start your agent (or ~195-line starter template)
+export OPENAI_API_KEY="sk-..."
+python examples/agents/byok_openai_agent.py --port 8790
+
+# Terminal 2: Point EvoRealm at your agent
+evorealm studio --port 8780 \
+  --agent-ws ws://127.0.0.1:8790/api/evorealm/v1/realtime/ws</code></pre>
+            <p class="term-note" data-i18n="qsNote2">One clean WebSocket connects any Python, Node, Go, or Rust agent—live 3D camera photos arrive automatically over localhost.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- LICENSING -->
+      <section id="license" class="section license-section">
+        <div class="license-box">
+          <div class="license-col">
+            <span class="kicker" data-i18n="licKicker">SIMPLE &amp; TRANSPARENT LICENSING</span>
+            <h2 data-i18n="licTitle">Free Forever for Makers, Students &amp; Academic Research</h2>
+            <p data-i18n="licDesc">
+              EvoRealm is shared under the <strong>PolyForm Noncommercial License 1.0.0</strong> (with bundled MIT Three.js r187 and CC0-1.0 Poly Haven textures preserved in <code>THIRD_PARTY_NOTICES.md</code>). Personal projects, university classes, research papers, and noncommercial benchmarks are 100% free.
+            </p>
+          </div>
+          <div class="license-cta-card">
+            <h3 data-i18n="commTitle">Building Commercial Robots, Smart Devices, or Enterprise Agents?</h3>
+            <p data-i18n="commDesc">
+              Commercial teams can request a <strong>PoC trial license</strong>, full commercial R&amp;D license, real sensor calibration, or custom private 3D exam worlds.
+            </p>
+            <div class="comm-badges">
+              <span data-i18n="commB1">✓ Enterprise Trial &amp; Commercial License</span>
+              <span data-i18n="commB2">✓ Custom 3D Worlds &amp; Sensor Calibration</span>
+              <span data-i18n="commB3">✓ Private Exam Suites</span>
+            </div>
+            <div class="comm-actions">
+              <a data-gh-link="commercial" href="https://github.com/MagicKidd/EvoRealm/issues/new?template=commercial_license.yml&amp;title=%5BCommercial+License%5D+" target="_blank" rel="noopener" class="btn btn-primary btn-sm" data-i18n="commCtaBtn">Request Commercial / Trial License</a>
+              <a data-gh-link="repo" href="https://github.com/MagicKidd/EvoRealm" target="_blank" rel="noopener" class="btn btn-ghost btn-sm" data-i18n="commRepoBtn">View GitHub Repo</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div>
+          <strong>EvoRealm</strong> — <span data-i18n="footerTag">Where Physical-World Agents Evolve Themselves — Before Stepping Into Reality.</span>
+        </div>
+        <div class="footer-links">
+          <a data-gh-link="repo" href="https://github.com/MagicKidd/EvoRealm" target="_blank" rel="noopener">GitHub</a>
+          <span>·</span>
+          <a data-gh-link="protocol" href="https://github.com/MagicKidd/EvoRealm/blob/main/docs/protocol.md" target="_blank" rel="noopener" data-i18n="footerProto">WebSocket Protocol</a>
+          <span>·</span>
+          <a data-gh-link="commercial" href="https://github.com/MagicKidd/EvoRealm/issues/new?template=commercial_license.yml&amp;title=%5BCommercial+License%5D+" target="_blank" rel="noopener" data-i18n="footerComm">Commercial Licensing</a>
+        </div>
+        <div class="footer-meta" data-i18n="footerLicense">
+          PolyForm-Noncommercial-1.0.0 · Third-party MIT &amp; CC0 notices preserved · Runs 100% locally on 127.0.0.1
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- yysb Soft-3D Mai Companion Mascot -->
+  <aside class="mai-dock" id="maiDock" aria-label="Guide companion">
+    <div class="mai-comic-bubble" id="maiBubble" hidden>
+      <button type="button" class="mai-x" id="maiClose" aria-label="Close">×</button>
+      <span class="mai-badge" data-i18n="maiBadge">Mai Guide</span>
+      <p class="mai-msg" id="maiMsg"></p>
+      <div class="mai-btns">
+        <button type="button" class="mai-btn-ok" id="maiOk" data-i18n="maiOk">Got it</button>
+        <button type="button" class="mai-btn-mute" id="maiMute" data-i18n="maiMute">Quiet mode</button>
+      </div>
+    </div>
+    <button type="button" class="mai-figure-btn" id="maiBtn" aria-label="Toggle guide companion">
+      <img id="maiImg" src="assets/mai_hello.webp?v=12" alt="">
+    </button>
+  </aside>
+
+  <script src="app.js?v=14"></script>
+</body>
+</html>

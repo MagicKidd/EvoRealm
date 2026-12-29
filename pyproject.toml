@@ -1,0 +1,74 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evorealm"
+version = "1.0.0"
+description = "EvoRealm — Where Physical-World Agents Evolve Themselves Before Stepping Into Reality."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [{ name = "EvoRealm Contributors" }]
+keywords = [
+  "physical-ai",
+  "embodied-ai",
+  "multimodal-agents",
+  "recursive-self-evolution",
+  "3d-simulator",
+  "digital-twin",
+  "agent-evaluation",
+  "benchmark",
+]
+dependencies = [
+  "fastapi>=0.110",
+  "httpx>=0.27",
+  "pillow>=10.3",
+  "playwright>=1.45",
+  "pydantic>=2.7",
+  "pyyaml>=6.0",
+  "uvicorn[standard]>=0.29",
+  "websockets>=13.0",
+]
+
+[project.optional-dependencies]
+batch = ["playwright>=1.45"]
+media = ["playwright>=1.45"]
+dev = [
+  "anyio>=4.3",
+  "playwright>=1.45",
+  "pytest>=8.0",
+  "ruff>=0.5",
+]
+
+[project.scripts]
+evorealm = "evorealm.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+evorealm = [
+  "*.md",
+  "conditions/*.json",
+  "examples/**/*",
+  "venues/**/*",
+  "studio/fixtures/**/*",
+  "studio/web/**/*",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E9", "F", "B"]
+ignore = ["B008", "B904", "B905"]

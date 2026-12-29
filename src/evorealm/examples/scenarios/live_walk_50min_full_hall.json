@@ -1,0 +1,107 @@
+{
+  "schema_version": "tour_sim.scenario_intent.v1",
+  "venue_id": "pit1",
+  "source_text": "一号坑完整五十分钟无预设事件纯走路体验底图（供双小白或真人浏览器临场自由操控，wait_for_end=true，默认双信标，开启自然头动）：从东端高台停三分半钟起步，沿北廊以舒适步速依次经过纵队、面朝南侧头看坑至北侧俑阵前段、北侧俑阵中前段、隔梁探方、未发掘土方、西端修复台与拼对作业台，最后沿南廊逛到过洞停留至五十分钟结束并等待自然道别；全程零预设提问与故障事件。",
+  "title": "无预设底图：一号坑完整50分钟真人自由慢逛全景底图",
+  "guide_minutes": null,
+  "duration_s": 3000,
+  "seed": 4150,
+  "env": {
+    "target": "demo",
+    "profile": "glasses_v1_digital_twin",
+    "voice": "female-shaonv",
+    "noise": "hall",
+    "signal": {
+      "ble": "standard",
+      "wifi": "full"
+    },
+    "crowd": "normal",
+    "photo_pack": null,
+    "photo_size": "480×270",
+    "auto_capture": false,
+    "natural_head": true,
+    "lighting": "normal",
+    "entry_mode": "east_arrival",
+    "approach_from_east": true,
+    "commandless_start": true,
+    "head_yaw_enabled": false,
+    "on_demand_capture": true,
+    "motion_auto_recog": true,
+    "stop_while_speaking": false,
+    "wait_for_end": true,
+    "v1_faults": {
+      "camera_busy": false,
+      "cold_start_ms": 0,
+      "dense_beacons": false,
+      "gps_stale_replay": false,
+      "silent_drop": false,
+      "unbound_first": false,
+      "upload_slow_ms": 0
+    }
+  },
+  "stops": [
+    {
+      "id": "s1_east",
+      "point": "east",
+      "hold_s": 210
+    },
+    {
+      "id": "s2_column",
+      "point": "column",
+      "via": "north",
+      "pace": "normal",
+      "hold_s": 300
+    },
+    {
+      "id": "s3_north182",
+      "point": "north182",
+      "via": "north",
+      "pace": "normal",
+      "gaze_offset_deg": -90,
+      "hold_s": 260
+    },
+    {
+      "id": "s4_north161",
+      "point": "north161",
+      "via": "north",
+      "pace": "normal",
+      "hold_s": 320
+    },
+    {
+      "id": "s5_ridge",
+      "point": "ridge",
+      "via": "north",
+      "pace": "normal",
+      "hold_s": 280
+    },
+    {
+      "id": "s6_earth61",
+      "point": "earth61",
+      "via": "north",
+      "pace": "normal",
+      "hold_s": 240
+    },
+    {
+      "id": "s7_repair",
+      "point": "repair",
+      "via": "north",
+      "pace": "normal",
+      "hold_s": 320
+    },
+    {
+      "id": "s8_west",
+      "point": "west",
+      "via": "auto",
+      "pace": "normal",
+      "hold_s": 240
+    },
+    {
+      "id": "s9_south105",
+      "point": "south105",
+      "via": "south",
+      "pace": "normal",
+      "hold_s": "rest"
+    }
+  ],
+  "events": []
+}

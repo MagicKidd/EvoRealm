@@ -1,0 +1,31 @@
+{
+  "schema_version": "tour_sim.condition.v1",
+  "condition_id": "v10_legacy",
+  "name": "仅传统定位",
+  "device_profile": "v10_legacy",
+  "apk_version": "v10-legacy-sim",
+  "motion_engine": {
+    "profile": "adult_v46m3",
+    "heartbeat_s": 5
+  },
+  "ble": {
+    "scan_interval_s": 3,
+    "drift_probability": 0.025,
+    "dropout_probability": 0.035,
+    "scan_seq_enabled": false
+  },
+  "vlm": {
+    "latency_s": [
+      1.5,
+      4
+    ],
+    "failure_probability": 0.04
+  },
+  "playback": {
+    "startup_s": [
+      1,
+      2
+    ]
+  },
+  "seed": 4613
+}

@@ -1,0 +1,40 @@
+name: "Commercial License & Enterprise PoC Inquiry"
+description: "Request commercial use authorization, enterprise PoC evaluation, custom 3D digital-twin worlds, or private benchmark suites."
+title: "[Commercial License] "
+labels: ["commercial-inquiry"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your interest in **EvoRealm**! Personal makers, university courses, and noncommercial academic research are 100% free under `PolyForm-Noncommercial-1.0.0`. For commercial smart-glasses products, enterprise CI/QA pipelines, or PoC evaluation authorization, fill out the brief details below.
+  - type: input
+    id: organization
+    attributes:
+      label: Company / Team Name
+      placeholder: "e.g. Acme Smart Glasses Inc."
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: Work Email or Preferred Contact
+      placeholder: "e.g. partnerships@company.com"
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Inquiry Type
+      multiple: true
+      options:
+        - Enterprise PoC / Evaluation Period Authorization
+        - Commercial Product & CI/QA Pipeline License
+        - Custom 3D World & Real Sensor Log Calibration
+        - Private Sealed Benchmark & Automated Evolution Suite
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Hardware Form Factor & Use Case
+      placeholder: "Tell us briefly about your wearable device (screenless AI glasses, waveguide AR glasses, etc.) and target scenarios."

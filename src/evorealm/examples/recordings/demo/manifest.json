@@ -1,0 +1,12 @@
+{
+  "evidence": "synthetic_demo",
+  "track": "demo",
+  "duration_s": 15,
+  "offset_ms": 0,
+  "playback": [
+    {"messageId":"first","requestId":"sample","expert":"direct_reply","playing_at_ms":2000,"ended_at_ms":3000,"actual_audio_s":1,"reply":{"phase":"finished"}},
+    {"messageId":"second","requestId":"sample","expert":"vision","playing_at_ms":4300,"ended_at_ms":9300,"actual_audio_s":5,"reply":{"phase":"finished"}}
+  ],
+  "capture_results": [{"requestId":"sample","trigger":"question","status":"delivered"}],
+  "injected_actions": [{"kind":"user_question","at_s":1,"actual_s":1,"requestId":"sample","status":"executed","params":{"with_photo":true},"intent_note":"仅作离线演示，不提供给评委"}]
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": "tour_sim.scenario_intent.v1",
+  "venue_id": "pit1",
+  "source_text": "东端高台看军阵 50 秒，经北廊到纵队停 55 秒，再到北侧俑阵驻足至结束。无预设事件，自然头动。",
+  "title": "自由漫游 · 5 分钟东台至北廊",
+  "guide_minutes": null,
+  "duration_s": 300,
+  "seed": 4301,
+  "env": {
+    "target": "demo",
+    "profile": "glasses_v1_digital_twin",
+    "voice": "female-shaonv",
+    "noise": "hall",
+    "signal": {
+      "ble": "standard",
+      "wifi": "full"
+    },
+    "crowd": "normal",
+    "photo_pack": null,
+    "photo_size": "480×270",
+    "auto_capture": false,
+    "natural_head": true,
+    "lighting": "normal",
+    "entry_mode": "east_arrival",
+    "approach_from_east": true,
+    "commandless_start": true,
+    "head_yaw_enabled": false,
+    "on_demand_capture": true,
+    "motion_auto_recog": true,
+    "stop_while_speaking": false,
+    "wait_for_end": false,
+    "v1_faults": {
+      "camera_busy": false,
+      "cold_start_ms": 0,
+      "dense_beacons": false,
+      "gps_stale_replay": false,
+      "silent_drop": false,
+      "unbound_first": false,
+      "upload_slow_ms": 0
+    }
+  },
+  "stops": [
+    {
+      "id": "s1_east",
+      "point": "east",
+      "hold_s": 50
+    },
+    {
+      "id": "s2_column",
+      "point": "column",
+      "via": "north",
+      "pace": "fast",
+      "hold_s": 55
+    },
+    {
+      "id": "s3_north161",
+      "point": "north161",
+      "via": "north",
+      "pace": "normal",
+      "hold_s": "rest"
+    }
+  ],
+  "events": []
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": "tour_sim.condition.v1",
+  "condition_id": "stress",
+  "name": "高干扰",
+  "device_profile": "v10_motion",
+  "apk_version": "v10-enhanced-sim",
+  "motion_engine": {
+    "profile": "adult_v46m3",
+    "heartbeat_s": 5
+  },
+  "ble": {
+    "scan_interval_s": 3,
+    "drift_probability": 0.16,
+    "dropout_probability": 0.18,
+    "scan_seq_enabled": false
+  },
+  "vlm": {
+    "latency_s": [
+      3,
+      4
+    ],
+    "failure_probability": 0.18
+  },
+  "playback": {
+    "startup_s": [
+      2,
+      2
+    ]
+  },
+  "seed": 4613
+}

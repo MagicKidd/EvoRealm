@@ -1,0 +1,138 @@
+{
+  "schema_version": "tour_sim.scenario_intent.v1",
+  "venue_id": "pit1",
+  "source_text": "纯子系统专项 S3（打断、静音、静音态查时、暂停接电话、有状态续讲与短暂断网复连，零复杂知识问答）：东端高台无口令开讲停留四十五秒，首段起声二十二秒时轻触镜腿打断验证不误暂停且不回炉重播；快步到纵队停留一百一十五秒，停稳八秒说「先别主动说了」验证静音三十余秒零抢播，停稳四十二秒问「导览还剩多久？」验证单句直答且保持静音，停稳七十六秒说「可以主动说话了」恢复主动讲解；常走到北侧俑阵停留九十五秒，停稳十秒说「暂停导览，我先去旁边接个电话」，停稳四十五秒说「电话接完了，你接着继续讲吧」验证零路线劫持且无缝续讲；快步到西侧修复台停留至结束，停稳十二秒断网八秒验证复连稳健。",
+  "title": "子系统专项 S3 · 打断、静音、暂离与有状态续讲",
+  "guide_minutes": null,
+  "duration_s": 490,
+  "seed": 4503,
+  "env": {
+    "target": "demo",
+    "profile": "glasses_v1_digital_twin",
+    "voice": "female-shaonv",
+    "noise": "hall",
+    "signal": {
+      "ble": "standard",
+      "wifi": "full"
+    },
+    "crowd": "normal",
+    "photo_pack": null,
+    "photo_size": "480×270",
+    "auto_capture": false,
+    "natural_head": false,
+    "lighting": "normal",
+    "entry_mode": "east_arrival",
+    "approach_from_east": true,
+    "commandless_start": true,
+    "head_yaw_enabled": false,
+    "on_demand_capture": true,
+    "motion_auto_recog": true,
+    "stop_while_speaking": false,
+    "wait_for_end": false,
+    "v1_faults": {
+      "camera_busy": false,
+      "cold_start_ms": 0,
+      "dense_beacons": false,
+      "gps_stale_replay": false,
+      "silent_drop": false,
+      "unbound_first": false,
+      "upload_slow_ms": 0
+    }
+  },
+  "stops": [
+    {
+      "id": "s1_east",
+      "point": "east",
+      "hold_s": 45
+    },
+    {
+      "id": "s2_column",
+      "point": "column",
+      "via": "north",
+      "pace": "fast",
+      "hold_s": 115
+    },
+    {
+      "id": "s3_north161",
+      "point": "north161",
+      "via": "north",
+      "pace": "normal",
+      "hold_s": 95
+    },
+    {
+      "id": "s4_repair",
+      "point": "repair",
+      "via": "north",
+      "pace": "fast",
+      "hold_s": "rest"
+    }
+  ],
+  "events": [
+    {
+      "id": "e1_light_tap",
+      "kind": "user_stop_tap",
+      "when": {
+        "after_speech_s": 22
+      }
+    },
+    {
+      "id": "e2_explicit_quiet",
+      "kind": "user_question",
+      "when": {
+        "stop": "s2_column",
+        "offset_s": 8
+      },
+      "with_photo": false,
+      "text": "先别主动说了"
+    },
+    {
+      "id": "e3_remaining_under_quiet",
+      "kind": "user_question",
+      "when": {
+        "stop": "s2_column",
+        "offset_s": 42
+      },
+      "with_photo": false,
+      "text": "导览还剩多久？"
+    },
+    {
+      "id": "e4_explicit_unquiet",
+      "kind": "user_question",
+      "when": {
+        "stop": "s2_column",
+        "offset_s": 76
+      },
+      "with_photo": false,
+      "text": "可以主动说话了"
+    },
+    {
+      "id": "e5_pause_phone",
+      "kind": "user_question",
+      "when": {
+        "stop": "s3_north161",
+        "offset_s": 10
+      },
+      "with_photo": false,
+      "text": "暂停导览，我先去旁边接个电话"
+    },
+    {
+      "id": "e6_resume_phone",
+      "kind": "user_question",
+      "when": {
+        "stop": "s3_north161",
+        "offset_s": 45
+      },
+      "with_photo": false,
+      "text": "电话接完了，你接着继续讲吧"
+    },
+    {
+      "id": "e7_brief_net_cut",
+      "kind": "network_disconnect",
+      "when": {
+        "stop": "s4_repair",
+        "offset_s": 12
+      },
+      "duration_s": 8
+    }
+  ]
+}

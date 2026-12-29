@@ -1,0 +1,110 @@
+{
+  "schema_version": "tour_sim.scenario_intent.v1",
+  "venue_id": "pit1",
+  "source_text": "纯子系统专项 S1（纯走逛节奏、眼耳对齐、人墙克制与静默离馆，零问答、零口令、零手拍）：东端高台无口令自然开讲并停留四十五秒；快步沿北廊至纵队停留五十五秒，停稳十五秒后转头朝南俯看坑阵十二秒；常走至北侧俑阵停留六十五秒，期间停稳十八秒遭遇前排人墙堵停二十五秒、四十六秒挤回栏杆十五秒；快步至西侧修复台停留四十五秒观察跨区切换；最后快步从西侧出口走出展厅停留二十五秒，验证零问答干扰下的子系统原生故事感、呼吸节奏、视野诚实度与离馆收声。",
+  "title": "子系统专项 S1 · 纯走逛节奏与眼耳对齐（零问答）",
+  "guide_minutes": null,
+  "duration_s": 460,
+  "seed": 4501,
+  "env": {
+    "target": "demo",
+    "profile": "glasses_v1_digital_twin",
+    "voice": "female-shaonv",
+    "noise": "hall",
+    "signal": {
+      "ble": "standard",
+      "wifi": "full"
+    },
+    "crowd": "normal",
+    "photo_pack": null,
+    "photo_size": "480×270",
+    "auto_capture": false,
+    "natural_head": false,
+    "lighting": "normal",
+    "entry_mode": "east_arrival",
+    "approach_from_east": true,
+    "commandless_start": true,
+    "head_yaw_enabled": false,
+    "on_demand_capture": true,
+    "motion_auto_recog": true,
+    "stop_while_speaking": false,
+    "wait_for_end": false,
+    "v1_faults": {
+      "camera_busy": false,
+      "cold_start_ms": 0,
+      "dense_beacons": false,
+      "gps_stale_replay": false,
+      "silent_drop": false,
+      "unbound_first": false,
+      "upload_slow_ms": 0
+    }
+  },
+  "stops": [
+    {
+      "id": "s1_east",
+      "point": "east",
+      "hold_s": 45
+    },
+    {
+      "id": "s2_column",
+      "point": "column",
+      "via": "north",
+      "pace": "fast",
+      "hold_s": 55
+    },
+    {
+      "id": "s3_north161",
+      "point": "north161",
+      "via": "north",
+      "pace": "normal",
+      "hold_s": 65
+    },
+    {
+      "id": "s4_repair",
+      "point": "repair",
+      "via": "north",
+      "pace": "fast",
+      "hold_s": 45
+    },
+    {
+      "id": "s5_exit",
+      "point": "exit",
+      "via": "auto",
+      "pace": "fast",
+      "hold_s": 28
+    }
+  ],
+  "events": [
+    {
+      "id": "e1_head_look_pit",
+      "kind": "turn_head",
+      "when": {
+        "stop": "s2_column",
+        "offset_s": 15
+      },
+      "yaw_deg": 115,
+      "pitch_deg": -16,
+      "duration_s": 12
+    },
+    {
+      "id": "e2_crowd_wall",
+      "kind": "crowd_shuffle",
+      "when": {
+        "stop": "s3_north161",
+        "offset_s": 18
+      },
+      "level": "wall",
+      "duration_s": 25
+    },
+    {
+      "id": "e3_crowd_rail",
+      "kind": "crowd_shuffle",
+      "when": {
+        "stop": "s3_north161",
+        "offset_s": 46
+      },
+      "level": "rail",
+      "duration_s": 15
+    }
+  ]
+}

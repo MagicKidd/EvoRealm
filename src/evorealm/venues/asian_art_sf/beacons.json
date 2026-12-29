@@ -1,0 +1,23 @@
+[
+  {
+    "sn": "580",
+    "x_m": 10,
+    "y_m": 10,
+    "zone_id": "clay",
+    "radius_m": 12
+  },
+  {
+    "sn": "581",
+    "x_m": 30,
+    "y_m": 10,
+    "zone_id": "silk",
+    "radius_m": 12
+  },
+  {
+    "sn": "582",
+    "x_m": 50,
+    "y_m": 10,
+    "zone_id": "ink",
+    "radius_m": 12
+  }
+]

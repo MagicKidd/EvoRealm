@@ -1,0 +1,108 @@
+{
+  "east": {
+    "label": "阵列前锋",
+    "x_m": 248,
+    "y_m": 36,
+    "yaw_deg": 180,
+    "pitch_deg": -13,
+    "target": [
+      231,
+      36
+    ]
+  },
+  "column": {
+    "label": "纵队",
+    "x_m": 193,
+    "y_m": 2.5,
+    "yaw_deg": 90,
+    "pitch_deg": -13,
+    "target": [
+      193,
+      19.09
+    ]
+  },
+  "ridge": {
+    "label": "隔梁",
+    "x_m": 144,
+    "y_m": 2.5,
+    "yaw_deg": 90,
+    "pitch_deg": -13,
+    "target": [
+      144,
+      16.273
+    ]
+  },
+  "north161": {
+    "label": "北侧俑阵",
+    "x_m": 161,
+    "y_m": 2.5,
+    "yaw_deg": 90,
+    "pitch_deg": -13,
+    "target": [
+      161,
+      17
+    ]
+  },
+  "north182": {
+    "label": "北侧俑阵",
+    "x_m": 182,
+    "y_m": 2.5,
+    "yaw_deg": 90,
+    "pitch_deg": -13,
+    "target": [
+      182,
+      17
+    ]
+  },
+  "earth61": {
+    "label": "未发掘土方",
+    "x_m": 61,
+    "y_m": 2.5,
+    "yaw_deg": 90,
+    "pitch_deg": -13,
+    "target": [
+      61,
+      17
+    ]
+  },
+  "south105": {
+    "label": "过洞",
+    "x_m": 105,
+    "y_m": 69.5,
+    "yaw_deg": 270,
+    "pitch_deg": -13,
+    "target": [
+      105,
+      51
+    ]
+  },
+  "repair": {
+    "label": "修复台",
+    "x_m": 33,
+    "y_m": 2.5,
+    "yaw_deg": 90,
+    "pitch_deg": -13,
+    "target": [
+      33,
+      15
+    ]
+  },
+  "west": {
+    "label": "拼对作业台",
+    "x_m": 10.5,
+    "y_m": 37,
+    "yaw_deg": 0,
+    "pitch_deg": -18,
+    "target": [
+      21,
+      37
+    ]
+  },
+  "exit": {
+    "label": "西侧出口",
+    "x_m": 4,
+    "y_m": 36,
+    "yaw_deg": 180,
+    "pitch_deg": 0
+  }
+}

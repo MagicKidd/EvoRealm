@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="120" viewBox="0 0 1040 120" fill="none">
+  
+  <defs>
+    <pattern id="grid52" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M 52 0 L 0 0 0 52" fill="none" stroke="#FFFFFF" stroke-opacity="0.038" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="topGlow" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#6BFF4F" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#6BFF4F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#101628"/>
+      <stop offset="100%" stop-color="#0B0F1C"/>
+    </linearGradient>
+    <linearGradient id="greenCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11221D"/>
+      <stop offset="100%" stop-color="#0C1322"/>
+    </linearGradient>
+    <linearGradient id="redCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#21131D"/>
+      <stop offset="100%" stop-color="#0D1220"/>
+    </linearGradient>
+    <linearGradient id="btnGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6BFF4F"/>
+      <stop offset="100%" stop-color="#8EFF75"/>
+    </linearGradient>
+    
+  </defs>
+  <rect x="1" y="1" width="1038" height="118" rx="20" fill="url(#cardBg)" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1038" height="118" rx="20" fill="url(#grid52)"/>
+  <rect x="1" y="1" width="1038" height="118" rx="20" fill="url(#topGlow)"/>
+  
+  <g transform="translate(20, 14)">
+    <rect x="0" y="0" width="324" height="92" rx="14" fill="#12182B" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.2"/>
+    <rect x="14" y="16" width="32" height="24" rx="7" fill="#6BFF4F" fill-opacity="0.15" stroke="#6BFF4F" stroke-opacity="0.4"/>
+    <text x="30" y="32" text-anchor="middle" fill="#7DFF63" font-family='"SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="12" font-weight="800">01</text>
+    <text x="56" y="33" fill="#F2F6FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13.8" font-weight="800">Moving Space, Crowds &amp; Real Timing</text>
+    <text x="16" y="58" fill="#C4D0E8" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.2">Crowds block views while distance keeps changing—</text>
+    <text x="16" y="76" fill="#C4D0E8" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.2">exposing right away if an answer arrives 4m late.</text>
+  </g>
+  <g transform="translate(358, 14)">
+    <rect x="0" y="0" width="324" height="92" rx="14" fill="#12182B" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.2"/>
+    <rect x="14" y="16" width="32" height="24" rx="7" fill="#6BFF4F" fill-opacity="0.15" stroke="#6BFF4F" stroke-opacity="0.4"/>
+    <text x="30" y="32" text-anchor="middle" fill="#7DFF63" font-family='"SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="12" font-weight="800">02</text>
+    <text x="56" y="33" fill="#F2F6FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13.8" font-weight="800">Live Camera Questions &amp; Mid-Sentence Cut-Ins</text>
+    <text x="16" y="58" fill="#C4D0E8" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.2">Snap what&#x27;s in front of you, interrupt mid-answer,</text>
+    <text x="16" y="76" fill="#C4D0E8" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.2">or ask for shorter replies / temporary quiet.</text>
+  </g>
+  <g transform="translate(696, 14)">
+    <rect x="0" y="0" width="324" height="92" rx="14" fill="#12182B" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.2"/>
+    <rect x="14" y="16" width="32" height="24" rx="7" fill="#6BFF4F" fill-opacity="0.15" stroke="#6BFF4F" stroke-opacity="0.4"/>
+    <text x="30" y="32" text-anchor="middle" fill="#7DFF63" font-family='"SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="12" font-weight="800">03</text>
+    <text x="56" y="33" fill="#F2F6FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13.8" font-weight="800">Instant Replay That Catches Every Bluff</text>
+    <text x="16" y="58" fill="#C4D0E8" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.2">Compare what the camera truly saw against what</text>
+    <text x="16" y="76" fill="#C4D0E8" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.2">your agent claimed when the view was blocked.</text>
+  </g>
+</svg>

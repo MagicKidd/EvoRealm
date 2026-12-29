@@ -1,0 +1,2 @@
+{"stage":"director_call_v1","at_s":0.8,"logical":1,"action":"hold","had_photo":false,"llm_ms":800}
+{"stage":"decision_v1","at_s":0.9,"action":"hold","director_calls":1}

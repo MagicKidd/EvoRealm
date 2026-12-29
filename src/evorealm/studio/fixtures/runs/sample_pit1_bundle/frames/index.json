@@ -1,0 +1,39 @@
+[
+  {
+    "t_s": 12,
+    "anchors": [],
+    "occlusion": 0.5639274691358025,
+    "blur": 0.0,
+    "capture_stable": true,
+    "seq": 1,
+    "frame_path": "frames/t0012_01.jpg"
+  },
+  {
+    "t_s": 64,
+    "anchors": [
+      "pit1",
+      "pit1",
+      "修复区",
+      "修复区",
+      "修复区"
+    ],
+    "occlusion": 0.28911265432098765,
+    "blur": 0.0,
+    "capture_stable": true,
+    "seq": 1,
+    "frame_path": "frames/t0064_01.jpg"
+  },
+  {
+    "t_s": 169,
+    "anchors": [
+      "修复区",
+      "修复区",
+      "修复区"
+    ],
+    "occlusion": 0.0,
+    "blur": 0.0,
+    "capture_stable": true,
+    "seq": 1,
+    "frame_path": "frames/t0169_01.jpg"
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "seconds": 180,
+  "must": 3,
+  "total": 4,
+  "ratio": 0.2611111111111111,
+  "finale": true,
+  "failed_gates": [],
+  "violations": [],
+  "anomalies": [
+    {
+      "t_s": 12,
+      "severity": "red",
+      "detail": "背对坑 · 人墙遮挡"
+    },
+    {
+      "t_s": 60,
+      "severity": "yellow",
+      "detail": "走停转化滞后"
+    },
+    {
+      "t_s": 64,
+      "severity": "red",
+      "detail": "游客提问截断播报"
+    },
+    {
+      "t_s": 66,
+      "severity": "yellow",
+      "detail": "比对失败"
+    },
+    {
+      "t_s": 90,
+      "severity": "yellow",
+      "detail": "进入静音"
+    }
+  ],
+  "motion_scorecard": {
+    "l1_conversion": {
+      "accuracy": 0.9222222222222223
+    },
+    "l2_sync": {
+      "sync_rate": 0.9222222222222223
+    },
+    "l3_execution": {
+      "walking_violations": 0
+    }
+  },
+  "audio_slices": []
+}

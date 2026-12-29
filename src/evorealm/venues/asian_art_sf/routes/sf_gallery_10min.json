@@ -1,0 +1,234 @@
+{
+  "schema_version": "tour_sim.route.v1",
+  "route_id": "sf_gallery_10min",
+  "venue_id": "asian_art_sf",
+  "title": "陶器、织物与书画三厅漫游",
+  "duration_s": 600,
+  "task_profile": {
+    "start_command": "开始导览10分钟"
+  },
+  "waypoints": [
+    {
+      "t_s": 0,
+      "x_m": 5,
+      "y_m": 10,
+      "yaw_deg": 310,
+      "pitch_deg": -7,
+      "gait": "STOPPED",
+      "crowd_density": 0.2,
+      "facing": "东北",
+      "note": "陶器厅入口"
+    },
+    {
+      "t_s": 35,
+      "x_m": 5,
+      "y_m": 10,
+      "yaw_deg": 310,
+      "pitch_deg": -7,
+      "gait": "SLOW_WALK",
+      "crowd_density": 0.23,
+      "facing": "东北",
+      "note": "挪步"
+    },
+    {
+      "t_s": 45,
+      "x_m": 10,
+      "y_m": 10,
+      "yaw_deg": 270,
+      "pitch_deg": -8,
+      "gait": "STOPPED",
+      "crowd_density": 0.18,
+      "facing": "北",
+      "note": "青釉罐"
+    },
+    {
+      "t_s": 159,
+      "x_m": 10,
+      "y_m": 10,
+      "yaw_deg": 270,
+      "pitch_deg": -8,
+      "gait": "STOPPED",
+      "crowd_density": 0.22,
+      "facing": "北",
+      "note": "转向门洞"
+    },
+    {
+      "t_s": 160,
+      "x_m": 10,
+      "y_m": 10,
+      "yaw_deg": 0,
+      "pitch_deg": 0,
+      "gait": "NORMAL_WALK",
+      "crowd_density": 0.24,
+      "facing": "东",
+      "note": "前往织物厅"
+    },
+    {
+      "t_s": 180,
+      "x_m": 30,
+      "y_m": 10,
+      "yaw_deg": 0,
+      "pitch_deg": 0,
+      "gait": "STOPPED",
+      "crowd_density": 0.31,
+      "facing": "东",
+      "note": "进入织物厅"
+    },
+    {
+      "t_s": 181,
+      "x_m": 30,
+      "y_m": 10,
+      "yaw_deg": 270,
+      "pitch_deg": -6,
+      "gait": "STOPPED",
+      "crowd_density": 0.24,
+      "facing": "北",
+      "note": "看织锦"
+    },
+    {
+      "t_s": 348,
+      "x_m": 30,
+      "y_m": 10,
+      "yaw_deg": 270,
+      "pitch_deg": -6,
+      "gait": "STOPPED",
+      "crowd_density": 0.3,
+      "facing": "北",
+      "note": "转向门洞"
+    },
+    {
+      "t_s": 349,
+      "x_m": 30,
+      "y_m": 10,
+      "yaw_deg": 0,
+      "pitch_deg": 0,
+      "gait": "NORMAL_WALK",
+      "crowd_density": 0.32,
+      "facing": "东",
+      "note": "前往书画厅"
+    },
+    {
+      "t_s": 369,
+      "x_m": 50,
+      "y_m": 10,
+      "yaw_deg": 0,
+      "pitch_deg": 0,
+      "gait": "STOPPED",
+      "crowd_density": 0.28,
+      "facing": "东",
+      "note": "进入书画厅"
+    },
+    {
+      "t_s": 370,
+      "x_m": 50,
+      "y_m": 10,
+      "yaw_deg": 270,
+      "pitch_deg": -3,
+      "gait": "STOPPED",
+      "crowd_density": 0.19,
+      "facing": "北",
+      "note": "看山水画"
+    },
+    {
+      "t_s": 519,
+      "x_m": 50,
+      "y_m": 10,
+      "yaw_deg": 270,
+      "pitch_deg": -3,
+      "gait": "SLOW_WALK",
+      "crowd_density": 0.23,
+      "facing": "北",
+      "note": "侧看"
+    },
+    {
+      "t_s": 525,
+      "x_m": 53,
+      "y_m": 10,
+      "yaw_deg": 244,
+      "pitch_deg": -4,
+      "gait": "STOPPED",
+      "crowd_density": 0.19,
+      "facing": "西北",
+      "note": "看展柜"
+    },
+    {
+      "t_s": 600,
+      "x_m": 53,
+      "y_m": 10,
+      "yaw_deg": 244,
+      "pitch_deg": -4,
+      "gait": "STOPPED",
+      "crowd_density": 0.22,
+      "facing": "西北",
+      "note": "结束"
+    }
+  ],
+  "events": [
+    {
+      "t_s": 2,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 55,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 158,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 159,
+      "kind": "turn_head",
+      "yaw_deg": 0,
+      "pitch_deg": 0,
+      "duration_s": 1
+    },
+    {
+      "t_s": 180,
+      "kind": "turn_head",
+      "yaw_deg": 270,
+      "pitch_deg": -6,
+      "duration_s": 1
+    },
+    {
+      "t_s": 196,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 275,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 347,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 348,
+      "kind": "turn_head",
+      "yaw_deg": 0,
+      "pitch_deg": 0,
+      "duration_s": 1
+    },
+    {
+      "t_s": 369,
+      "kind": "turn_head",
+      "yaw_deg": 270,
+      "pitch_deg": -3,
+      "duration_s": 1
+    },
+    {
+      "t_s": 386,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 464,
+      "kind": "remaining_time",
+      "text": "导览还剩多久"
+    },
+    {
+      "t_s": 542,
+      "kind": "photo_capture"
+    }
+  ],
+  "crowd_agents": []
+}

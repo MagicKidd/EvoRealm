@@ -1,0 +1,102 @@
+{
+  "schema_version": "tour_sim.scenario_intent.v1",
+  "venue_id": "pit1",
+  "source_text": "纯子系统专项 S2（动态口令交接与履约兑现，纯导览控制零知识问答零拍照）：东端高台无口令开讲停留四十五秒；快步到纵队停留八十秒，停稳八秒发口令「后面讲短点，我赶高铁还剩六分钟，只挑眼前最核心的说」；常走到北侧俑阵停留八十秒，停稳十秒发口令「我带着七岁小朋友呢，后面讲得生动好玩点、多讲点故事，别太学术啊」；快步到西侧修复台停留至结束，停稳十秒发口令「后面多讲点兵器工艺，少讲陶片修复」。核验交接零漏出与后续篇幅压缩、亲子去学术、题材偏移真实履约。",
+  "title": "子系统专项 S2 · 动态口令交接与履约兑现（纯控制）",
+  "guide_minutes": null,
+  "duration_s": 480,
+  "seed": 4502,
+  "env": {
+    "target": "demo",
+    "profile": "glasses_v1_digital_twin",
+    "voice": "female-shaonv",
+    "noise": "hall",
+    "signal": {
+      "ble": "standard",
+      "wifi": "full"
+    },
+    "crowd": "normal",
+    "photo_pack": null,
+    "photo_size": "480×270",
+    "auto_capture": false,
+    "natural_head": false,
+    "lighting": "normal",
+    "entry_mode": "east_arrival",
+    "approach_from_east": true,
+    "commandless_start": true,
+    "head_yaw_enabled": false,
+    "on_demand_capture": true,
+    "motion_auto_recog": true,
+    "stop_while_speaking": false,
+    "wait_for_end": false,
+    "v1_faults": {
+      "camera_busy": false,
+      "cold_start_ms": 0,
+      "dense_beacons": false,
+      "gps_stale_replay": false,
+      "silent_drop": false,
+      "unbound_first": false,
+      "upload_slow_ms": 0
+    }
+  },
+  "stops": [
+    {
+      "id": "s1_east",
+      "point": "east",
+      "hold_s": 45
+    },
+    {
+      "id": "s2_column",
+      "point": "column",
+      "via": "north",
+      "pace": "fast",
+      "hold_s": 80
+    },
+    {
+      "id": "s3_north161",
+      "point": "north161",
+      "via": "north",
+      "pace": "normal",
+      "hold_s": 80
+    },
+    {
+      "id": "s4_repair",
+      "point": "repair",
+      "via": "north",
+      "pace": "fast",
+      "hold_s": "rest"
+    }
+  ],
+  "events": [
+    {
+      "id": "e1_ctrl_short_6min",
+      "kind": "user_question",
+      "when": {
+        "stop": "s2_column",
+        "offset_s": 8
+      },
+      "with_photo": false,
+      "text": "后面讲短点，我赶高铁还剩六分钟，只挑眼前最核心的说"
+    },
+    {
+      "id": "e2_ctrl_child_story",
+      "kind": "user_question",
+      "when": {
+        "stop": "s3_north161",
+        "offset_s": 10
+      },
+      "with_photo": false,
+      "text": "我带着七岁小朋友呢，后面讲得生动好玩点、多讲点故事，别太学术啊"
+    },
+    {
+      "id": "e3_ctrl_theme_weapon",
+      "kind": "user_question",
+      "when": {
+        "stop": "s4_repair",
+        "offset_s": 10
+      },
+      "with_photo": false,
+      "text": "后面多讲点兵器工艺，少讲陶片修复"
+    }
+  ]
+}

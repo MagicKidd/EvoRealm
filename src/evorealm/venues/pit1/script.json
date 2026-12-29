@@ -1,0 +1,55 @@
+{
+  "schema_version": "tour_script_v1",
+  "meta": {
+    "venue_id": "pit1",
+    "name": "Terracotta Pit 1 · Public Simulation Reference Deck",
+    "commission_s": 2400
+  },
+  "items": [
+    {
+      "id": "M01",
+      "title": "东台前锋全景 · Vanguard Overlook",
+      "zone": "east_platform",
+      "tier": "core",
+      "delegate_entry": "entry_east_vanguard",
+      "text_zh": "你已站上东端高台。脚下深五米的坑道里，三排横列步兵正面向东方担任前锋，身后三十八路纵队一直铺向西端。",
+      "text_en": "You have arrived at the East Overlook. Five meters below, three vanguard infantry rows face east, guarding thirty-eight battle columns stretching west."
+    },
+    {
+      "id": "M02",
+      "title": "北廊侧翼警戒 · North Flank Guard",
+      "zone": "north_corridor_front",
+      "tier": "core",
+      "delegate_entry": "entry_north_flank",
+      "text_zh": "沿着北廊往前走，注意右侧边缘的侧翼纵队——他们面朝北侧外墙警戒，专门防止敌人从侧翼包抄主力。",
+      "text_en": "Walking down the North Corridor, notice the outer flank column facing north—positioned specifically to guard the army against a side ambush."
+    },
+    {
+      "id": "M03",
+      "title": "夯土隔墙与探方 · Rammed-Earth Partitions",
+      "zone": "north_corridor_mid",
+      "tier": "core",
+      "delegate_entry": "entry_rammed_earth",
+      "text_zh": "这一段能清楚看见十道夯土隔墙的断面。当年工匠先筑隔墙、搭棚木，再把陶俑放进巷道，顶部坍塌后反而留下了清晰的层理。",
+      "text_en": "Here along the mid-corridor trenches, ten rammed-earth partition walls reveal how builders constructed timber-roofed tunnels around the warriors."
+    },
+    {
+      "id": "M04",
+      "title": "西端考古修复区 · West Restoration Floor",
+      "zone": "west_restoration",
+      "tier": "core",
+      "delegate_entry": "entry_west_restoration",
+      "text_zh": "前面就是西端修复区。每一尊陶俑出土时往往碎成几十块，考古人员要按陶片厚度、弧度和内壁印记逐片编号拼对。",
+      "text_en": "Ahead lies the West Restoration Floor. Unearthed in dozens of shards, each figure is painstakingly matched by thickness and inner tool marks."
+    },
+    {
+      "id": "M05",
+      "title": "南廊回望与殿后 · South Return & Rear Guard",
+      "zone": "south_corridor",
+      "tier": "extended",
+      "delegate_entry": "entry_south_rear_guard",
+      "text_zh": "转入南廊回望整座军阵，西端最后一排陶俑特意面朝西方殿后，东前锋、南北翼、西后卫合围成严密的四面防御体系。",
+      "text_en": "Turning down the South Corridor, look back across the pit: the westernmost rank faces west as a rear guard, completing a four-sided defensive formation."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="212" viewBox="0 0 1040 212" fill="none">
+  
+  <defs>
+    <pattern id="grid52" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M 52 0 L 0 0 0 52" fill="none" stroke="#FFFFFF" stroke-opacity="0.038" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="topGlow" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#6BFF4F" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#6BFF4F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#101628"/>
+      <stop offset="100%" stop-color="#0B0F1C"/>
+    </linearGradient>
+    <linearGradient id="greenCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11221D"/>
+      <stop offset="100%" stop-color="#0C1322"/>
+    </linearGradient>
+    <linearGradient id="redCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#21131D"/>
+      <stop offset="100%" stop-color="#0D1220"/>
+    </linearGradient>
+    <linearGradient id="btnGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6BFF4F"/>
+      <stop offset="100%" stop-color="#8EFF75"/>
+    </linearGradient>
+    
+  </defs>
+  <rect x="1" y="1" width="1038" height="210" rx="20" fill="url(#cardBg)" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1038" height="210" rx="20" fill="url(#grid52)"/>
+  <rect x="1" y="1" width="1038" height="210" rx="20" fill="url(#topGlow)"/>
+  
+  <g transform="translate(24, 18)">
+    <rect x="0" y="0" width="492" height="80" rx="14" fill="#12182B" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.2"/>
+    <circle cx="28" cy="28" r="13" fill="#6BFF4F" fill-opacity="0.18" stroke="#6BFF4F" stroke-opacity="0.55"/>
+    <text x="28" y="33" text-anchor="middle" fill="#8EFF75" font-family='"SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="12.5" font-weight="800">1</text>
+    <text x="52" y="32" fill="#F2F7FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="14" font-weight="800">盲评打分，绝不听内部借口</text>
+    <text x="20" y="59" fill="#C6D2E9" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8">评测前彻底抹掉内部日志，裁判只看真实画面与听到的声音，杜绝大模型“自我表扬”。</text>
+  </g>
+  <g transform="translate(524, 18)">
+    <rect x="0" y="0" width="492" height="80" rx="14" fill="#12182B" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.2"/>
+    <circle cx="28" cy="28" r="13" fill="#6BFF4F" fill-opacity="0.18" stroke="#6BFF4F" stroke-opacity="0.55"/>
+    <text x="28" y="33" text-anchor="middle" fill="#8EFF75" font-family='"SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="12.5" font-weight="800">2</text>
+    <text x="52" y="32" fill="#F2F7FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="14" font-weight="800">一眼分清该修哪里</text>
+    <text x="20" y="59" fill="#C6D2E9" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8">直接帮编程 Agent 分清是回答策略笨、视线被人群挡住还瞎编，还是断网恢复太慢。</text>
+  </g>
+  <g transform="translate(24, 112)">
+    <rect x="0" y="0" width="492" height="80" rx="14" fill="#12182B" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.2"/>
+    <circle cx="28" cy="28" r="13" fill="#6BFF4F" fill-opacity="0.18" stroke="#6BFF4F" stroke-opacity="0.55"/>
+    <text x="28" y="33" text-anchor="middle" fill="#8EFF75" font-family='"SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="12.5" font-weight="800">3</text>
+    <text x="52" y="32" fill="#F2F7FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="14" font-weight="800">考题库越攒越厚，绝不忘老教训</text>
+    <text x="20" y="59" fill="#C6D2E9" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8">每次无论是虚拟人还是你亲自操控角色抓出的问题，都会变成永久考题世代留存。</text>
+  </g>
+  <g transform="translate(524, 112)">
+    <rect x="0" y="0" width="492" height="80" rx="14" fill="#12182B" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.2"/>
+    <circle cx="28" cy="28" r="13" fill="#6BFF4F" fill-opacity="0.18" stroke="#6BFF4F" stroke-opacity="0.55"/>
+    <text x="28" y="33" text-anchor="middle" fill="#8EFF75" font-family='"SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="12.5" font-weight="800">4</text>
+    <text x="52" y="32" fill="#F2F7FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="14" font-weight="800">新老考题同场对比，真变强才升级</text>
+    <text x="20" y="59" fill="#C6D2E9" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8">Claude Code 或 Codex 改完代码后与上一代同场过招：修好新问题且不丢老分才放行。</text>
+  </g>
+</svg>

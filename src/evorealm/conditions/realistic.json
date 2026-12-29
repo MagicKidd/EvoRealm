@@ -1,0 +1,31 @@
+{
+  "schema_version": "tour_sim.condition.v1",
+  "condition_id": "realistic",
+  "name": "常规噪声",
+  "device_profile": "full_motion_ble",
+  "apk_version": "v10-enhanced-sim",
+  "motion_engine": {
+    "profile": "adult_v46m3",
+    "heartbeat_s": 5
+  },
+  "ble": {
+    "scan_interval_s": 2,
+    "drift_probability": 0.025,
+    "dropout_probability": 0.035,
+    "scan_seq_enabled": true
+  },
+  "vlm": {
+    "latency_s": [
+      1.5,
+      4
+    ],
+    "failure_probability": 0.04
+  },
+  "playback": {
+    "startup_s": [
+      1,
+      2
+    ]
+  },
+  "seed": 4613
+}

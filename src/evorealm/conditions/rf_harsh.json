@@ -1,0 +1,60 @@
+{
+  "schema_version": "tour_sim.condition.v1",
+  "condition_id": "rf_harsh",
+  "name": "强射频干扰与连续遮挡",
+  "device_profile": "full_motion_ble",
+  "apk_version": "v10-enhanced-sim",
+  "motion_engine": {
+    "profile": "adult_v46m3",
+    "heartbeat_s": 5
+  },
+  "ble": {
+    "scan_interval_s": 2,
+    "drift_probability": 0.025,
+    "dropout_probability": 0.12,
+    "scan_seq_enabled": true,
+    "physical_rf": true,
+    "filter_s": 5,
+    "float_distance_dedup": true,
+    "dead_beacon_ratio": 0.2,
+    "lockon_probability": 0.09,
+    "blackout_probability": 0.04
+  },
+  "vlm": {
+    "latency_s": [
+      1.5,
+      12
+    ],
+    "failure_probability": 0.04,
+    "unknown_rate": 0.08,
+    "cross_zone_fp_rate": 0.05,
+    "backlight_fn_rate": 0.12,
+    "malformed_rate": 0.02,
+    "precision_rate": 0.12
+  },
+  "playback": {
+    "startup_s": [
+      1,
+      2
+    ],
+    "continue_on_disconnect": true
+  },
+  "seed": 4613,
+  "upload_latency_s": [
+    1,
+    4
+  ],
+  "auto_stop_recognition": true,
+  "attach_ble_loss_s": 12,
+  "continuous_crowd": true,
+  "llm": {
+    "latency_s": [
+      1.5,
+      12
+    ],
+    "failure_probability": 0.02,
+    "chunk_chars": 14,
+    "chunk_interval_s": 0.15,
+    "asr_probability": 0.5
+  }
+}

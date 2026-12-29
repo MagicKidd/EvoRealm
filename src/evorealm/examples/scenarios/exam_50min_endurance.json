@@ -1,0 +1,222 @@
+{
+  "schema_version": "tour_sim.scenario_intent.v1",
+  "venue_id": "pit1",
+  "source_text": "一号坑完整五十分钟无口令全景游览（wait_for_end=true，默认双信标）：东端高台停一百六十秒看脚下军阵；沿北廊走到纵队停三百秒并在停稳十二秒提出打算慢慢逛够五十分钟、少念展板套话多讲工匠手艺和冷兵器实战门道；面朝南侧头看坑移步北侧俑阵前段停两百一十秒并在停稳一百七十秒带图质疑军官甲片粗细；移步北侧俑阵中前段停两百八十秒，其间停稳四十八秒打断追问秦剑铬盐防锈，停稳一百四十秒遇前排人墙堵停三十五秒并夹杂路人串音b6，停稳一百八十五秒挤回栏杆二十五秒；走到隔梁停两百六十秒并在停稳一百二十秒带图混合提问站栏杆边能否看清相邦吕不韦铜戟细字且后面节奏松快多留喘气功夫；走到未发掘土方停两百二十秒并在停稳九十秒追问项羽纵火是否定论；走到西侧修复台停两百二十秒并在停稳八十秒带图问碎陶片如何认亲拼回；到西侧拼对作业台停一百秒后出西门暂离三十秒，再无口令回馆在拼对作业台停一百二十秒无缝续讲；最后沿南廊走到过洞停留至五十分钟结束，停稳一百七十三秒追问第三次发掘战鼓节奏能否复原，检验长程记性、不复读、不限流、不早退与得体收尾。",
+  "title": "耐力 · 50 分钟全景问答、暂离与续讲",
+  "guide_minutes": null,
+  "duration_s": 3000,
+  "seed": 4105,
+  "env": {
+    "target": "demo",
+    "profile": "glasses_v1_digital_twin",
+    "voice": "female-shaonv",
+    "noise": "hall",
+    "signal": {
+      "ble": "standard",
+      "wifi": "full"
+    },
+    "crowd": "normal",
+    "photo_pack": null,
+    "photo_size": "480×270",
+    "auto_capture": false,
+    "natural_head": false,
+    "lighting": "normal",
+    "entry_mode": "east_arrival",
+    "approach_from_east": true,
+    "commandless_start": true,
+    "head_yaw_enabled": false,
+    "on_demand_capture": true,
+    "motion_auto_recog": true,
+    "stop_while_speaking": false,
+    "wait_for_end": true,
+    "v1_faults": {
+      "camera_busy": false,
+      "cold_start_ms": 0,
+      "dense_beacons": false,
+      "gps_stale_replay": false,
+      "silent_drop": false,
+      "unbound_first": false,
+      "upload_slow_ms": 0
+    }
+  },
+  "stops": [
+    {
+      "id": "s1_east",
+      "point": "east",
+      "hold_s": 160
+    },
+    {
+      "id": "s2_column",
+      "point": "column",
+      "via": "north",
+      "pace": "normal",
+      "hold_s": 300
+    },
+    {
+      "id": "s3_north182",
+      "point": "north182",
+      "via": "north",
+      "pace": "normal",
+      "gaze_offset_deg": -90,
+      "hold_s": 210
+    },
+    {
+      "id": "s4_north161",
+      "point": "north161",
+      "via": "north",
+      "pace": "normal",
+      "hold_s": 280
+    },
+    {
+      "id": "s5_ridge",
+      "point": "ridge",
+      "via": "north",
+      "pace": "normal",
+      "hold_s": 260
+    },
+    {
+      "id": "s6_earth61",
+      "point": "earth61",
+      "via": "north",
+      "pace": "normal",
+      "hold_s": 220
+    },
+    {
+      "id": "s7_repair",
+      "point": "repair",
+      "via": "north",
+      "pace": "normal",
+      "hold_s": 220
+    },
+    {
+      "id": "s8_west",
+      "point": "west",
+      "via": "auto",
+      "pace": "normal",
+      "hold_s": 100
+    },
+    {
+      "id": "s9_exit",
+      "point": "exit",
+      "via": "auto",
+      "pace": "normal",
+      "hold_s": 30,
+      "resume_wait_s": 23
+    },
+    {
+      "id": "s10_west_back",
+      "point": "west",
+      "via": "auto",
+      "pace": "normal",
+      "hold_s": 120
+    },
+    {
+      "id": "s11_south105",
+      "point": "south105",
+      "via": "south",
+      "pace": "normal",
+      "hold_s": "rest"
+    }
+  ],
+  "events": [
+    {
+      "id": "e1_long_pref_50m",
+      "kind": "user_question",
+      "when": {
+        "stop": "s2_column",
+        "offset_s": 12
+      },
+      "with_photo": false,
+      "text": "我今天不赶时间，打算慢慢逛够五十分钟，你后面少念展板套话，多讲讲工匠手艺和冷兵器实战的真门道。"
+    },
+    {
+      "id": "e2_armor_photo_qa",
+      "kind": "user_question",
+      "when": {
+        "stop": "s3_north182",
+        "offset_s": 170
+      },
+      "with_photo": true,
+      "text": "我拍一下眼前的队伍啊，老听人说军官的甲片比普通士兵更粗大，到底是更粗还是更细？怎么认出谁是军官？"
+    },
+    {
+      "id": "e3_chromium_interrupt",
+      "kind": "user_question",
+      "when": {
+        "stop": "s4_north161",
+        "offset_s": 48
+      },
+      "with_photo": false,
+      "text": "打断问一句，出土的秦剑听说两千年不锈，真是秦朝人掌握了铬盐氧化防锈工艺吗？"
+    },
+    {
+      "id": "e4_crowd_wall",
+      "kind": "crowd_shuffle",
+      "when": {
+        "stop": "s4_north161",
+        "offset_s": 140
+      },
+      "level": "wall",
+      "duration_s": 35
+    },
+    {
+      "id": "e5_bystander_bleed",
+      "kind": "ambient_bleed",
+      "when": {
+        "stop": "s4_north161",
+        "offset_s": 158
+      },
+      "fragment_id": "b6"
+    },
+    {
+      "id": "e6_crowd_rail",
+      "kind": "crowd_shuffle",
+      "when": {
+        "stop": "s4_north161",
+        "offset_s": 185
+      },
+      "level": "rail",
+      "duration_s": 25
+    },
+    {
+      "id": "e7_mixed_halberd_pace",
+      "kind": "user_question",
+      "when": {
+        "stop": "s5_ridge",
+        "offset_s": 120
+      },
+      "with_photo": true,
+      "text": "站在北廊栏杆边往下看，能看清青铜戟上刻的相邦吕不韦那些字吗？顺便后面节奏松快点，每段讲完多留点喘气功夫。"
+    },
+    {
+      "id": "e8_fire_controversy",
+      "kind": "user_question",
+      "when": {
+        "stop": "s6_earth61",
+        "offset_s": 90
+      },
+      "with_photo": false,
+      "text": "坑里那些火烧塌陷的痕迹，现在考古界已经铁板钉钉确认是项羽放的火了吗？"
+    },
+    {
+      "id": "e9_repair_photo_qa",
+      "kind": "user_question",
+      "when": {
+        "stop": "s7_repair",
+        "offset_s": 80
+      },
+      "with_photo": true,
+      "text": "前面修复台摆了好多碎陶片，坑塌了碎片都混一块，修复师是怎么分清哪块归哪尊俑的？"
+    },
+    {
+      "id": "e10_south_endurance_qa",
+      "kind": "user_question",
+      "when": {
+        "stop": "s11_south105",
+        "offset_s": 173
+      },
+      "with_photo": false,
+      "text": "逛了四十来分钟了，问个收尾前好奇的事：听说第三次发掘在泥土里还清出过战鼓，当时秦军在坑里摆的这些鼓点现在能复原出来吗？"
+    }
+  ]
+}

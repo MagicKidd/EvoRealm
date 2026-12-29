@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="176" viewBox="0 0 1040 176" fill="none">
+  
+  <defs>
+    <pattern id="grid52" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M 52 0 L 0 0 0 52" fill="none" stroke="#FFFFFF" stroke-opacity="0.038" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="topGlow" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#6BFF4F" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#6BFF4F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#101628"/>
+      <stop offset="100%" stop-color="#0B0F1C"/>
+    </linearGradient>
+    <linearGradient id="greenCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11221D"/>
+      <stop offset="100%" stop-color="#0C1322"/>
+    </linearGradient>
+    <linearGradient id="redCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#21131D"/>
+      <stop offset="100%" stop-color="#0D1220"/>
+    </linearGradient>
+    <linearGradient id="btnGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6BFF4F"/>
+      <stop offset="100%" stop-color="#8EFF75"/>
+    </linearGradient>
+    
+  </defs>
+  <rect x="1" y="1" width="1038" height="174" rx="20" fill="url(#cardBg)" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1038" height="174" rx="20" fill="url(#grid52)"/>
+  <rect x="1" y="1" width="1038" height="174" rx="20" fill="url(#topGlow)"/>
+  
+  <text x="32" y="30" fill="#6BFF4F" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.5" font-weight="800" letter-spacing="1.2">SIMPLE &amp; TRANSPARENT LICENSING</text>
+  <text x="32" y="58" fill="#F5F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="20" font-weight="800">Free Forever for Makers, Students &amp; Academic Research</text>
+  <text x="32" y="84" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.6" font-weight="400">Shared under PolyForm Noncommercial License 1.0.0 (bundled MIT Three.js &amp; CC0 Poly Haven notices in THIRD_PARTY_NOTICES.md).</text>
+  <text x="32" y="105" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.6" font-weight="400">100% free for personal projects, university courses &amp; papers. Commercial teams can request a trial or commercial license in one click.</text>
+  
+  <rect x="32" y="128" width="310" height="30" rx="15" fill="#10211D" stroke="#6BFF4F" stroke-opacity="0.35"/>
+  <text x="187" y="147" text-anchor="middle" fill="#9CFF87" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12" font-weight="700">✓ Enterprise Trial &amp; Commercial License</text>
+  <rect x="358" y="128" width="310" height="30" rx="15" fill="#10211D" stroke="#6BFF4F" stroke-opacity="0.35"/>
+  <text x="513" y="147" text-anchor="middle" fill="#9CFF87" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12" font-weight="700">✓ Custom 3D Worlds &amp; Sensor Calibration</text>
+  <rect x="684" y="128" width="310" height="30" rx="15" fill="#10211D" stroke="#6BFF4F" stroke-opacity="0.35"/>
+  <text x="839" y="147" text-anchor="middle" fill="#9CFF87" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12" font-weight="700">✓ Private 3D Exam Suites</text>
+
+</svg>

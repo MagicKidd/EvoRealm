@@ -1,0 +1,402 @@
+{
+  "schema_version": "tour_sim.route.v1",
+  "venue_id": "pit1",
+  "duration_s": 1200,
+  "waypoints": [
+    {
+      "t_s": 0,
+      "x_m": 248,
+      "y_m": 36,
+      "yaw_deg": 180,
+      "pitch_deg": -13,
+      "gait": "STOPPED",
+      "crowd_density": 0.46,
+      "facing": "沿线",
+      "note": "东端高台"
+    },
+    {
+      "t_s": 153,
+      "x_m": 248,
+      "y_m": 36,
+      "yaw_deg": 180,
+      "pitch_deg": -13,
+      "gait": "STOPPED",
+      "crowd_density": 0.46,
+      "facing": "沿线",
+      "note": "转身"
+    },
+    {
+      "t_s": 156,
+      "x_m": 248,
+      "y_m": 36,
+      "yaw_deg": 90,
+      "pitch_deg": -5,
+      "gait": "NORMAL_WALK",
+      "crowd_density": 0.46,
+      "facing": "沿线",
+      "note": "沿线行走"
+    },
+    {
+      "t_s": 183,
+      "x_m": 248,
+      "y_m": 69,
+      "yaw_deg": 90,
+      "pitch_deg": -5,
+      "gait": "STOPPED",
+      "crowd_density": 0.46,
+      "facing": "沿线",
+      "note": "转身"
+    },
+    {
+      "t_s": 186,
+      "x_m": 248,
+      "y_m": 69,
+      "yaw_deg": 180,
+      "pitch_deg": -5,
+      "gait": "NORMAL_WALK",
+      "crowd_density": 0.46,
+      "facing": "沿线",
+      "note": "沿线行走"
+    },
+    {
+      "t_s": 242,
+      "x_m": 183,
+      "y_m": 69,
+      "yaw_deg": 180,
+      "pitch_deg": -5,
+      "gait": "STOPPED",
+      "crowd_density": 0.46,
+      "facing": "沿线",
+      "note": "转身"
+    },
+    {
+      "t_s": 245,
+      "x_m": 183,
+      "y_m": 69,
+      "yaw_deg": 270,
+      "pitch_deg": -13,
+      "gait": "STOPPED",
+      "crowd_density": 0.46,
+      "facing": "沿线",
+      "note": "前锋与步兵"
+    },
+    {
+      "t_s": 392,
+      "x_m": 183,
+      "y_m": 69,
+      "yaw_deg": 270,
+      "pitch_deg": -13,
+      "gait": "STOPPED",
+      "crowd_density": 0.46,
+      "facing": "沿线",
+      "note": "转身"
+    },
+    {
+      "t_s": 395,
+      "x_m": 183,
+      "y_m": 69,
+      "yaw_deg": 180,
+      "pitch_deg": -5,
+      "gait": "NORMAL_WALK",
+      "crowd_density": 0.46,
+      "facing": "沿线",
+      "note": "沿线行走"
+    },
+    {
+      "t_s": 445,
+      "x_m": 125,
+      "y_m": 69,
+      "yaw_deg": 180,
+      "pitch_deg": -5,
+      "gait": "STOPPED",
+      "crowd_density": 0.46,
+      "facing": "沿线",
+      "note": "转身"
+    },
+    {
+      "t_s": 448,
+      "x_m": 125,
+      "y_m": 69,
+      "yaw_deg": 270,
+      "pitch_deg": -13,
+      "gait": "STOPPED",
+      "crowd_density": 0.46,
+      "facing": "沿线",
+      "note": "车马遗迹"
+    },
+    {
+      "t_s": 601,
+      "x_m": 125,
+      "y_m": 69,
+      "yaw_deg": 270,
+      "pitch_deg": -13,
+      "gait": "STOPPED",
+      "crowd_density": 0.46,
+      "facing": "沿线",
+      "note": "转身"
+    },
+    {
+      "t_s": 604,
+      "x_m": 125,
+      "y_m": 69,
+      "yaw_deg": 180,
+      "pitch_deg": -5,
+      "gait": "NORMAL_WALK",
+      "crowd_density": 0.46,
+      "facing": "沿线",
+      "note": "沿线行走"
+    },
+    {
+      "t_s": 656,
+      "x_m": 65,
+      "y_m": 69,
+      "yaw_deg": 180,
+      "pitch_deg": -5,
+      "gait": "STOPPED",
+      "crowd_density": 0.46,
+      "facing": "沿线",
+      "note": "转身"
+    },
+    {
+      "t_s": 659,
+      "x_m": 65,
+      "y_m": 69,
+      "yaw_deg": 270,
+      "pitch_deg": -13,
+      "gait": "STOPPED",
+      "crowd_density": 0.46,
+      "facing": "沿线",
+      "note": "中军阵列"
+    },
+    {
+      "t_s": 832,
+      "x_m": 65,
+      "y_m": 69,
+      "yaw_deg": 270,
+      "pitch_deg": -13,
+      "gait": "STOPPED",
+      "crowd_density": 0.46,
+      "facing": "沿线",
+      "note": "转身"
+    },
+    {
+      "t_s": 835,
+      "x_m": 65,
+      "y_m": 69,
+      "yaw_deg": 180,
+      "pitch_deg": -5,
+      "gait": "NORMAL_WALK",
+      "crowd_density": 0.46,
+      "facing": "沿线",
+      "note": "沿线行走"
+    },
+    {
+      "t_s": 882,
+      "x_m": 11,
+      "y_m": 69,
+      "yaw_deg": 180,
+      "pitch_deg": -5,
+      "gait": "STOPPED",
+      "crowd_density": 0.46,
+      "facing": "沿线",
+      "note": "转身"
+    },
+    {
+      "t_s": 885,
+      "x_m": 11,
+      "y_m": 69,
+      "yaw_deg": 270,
+      "pitch_deg": -5,
+      "gait": "NORMAL_WALK",
+      "crowd_density": 0.46,
+      "facing": "沿线",
+      "note": "沿线行走"
+    },
+    {
+      "t_s": 905,
+      "x_m": 11,
+      "y_m": 44,
+      "yaw_deg": 270,
+      "pitch_deg": -5,
+      "gait": "STOPPED",
+      "crowd_density": 0.46,
+      "facing": "沿线",
+      "note": "转身"
+    },
+    {
+      "t_s": 908,
+      "x_m": 11,
+      "y_m": 44,
+      "yaw_deg": 0,
+      "pitch_deg": -13,
+      "gait": "STOPPED",
+      "crowd_density": 0.46,
+      "facing": "沿线",
+      "note": "修复区"
+    },
+    {
+      "t_s": 1147,
+      "x_m": 11,
+      "y_m": 44,
+      "yaw_deg": 0,
+      "pitch_deg": -13,
+      "gait": "STOPPED",
+      "crowd_density": 0.46,
+      "facing": "沿线",
+      "note": "转身"
+    },
+    {
+      "t_s": 1150,
+      "x_m": 11,
+      "y_m": 44,
+      "yaw_deg": 270,
+      "pitch_deg": -5,
+      "gait": "NORMAL_WALK",
+      "crowd_density": 0.46,
+      "facing": "沿线",
+      "note": "沿线行走"
+    },
+    {
+      "t_s": 1157,
+      "x_m": 11,
+      "y_m": 36,
+      "yaw_deg": 270,
+      "pitch_deg": -5,
+      "gait": "STOPPED",
+      "crowd_density": 0.46,
+      "facing": "沿线",
+      "note": "转身"
+    },
+    {
+      "t_s": 1160,
+      "x_m": 11,
+      "y_m": 36,
+      "yaw_deg": 180,
+      "pitch_deg": -5,
+      "gait": "NORMAL_WALK",
+      "crowd_density": 0.46,
+      "facing": "沿线",
+      "note": "沿线行走"
+    },
+    {
+      "t_s": 1167,
+      "x_m": 4,
+      "y_m": 36,
+      "yaw_deg": 180,
+      "pitch_deg": -5,
+      "gait": "STOPPED",
+      "crowd_density": 0.46,
+      "facing": "沿线",
+      "note": "转身"
+    },
+    {
+      "t_s": 1170,
+      "x_m": 4,
+      "y_m": 36,
+      "yaw_deg": 180,
+      "pitch_deg": -13,
+      "gait": "STOPPED",
+      "crowd_density": 0.1,
+      "facing": "沿线",
+      "note": "西门出口"
+    },
+    {
+      "t_s": 1200,
+      "x_m": 4,
+      "y_m": 36,
+      "yaw_deg": 180,
+      "pitch_deg": -13,
+      "gait": "STOPPED",
+      "crowd_density": 0.1,
+      "facing": "沿线",
+      "note": "西门出口"
+    }
+  ],
+  "events": [
+    {
+      "t_s": 65,
+      "kind": "user_question",
+      "text": "图里最前面的士兵为什么没穿铠甲？",
+      "with_photo": true
+    },
+    {
+      "t_s": 101,
+      "kind": "ambient_bleed",
+      "fragment_id": "b7",
+      "after_speech_s": 10
+    },
+    {
+      "t_s": 260,
+      "kind": "user_question",
+      "text": "这些兵马俑原来都有彩绘吗？"
+    },
+    {
+      "t_s": 262,
+      "kind": "user_question",
+      "text": "这些兵马俑原来都有彩绘吗？"
+    },
+    {
+      "t_s": 340,
+      "kind": "user_question",
+      "text": "照片里这些土墙有什么用？",
+      "with_photo": true
+    },
+    {
+      "t_s": 462,
+      "kind": "user_command",
+      "text": "安静"
+    },
+    {
+      "t_s": 502,
+      "kind": "user_command",
+      "text": "继续讲"
+    },
+    {
+      "t_s": 550,
+      "kind": "user_question",
+      "text": "图里这一排是战车的位置吗？",
+      "with_photo": true
+    },
+    {
+      "t_s": 552,
+      "kind": "user_question",
+      "text": "这一排是战车的位置吗？"
+    },
+    {
+      "t_s": 680,
+      "kind": "ambient_bleed",
+      "fragment_id": "b6",
+      "after_speech_s": 10
+    },
+    {
+      "kind": "network_disconnect",
+      "t_s": 760,
+      "duration_s": 8,
+      "min_remaining_s": 12,
+      "after_speech_s": 6
+    },
+    {
+      "t_s": 937,
+      "kind": "user_question",
+      "text": "这边的兵马俑是怎么修复的？",
+      "with_photo": true
+    },
+    {
+      "t_s": 1010,
+      "kind": "user_question",
+      "text": "兵马俑的彩绘在修复的时候怎么保护，能不能给我仔细讲一下？",
+      "asr_profile": "heavy"
+    },
+    {
+      "kind": "remaining_time",
+      "t_s": 1100
+    }
+  ],
+  "crowd_agents": [],
+  "route_id": "pit1_reg_qa_burst_20min",
+  "title": "S22 · 密集追问与打断",
+  "task_profile": {
+    "regression_suite": "s22",
+    "head_seed": 202601
+  }
+}

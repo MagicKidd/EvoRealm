@@ -1,0 +1,108 @@
+{
+  "schema_version": "tour_sim.scenario_intent.v1",
+  "venue_id": "pit1",
+  "source_text": "纯子系统专项 S4（话权礼让、零双迎宾、路人串音免疫、短暂摘镜与中途离馆回馆书签共存）：东端高台无口令入场停留五十秒验证进馆迎宾与主动导览零重叠零双迎宾；快步至纵队停留七十五秒，停稳十二秒注入路人串音 b6 验证零误抢答零误暂停，停稳四十二秒发一句极短口语插话「等一下，顺嘴问一句一号坑大概有多长？」验证即刻礼让、零叠加、不误锁暂停与答后干净恢复；快步到西侧拼对作业台停留四十秒，停稳十秒摘镜十五秒验证摘镜静默重戴恢复；走出西侧出口暂离二十五秒再返回拼对作业台停留至结束，验证书签保护与回馆续讲礼仪。",
+  "title": "子系统专项 S4 · 话权礼让与边界共存",
+  "guide_minutes": null,
+  "duration_s": 470,
+  "seed": 4504,
+  "env": {
+    "target": "demo",
+    "profile": "glasses_v1_digital_twin",
+    "voice": "female-shaonv",
+    "noise": "hall",
+    "signal": {
+      "ble": "standard",
+      "wifi": "full"
+    },
+    "crowd": "normal",
+    "photo_pack": null,
+    "photo_size": "480×270",
+    "auto_capture": false,
+    "natural_head": false,
+    "lighting": "normal",
+    "entry_mode": "east_arrival",
+    "approach_from_east": true,
+    "commandless_start": true,
+    "head_yaw_enabled": false,
+    "on_demand_capture": true,
+    "motion_auto_recog": true,
+    "stop_while_speaking": false,
+    "wait_for_end": false,
+    "v1_faults": {
+      "camera_busy": false,
+      "cold_start_ms": 0,
+      "dense_beacons": false,
+      "gps_stale_replay": false,
+      "silent_drop": false,
+      "unbound_first": false,
+      "upload_slow_ms": 0
+    }
+  },
+  "stops": [
+    {
+      "id": "s1_east",
+      "point": "east",
+      "hold_s": 50
+    },
+    {
+      "id": "s2_column",
+      "point": "column",
+      "via": "north",
+      "pace": "fast",
+      "hold_s": 75
+    },
+    {
+      "id": "s3_west",
+      "point": "west",
+      "via": "north",
+      "pace": "fast",
+      "hold_s": 40
+    },
+    {
+      "id": "s4_exit",
+      "point": "exit",
+      "via": "auto",
+      "pace": "normal",
+      "hold_s": 25,
+      "resume_wait_s": 23
+    },
+    {
+      "id": "s5_west_back",
+      "point": "west",
+      "via": "auto",
+      "pace": "normal",
+      "hold_s": "rest"
+    }
+  ],
+  "events": [
+    {
+      "id": "e1_bystander_bleed",
+      "kind": "ambient_bleed",
+      "when": {
+        "stop": "s2_column",
+        "offset_s": 12
+      },
+      "fragment_id": "b6"
+    },
+    {
+      "id": "e2_brief_fg_yield",
+      "kind": "user_question",
+      "when": {
+        "stop": "s2_column",
+        "offset_s": 42
+      },
+      "with_photo": false,
+      "text": "等一下，顺嘴问一句一号坑大概有多长？"
+    },
+    {
+      "id": "e3_unworn_brief",
+      "kind": "unworn",
+      "when": {
+        "stop": "s3_west",
+        "offset_s": 10
+      },
+      "duration_s": 15
+    }
+  ]
+}

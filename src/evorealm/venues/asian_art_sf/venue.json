@@ -1,0 +1,160 @@
+{
+  "schema_version": "tour_sim.venue.v1",
+  "venue_id": "asian_art_sf",
+  "name": "旧金山亚洲艺术博物馆（模拟展厅）",
+  "deployment_id": "asian-art-sf-simulation",
+  "script_ref": "script.json",
+  "bounds_m": {
+    "width": 60,
+    "depth": 20,
+    "ceiling_h": 5
+  },
+  "walkable_corridors": [
+    [
+      0,
+      7,
+      60,
+      13
+    ]
+  ],
+  "zones": [
+    {
+      "id": "clay",
+      "name": "陶器厅",
+      "bounds": [
+        0,
+        0,
+        20,
+        20
+      ],
+      "is_target_area": true,
+      "subzone_node_id": "陶器厅"
+    },
+    {
+      "id": "silk",
+      "name": "织物厅",
+      "bounds": [
+        20,
+        0,
+        40,
+        20
+      ],
+      "is_target_area": true,
+      "subzone_node_id": "织物厅"
+    },
+    {
+      "id": "ink",
+      "name": "书画厅",
+      "bounds": [
+        40,
+        0,
+        60,
+        20
+      ],
+      "is_target_area": true,
+      "subzone_node_id": "书画厅"
+    }
+  ],
+  "scene_3d": {
+    "archetype": "gallery_rooms",
+    "floor_color": "#cfbda5",
+    "rooms": [
+      {
+        "id": "clay",
+        "name": "陶器厅",
+        "bounds": [
+          0,
+          0,
+          20,
+          20
+        ]
+      },
+      {
+        "id": "silk",
+        "name": "织物厅",
+        "bounds": [
+          20,
+          0,
+          40,
+          20
+        ]
+      },
+      {
+        "id": "ink",
+        "name": "书画厅",
+        "bounds": [
+          40,
+          0,
+          60,
+          20
+        ]
+      }
+    ],
+    "partition_walls": [
+      [
+        20,
+        0,
+        20.2,
+        7
+      ],
+      [
+        20,
+        13,
+        20.2,
+        20
+      ],
+      [
+        40,
+        0,
+        40.2,
+        7
+      ],
+      [
+        40,
+        13,
+        40.2,
+        20
+      ]
+    ],
+    "landmarks": [
+      {
+        "x_m": 10,
+        "y_m": 4,
+        "node_id": "陶器厅",
+        "label": "青釉罐展柜"
+      },
+      {
+        "x_m": 30,
+        "y_m": 4,
+        "node_id": "织物厅",
+        "label": "织锦展柜"
+      },
+      {
+        "x_m": 50,
+        "y_m": 4,
+        "node_id": "书画厅",
+        "label": "山水画展柜"
+      }
+    ],
+    "visual_anchors": [
+      {
+        "x_m": 10,
+        "y_m": 4,
+        "node_id": "陶器厅",
+        "label": "青釉罐展柜"
+      },
+      {
+        "x_m": 30,
+        "y_m": 4,
+        "node_id": "织物厅",
+        "label": "织锦展柜"
+      },
+      {
+        "x_m": 50,
+        "y_m": 4,
+        "node_id": "书画厅",
+        "label": "山水画展柜"
+      }
+    ]
+  }
+}

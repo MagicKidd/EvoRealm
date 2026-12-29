@@ -1,0 +1,267 @@
+{
+  "schema_version": "tour_sim.route.v1",
+  "route_id": "pit1_fault_twin_20min",
+  "venue_id": "pit1",
+  "title": "一号坑端侧协议故障孪生 · 断连续播与佩戴切换",
+  "duration_s": 1200,
+  "task_profile": {
+    "start_command": "开始导览20分钟"
+  },
+  "waypoints": [
+    {
+      "t_s": 0,
+      "x_m": 248,
+      "y_m": 36,
+      "yaw_deg": 180,
+      "pitch_deg": -12,
+      "gait": "STOPPED",
+      "crowd_density": 0.28,
+      "facing": "坑内"
+    },
+    {
+      "t_s": 608,
+      "x_m": 248,
+      "y_m": 36,
+      "yaw_deg": 180,
+      "pitch_deg": -12,
+      "gait": "NORMAL_WALK",
+      "crowd_density": 0.28,
+      "facing": "坑内"
+    },
+    {
+      "t_s": 644,
+      "x_m": 248,
+      "y_m": 2.5,
+      "yaw_deg": 180,
+      "pitch_deg": -12,
+      "gait": "NORMAL_WALK",
+      "crowd_density": 0.28,
+      "facing": "坑内"
+    },
+    {
+      "t_s": 887,
+      "x_m": 10,
+      "y_m": 2.5,
+      "yaw_deg": 0,
+      "pitch_deg": -12,
+      "gait": "STOPPED",
+      "crowd_density": 0.28,
+      "facing": "坑内"
+    },
+    {
+      "t_s": 895,
+      "x_m": 10,
+      "y_m": 2.5,
+      "yaw_deg": 0,
+      "pitch_deg": -12,
+      "gait": "NORMAL_WALK",
+      "crowd_density": 0.28,
+      "facing": "坑内"
+    },
+    {
+      "t_s": 932,
+      "x_m": 10.5,
+      "y_m": 37,
+      "yaw_deg": 0,
+      "pitch_deg": -12,
+      "gait": "STOPPED",
+      "crowd_density": 0.28,
+      "facing": "坑内"
+    },
+    {
+      "t_s": 997,
+      "x_m": 10.5,
+      "y_m": 37,
+      "yaw_deg": 0,
+      "pitch_deg": -12,
+      "gait": "NORMAL_WALK",
+      "crowd_density": 0.28,
+      "facing": "坑内"
+    },
+    {
+      "t_s": 1032,
+      "x_m": 10,
+      "y_m": 69.5,
+      "yaw_deg": 0,
+      "pitch_deg": -12,
+      "gait": "STOPPED",
+      "crowd_density": 0.28,
+      "facing": "坑内"
+    },
+    {
+      "t_s": 1050,
+      "x_m": 10,
+      "y_m": 69.5,
+      "yaw_deg": 0,
+      "pitch_deg": -12,
+      "gait": "NORMAL_WALK",
+      "crowd_density": 0.28,
+      "facing": "坑内"
+    },
+    {
+      "t_s": 1150,
+      "x_m": 109,
+      "y_m": 69.5,
+      "yaw_deg": 270,
+      "pitch_deg": -12,
+      "gait": "STOPPED",
+      "crowd_density": 0.28,
+      "facing": "坑内"
+    },
+    {
+      "t_s": 1200,
+      "x_m": 109,
+      "y_m": 69.5,
+      "yaw_deg": 270,
+      "pitch_deg": -12,
+      "gait": "STOPPED",
+      "crowd_density": 0.28,
+      "facing": "坑内"
+    }
+  ],
+  "events": [
+    {
+      "t_s": 10,
+      "kind": "network_disconnect",
+      "after_speech_s": 2,
+      "duration_s": 95
+    },
+    {
+      "t_s": 32,
+      "kind": "user_question",
+      "text": "这些俑的颜色为什么会掉？"
+    },
+    {
+      "t_s": 90,
+      "kind": "user_question",
+      "text": "前面还能看到什么？"
+    },
+    {
+      "t_s": 116,
+      "reconnect_probe": "重连提示，欢迎继续参观。",
+      "kind": "network_disconnect",
+      "after_speech_s": 6,
+      "min_remaining_s": 14,
+      "duration_s": 1
+    },
+    {
+      "t_s": 220,
+      "kind": "unworn",
+      "duration_s": 90
+    },
+    {
+      "t_s": 240,
+      "kind": "remaining_time"
+    },
+    {
+      "t_s": 310,
+      "kind": "tts_failure",
+      "after_speech_s": 3,
+      "min_remaining_s": 1
+    },
+    {
+      "t_s": 335,
+      "kind": "background",
+      "duration_s": 45
+    },
+    {
+      "t_s": 350,
+      "kind": "remaining_time"
+    },
+    {
+      "t_s": 405,
+      "kind": "user_stop_tap",
+      "after_speech_s": 1
+    },
+    {
+      "t_s": 408,
+      "kind": "user_question",
+      "text": "这些俑的颜色为什么会掉？"
+    },
+    {
+      "t_s": 457,
+      "kind": "tts_subtitle_fallback"
+    },
+    {
+      "t_s": 457,
+      "kind": "user_question",
+      "text": "这些俑的颜色为什么会掉？"
+    },
+    {
+      "t_s": 480,
+      "kind": "network_disconnect",
+      "after_speech_s": 6,
+      "duration_s": 1,
+      "min_remaining_s": 14
+    },
+    {
+      "t_s": 505,
+      "kind": "tts_failure"
+    },
+    {
+      "t_s": 506,
+      "kind": "user_question",
+      "text": "这些俑的颜色为什么会掉？"
+    },
+    {
+      "t_s": 555,
+      "kind": "user_question",
+      "text": "这些俑的颜色为什么会掉？"
+    },
+    {
+      "t_s": 610,
+      "kind": "packet_drop",
+      "packet": "ack"
+    },
+    {
+      "t_s": 685,
+      "kind": "remaining_time"
+    },
+    {
+      "t_s": 700,
+      "kind": "cxr_ble_suspend",
+      "duration_s": 20
+    },
+    {
+      "t_s": 735,
+      "kind": "packet_drop",
+      "packet": "terminal"
+    },
+    {
+      "t_s": 805,
+      "kind": "remaining_time"
+    },
+    {
+      "t_s": 850,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 886,
+      "kind": "user_command",
+      "text": "简短点"
+    },
+    {
+      "t_s": 886,
+      "kind": "remaining_time"
+    },
+    {
+      "t_s": 985,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 1010,
+      "kind": "user_question",
+      "text": "这些俑的颜色为什么会掉？"
+    },
+    {
+      "t_s": 1090,
+      "kind": "network_disconnect",
+      "duration_s": 15
+    },
+    {
+      "t_s": 1160,
+      "kind": "remaining_time"
+    }
+  ],
+  "crowd_agents": []
+}

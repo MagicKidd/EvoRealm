@@ -1,0 +1,16 @@
+[
+  {
+    "sn": "580",
+    "x_m": 249,
+    "y_m": 36,
+    "zone_id": "east",
+    "radius_m": 14
+  },
+  {
+    "sn": "585",
+    "x_m": 4,
+    "y_m": 36,
+    "zone_id": "outside",
+    "radius_m": 3.8
+  }
+]

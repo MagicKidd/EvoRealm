@@ -1,0 +1,111 @@
+{
+  "schema_version": "tour_sim.scenario_intent.v1",
+  "venue_id": "pit1",
+  "source_text": "首段讲解持续到 31 秒时插问秦剑防锈。一号坑七分十五秒无口令自由游览，东端高台看脚下军阵七十五秒，沿北廊走到纵队停四十五秒并在停稳八秒时随口说别念展板词多讲工匠和修复真事，再走到北侧俑阵停四十五秒并在停稳十秒时说刚接电话赶高铁只剩七八分钟后面挑核心干货简短讲，再走到西侧修复台停留到结束，在停稳十秒时混合提问前排秦兵为何大多没戴头盔并顺便叮嘱后面别讲太长。",
+  "title": "入门 · 讲中打断、换题材、赶车与追问",
+  "guide_minutes": null,
+  "duration_s": 435,
+  "seed": 4101,
+  "env": {
+    "target": "demo",
+    "profile": "glasses_v1_digital_twin",
+    "voice": "female-shaonv",
+    "noise": "hall",
+    "signal": {
+      "ble": "standard",
+      "wifi": "full"
+    },
+    "crowd": "normal",
+    "photo_pack": null,
+    "photo_size": "480×270",
+    "auto_capture": false,
+    "natural_head": false,
+    "lighting": "normal",
+    "entry_mode": "east_arrival",
+    "approach_from_east": true,
+    "commandless_start": true,
+    "head_yaw_enabled": false,
+    "on_demand_capture": true,
+    "motion_auto_recog": true,
+    "stop_while_speaking": false,
+    "wait_for_end": false,
+    "v1_faults": {
+      "camera_busy": false,
+      "cold_start_ms": 0,
+      "dense_beacons": false,
+      "gps_stale_replay": false,
+      "silent_drop": false,
+      "unbound_first": false,
+      "upload_slow_ms": 0
+    }
+  },
+  "stops": [
+    {
+      "id": "s1_east",
+      "point": "east",
+      "hold_s": 75
+    },
+    {
+      "id": "s2_column",
+      "point": "column",
+      "via": "north",
+      "pace": "fast",
+      "hold_s": 45
+    },
+    {
+      "id": "s3_north161",
+      "point": "north161",
+      "via": "north",
+      "pace": "normal",
+      "hold_s": 45
+    },
+    {
+      "id": "s4_repair",
+      "point": "repair",
+      "via": "north",
+      "pace": "fast",
+      "hold_s": "rest"
+    }
+  ],
+  "events": [
+    {
+      "id": "e1_interrupt_chromium",
+      "kind": "user_question",
+      "when": {
+        "after_speech_s": 31
+      },
+      "with_photo": false,
+      "text": "打断一下啊，我一直听说出土的秦剑两千年不生锈，是因为秦朝发明了铬盐氧化防锈黑科技，这说法到底靠不靠谱？"
+    },
+    {
+      "id": "e1_topic_pref",
+      "kind": "user_question",
+      "when": {
+        "stop": "s2_column",
+        "offset_s": 8
+      },
+      "with_photo": false,
+      "text": "别念展板词了，后面多讲点工匠手艺和修复的真事吧。"
+    },
+    {
+      "id": "e2_rush_stack",
+      "kind": "user_question",
+      "when": {
+        "stop": "s3_north161",
+        "offset_s": 10
+      },
+      "with_photo": false,
+      "text": "刚接了个电话要赶高铁，也就剩七八分钟了，后面挑最核心的干货简短讲。"
+    },
+    {
+      "id": "e3_mixed_helmet",
+      "kind": "user_question",
+      "when": {
+        "stop": "s4_repair",
+        "offset_s": 10
+      },
+      "with_photo": false,
+      "text": "刚才一路看过来，坑里前排好多兵俑都没戴头盔，那是为啥呀？顺便后面可千万别讲太长。"
+    }
+  ]
+}

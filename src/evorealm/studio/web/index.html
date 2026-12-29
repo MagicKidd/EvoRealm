@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EvoRealm · 3D Wearable Agent Studio</title>
+<link rel="stylesheet" href="studio.css">
+<link rel="icon" href="data:,">
+<script type="importmap">
+{"imports":{"three":"/vendor/three/three.module.js","three/addons/":"/vendor/three/"}}
+</script>
+</head>
+<body data-mode="author" data-author-view="walk">
+<header>
+  <h1><i></i>EvoRealm</h1>
+  <nav class="seg" aria-label="工作模式">
+    <button data-tab="author">实走评估</button><button data-tab="play">回放复盘</button>
+  </nav>
+  <div id="headerContext">
+    <strong id="caseBadge" hidden></strong>
+    <button id="sceneName" class="walkOnly" aria-haspopup="dialog"></button>
+    <div id="playback" hidden>
+      <select id="run" aria-label="当前回放"></select><span id="provenance"></span>
+      <button id="whyRun" class="help" aria-label="回放来源" popovertarget="runHelp">?</button>
+      <button id="openExaminer" aria-haspopup="dialog">体检总表</button>
+      <button id="openDiagnosis" aria-haspopup="dialog">当秒取证</button>
+    </div>
+    <span id="connection" hidden><i></i><strong id="state"></strong><button id="cancelLink">取消</button></span>
+  </div>
+  <button id="runDraft" hidden>保存并进入实走</button>
+  <div class="walkOnly" id="walkControls">
+    <button id="autoTest" aria-haspopup="dialog" disabled>自动测试</button>
+    <button id="openBatch" aria-haspopup="dialog" hidden>后台批测</button>
+    <span id="pilotState" role="status" hidden>连接中</span>
+    <button id="takeManual" hidden>接管手动</button>
+    <button id="runCase" class="primary" hidden>运行当前冻结剧本</button>
+    <button id="leaveCase" hidden>退出回自由走</button>
+    <button id="liveStart" disabled>开始导览</button>
+    <button id="liveStop" hidden>结束并保存</button>
+  </div>
+  <div class="seg" id="langSwitch" role="group" aria-label="Language / 语言">
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    <button type="button" data-lang="zh" aria-pressed="true">中文</button>
+  </div>
+  <button id="openSetup" aria-haspopup="dialog">设置<span>与调试</span></button>
+</header>
+<div id="batchStatus" hidden>
+  <span id="batchBrief"></span><button id="batchDetails">详情</button><button id="batchStop">停止</button>
+</div>
+<div popover id="runHelp"></div>
+<div popover id="agentHelp">判断栏展示导览服务返回的选段建议、照片理解和处理进度。动作栏记录实际起播、传图和设备回执。思考时间从提问发出算到收到播报指令，包含网络等待。沉默时间从导览连接或上一段停播算起。</div>
+<div popover id="noiseHelp">切换展厅会自动播放人声。人声底噪只影响本地听感。定时串音干扰需单独开启。热闹展厅每 45 秒触发一次，串音概率 20%。人声鼎沸每 15 秒触发一次，串音概率 45%。咳嗽仅记在本地，串音会作为路人的话送给导览服务。</div>
+<output id="notice" role="status" hidden></output>
+<div id="job" hidden role="status"><span id="timer"></span> <button id="result" hidden>加载回放</button> <button id="dismissJob" hidden>关闭</button></div>
+<main>
+  <div class="viewer">
+    <section id="stage">
+      <div id="stageTopLeft" class="glass"><h2>我看到什么</h2>
+        <select aria-label="视角" id="perspective">
+          <option value="pure">纯 3D</option><option value="ar" selected>45° AR 框</option>
+          <option value="arc">ArcUI 眼镜</option><option value="top">俯视</option>
+        </select>
+      </div>
+      <div id="snapTools" class="walkOnly glass">
+        <button id="shootWalk">拍当前视角</button><button id="localPhoto" disabled>传实拍图</button>
+        <input id="file" type="file" accept="image/*" hidden>
+      </div>
+      <span id="place" class="glass"></span>
+      <div class="arcDock">
+        <div id="directions" hidden>
+          <button data-look="LEFT">左看</button><button data-look="UP">抬头</button>
+          <button data-look="MAIN">正前</button><button data-look="DOWN">低头</button>
+          <button data-look="RIGHT">右看</button>
+        </div>
+        <div id="simulation" hidden>ArcUI 空间画布与五向交互软件仿真（非光学焦平面实测）</div>
+      </div>
+      <span class="walkOnly glass" id="sight">正在加载展厅…</span>
+      <details id="mapPanel" open><summary tabindex="-1">轨迹 <span id="walkArea"></span><span id="distance"></span></summary><canvas id="map" width="600" height="214"></canvas>
+        <div id="displacement" hidden></div><canvas id="walkMap" width="600" height="214" hidden></canvas></details>
+      <canvas id="world"></canvas><small id="cropHint" hidden>画布较窄 · 取景框左右裁切，拍照仍为完整 16:9</small><div id="finder" hidden>
+        <canvas hidden id="spatial" width="960" height="1280" aria-label="ArcUI 空间画布"></canvas>
+      </div>
+      <canvas id="plan" hidden></canvas>
+    </section>
+    <div id="bench">
+      <section id="activity">
+        <div class="sectionHead"><h2>导览现场</h2><button class="help" popovertarget="agentHelp" aria-label="状态说明">?</button>
+          <time id="thinkTimer"></time><time id="elapsed"></time></div>
+        <strong id="currentAction" role="status">等待你开始导览</strong>
+        <div id="takeover" role="alert" hidden>连接被替换，请保存本次实走。</div>
+        <div id="activityLog">
+          <section><h3>Agent 在想什么 · 判断</h3><ol id="thoughtLog" tabindex="0"></ol></section>
+          <section><h3>Agent 实际做了什么 · 动作</h3><ol id="actionLog" tabindex="0"></ol></section>
+        </div>
+        <small>仅显示真实协议帧与设备状态 · 云端隐藏推理不可见</small>
+      </section>
+    </div>
+  </div>
+  <div class="rail">
+    <section id="hud">
+      <h2>导览对话</h2><span id="badge"></span><span id="capsule">安静中</span>
+      <time id="speechCadence"></time>
+      <button class="walkOnly" id="interrupt" disabled>打断</button>
+      <div id="subtitle" aria-live="polite"></div><div id="progress" hidden><i></i><b></b></div>
+    </section>
+    <section id="dialogue">
+      <div id="spoken" role="log" aria-label="对话记录" tabindex="0"></div>
+    </section>
+    <section class="walkOnly" id="conversation">
+      <div class="sectionHead">
+        <div id="quick"><button data-code="Digit1">简短</button><button data-code="Digit2">详细</button>
+        <button data-code="Digit3">安静</button><button data-code="Digit4">继续</button></div>
+      </div>
+      <form id="ask" novalidate>
+        <input id="utterance" maxlength="1500" aria-label="实走提问" required placeholder="想问点什么？输入后按回车">
+        <label id="askPhotoLabel"><input type="checkbox" id="askPhoto">带图</label>
+        <button class="primary" type="submit">发送</button><button type="button" id="dismiss" hidden>取消</button>
+      </form>
+    </section>
+
+    <aside id="inspector" aria-label="设备仿真与外界环境">
+        <section id="walk" aria-label="设备仿真与展厅环境" hidden>
+          <div id="deviceCards">
+            <section id="visionCard" aria-label="视觉 · 眼镜相机">
+              <h3>视觉
+                <label><input id="autoCapture" type="checkbox" checked><span id="captureLabel">自动拍图</span></label></h3>
+              <div id="cameraTile">
+                <button id="viewShot" disabled aria-label="放大最近拍摄图">
+                  <img id="walkShot" hidden alt="最近拍摄图"><span>暂无拍摄图</span>
+                </button>
+              </div>
+              <div id="shotStrip" aria-label="最近六张设备拍摄图"></div>
+            </section>
+            <section id="perceptionCard" aria-label="公共感知层与多模态视觉判断">
+              <h3>公共感知层<span id="perceptionState" data-state="pending">等待感知</span></h3>
+              <div id="perceptionLine" hidden></div>
+              <div id="perceptionBox">
+                <span>展厅<b id="pHall">—</b></span>
+                <span>子区<b id="pSubzone">—</b></span>
+                <span>点位<b id="pExhibit">—</b></span>
+                <span>动作<b id="pMotion">—</b></span>
+                <span>本次图<b id="pImage">—</b></span>
+              </div>
+              <button id="visionJudge" aria-expanded="false" disabled>
+                <span class="verdict"><strong id="visionState">等待大模型判断</strong><time id="visionLatency"></time></span>
+                <span class="excerpt"><span id="visionQuote"></span></span>
+              </button>
+            </section>
+            <section id="bleCard">
+              <h3>蓝牙<span class="bars" id="bleBars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                <output id="rssi" data-state="none">无信号</output></h3>
+              <div class="readings"><div id="beacon"></div><div id="scanStatus"></div></div>
+              <div class="seg" role="group" id="bleSignal" aria-label="蓝牙信号强度">
+                <button data-signal="strong" aria-pressed="false" title="强" aria-label="强" disabled>强</button>
+                <button data-signal="standard" aria-pressed="true" title="标准" aria-label="标准" disabled>标</button>
+                <button data-signal="weak" aria-pressed="false" title="偏弱" aria-label="偏弱" disabled>弱</button>
+                <button data-signal="poor" aria-pressed="false" title="极弱" aria-label="极弱" disabled>极</button>
+              </div>
+            </section>
+            <section id="wifiCard">
+              <h3>Wi-Fi<span class="bars" id="wifiBars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                <button id="network" disabled title="模拟断网">断网</button></h3>
+              <div class="readings"><div id="wifi">待连接</div><div id="wifiHint">满格 · 无额外延迟</div></div>
+              <div class="seg" role="group" id="wifiSignal" aria-label="Wi-Fi信号强度">
+                <button data-signal="full" aria-pressed="true" title="满格" aria-label="满格" disabled>满</button>
+                <button data-signal="good" aria-pressed="false" title="良好" aria-label="良好" disabled>良</button>
+                <button data-signal="weak" aria-pressed="false" title="弱网" aria-label="弱网" disabled>弱</button>
+                <button data-signal="poor" aria-pressed="false" title="极弱" aria-label="极弱" disabled>极</button>
+              </div>
+            </section>
+            <section id="twinCard" hidden>
+              <h3>V1 · 到位与设备观测</h3>
+              <div id="activationStatus"></div>
+              <div id="spatialAccounts"></div>
+              <details><summary id="frameCounts">按需补拍</summary><div id="frameLog"></div></details>
+              <details><summary id="stopCounts">停稳识别</summary><div id="stopLog"></div></details>
+              <details open><summary id="checkpoints">复评节点</summary><div id="decisionV1"></div></details>
+            </section>
+            <section id="motionCard" aria-label="运动与展厅环境">
+              <div id="movement">
+                <output id="odometer" aria-label="里程"></output><output id="speed" aria-label="速度">0.00 m/s</output>
+                <select id="pace" aria-label="步速"><option>缓步</option><option selected>逛展</option><option>常走</option></select>
+                <label><input id="runToggle" type="checkbox">跑</label>
+                <button id="chariot" hidden>看战车</button>
+                <button id="eastPlaza" class="walkOnly" hidden>东门外</button>
+                <button id="westExit" class="walkOnly" hidden>西门前</button>
+              </div>
+              <div id="wave">
+                <canvas id="chart" width="540" height="108"></canvas>
+                <div class="legend"><b id="rms">RMS</b><em id="gyro">Gyro</em>
+                  <span id="motionStatus" title="已上报步态"></span><span id="captureState">稳态 · 60s</span></div>
+                <div id="bands"></div>
+              </div>
+              <div id="soundscape">
+                <select id="noise" aria-label="展厅噪音" hidden><option value="quiet">安静</option><option value="hall">热闹展厅</option><option value="peak">人声鼎沸（大高峰）</option></select>
+                <div id="noiseSeg" class="seg" role="group" aria-label="展厅噪音">
+                  <button data-level="quiet" aria-pressed="true">安静</button>
+                  <button data-level="hall" aria-pressed="false">热闹</button>
+                  <button data-level="peak" aria-pressed="false">人声鼎沸</button>
+                </div>
+                <div id="realKeys">
+                  <button id="unworn" aria-pressed="false" disabled>摘镜</button>
+                  <button id="background" aria-pressed="false" disabled>切后台</button>
+                </div>
+                <button id="noiseToggle" aria-expanded="false" aria-controls="noiseDetails">噪音细项</button>
+                <button class="help" popovertarget="noiseHelp" aria-label="噪音说明">?</button>
+              </div>
+              <div id="noiseDetails" hidden>
+                <div class="controls">
+                  <label><input id="bed" type="checkbox" disabled>人声底噪</label>
+                  <input type="range" aria-label="底噪音量" id="noiseVolume" min="0" max="100" value="50">
+                  <output id="volumeLabel" for="noiseVolume">50%</output>
+                </div>
+                <div class="controls">
+                  <label><input type="checkbox" id="periodic" disabled>定时串音干扰</label><small id="noiseHint">仅手动触发</small>
+                </div>
+                <div class="controls"><button id="cough" disabled>咳嗽误触发</button><button id="bleed" disabled>路人串音</button></div>
+              </div>
+            </section>
+          </div>
+        </section>
+    </aside>
+  </div>
+  <aside id="editor" hidden>
+    <h2>路线编排 <button id="reset">新建空白路线</button></h2>
+    <details open><summary>路线与航点</summary>
+    <p>左键空白处添加航点，拖动调整位置。右键只选中已有航点，点击「添加事件」确认。</p>
+    <label>路线名称<input id="title"></label>
+    <label>航点 <span id="pointCount"></span><select id="point"></select></label>
+    </details>
+    <fieldset id="fields">
+      <details open><summary>步态与视线</summary>
+      <label>前往下一点<select id="gait"><option value="STOPPED">停留</option><option value="SLOW_WALK">慢走</option><option value="NORMAL_WALK">常走</option><option value="FAST_WALK">快走</option></select></label>
+      <label>停留秒数<input id="hold" type="number" min="0" step="1"></label>
+      <label>朝向 °<input id="yaw" type="number" step="1"></label>
+      <label>俯仰 °<input id="pitch" type="number" min="-90" max="90"></label>
+      </details>
+      <details open><summary>航点事件</summary>
+      <label>事件<select id="event">
+        <option value="turn_head">转头背对坑 / 人墙</option><option value="crowd_shuffle">挤人群 · 走两秒停四秒</option>
+        <option value="photo_capture">拍照</option><option value="user_question">游客提问</option>
+        <option value="简短点">简短</option><option value="后面讲详细点">详细</option><option value="安静">安静</option><option value="继续讲吧">继续</option>
+        <option value="unworn">摘镜</option><option value="background">转入后台</option>
+        <option value="user_stop_tap">单击打断</option><option value="tts_failure">语音故障</option>
+        <option value="tts_subtitle_fallback">仅字幕</option><option value="packet_drop">丢指令确认</option>
+        <option value="terminal_drop">丢终态回执</option><option value="cxr_ble_suspend">蓝牙停扫</option>
+        <option value="remaining_time">询问剩余时间</option>
+        <option value="network_disconnect">弱网断连</option><option value="detour_outside">出坑绕路</option>
+      </select></label>
+      <label hidden id="durationField">事件秒数<input id="eventDuration" type="number" min="1" step="1" value="6"></label>
+      <div id="questionFields" hidden>
+      <input id="question" aria-label="游客问题" value="这里有什么看点？">
+      <label><input type="checkbox" id="withPhoto">提问时拍照</label></div>
+      <div id="events"></div>
+      <button id="tag">添加事件</button> <button id="remove">删除航点</button>
+      </details>
+    </fieldset>
+    <p id="validation"></p>
+    <div class="saveRow focus"><button id="save">保存路线</button><button id="download">导出 JSON</button></div>
+  </aside>
+</main>
+<dialog id="examinerDialog" class="review" aria-labelledby="examinerTitle">
+  <form method="dialog"><h2 id="examinerTitle">考官一页纸体检表</h2><button>关闭</button></form>
+  <label id="compareLabel" hidden>对比另一场<select id="compareRun"></select></label>
+  <section id="runDiff" aria-live="polite" hidden></section>
+  <div id="examinerBody"></div>
+  <details id="audit" hidden open><summary>听感红线审计 (ux_audit)</summary>
+    <p id="auditStats"></p><div id="auditLinks"></div></details>
+</dialog>
+<dialog id="diagnosisDialog" class="review" aria-labelledby="diagnosisTitle">
+  <form method="dialog"><h2 id="diagnosisTitle">当秒取证 <span id="instant"></span></h2><button>关闭</button></form>
+  <div id="proof"><strong id="fault"></strong><div id="pose"></div><div id="perceptionProof"></div>
+    <img id="proofFrame" hidden alt="关联相机帧"><div id="proofSource"></div>
+    <div id="links"></div><pre id="details"></pre></div>
+</dialog>
+<dialog id="batchDialog" aria-labelledby="batchTitle">
+  <div class="controls"><h2 id="batchTitle">后台批测</h2><button id="batchClose">关闭</button></div>
+  <p id="batchError" role="alert" hidden></p>
+  <section id="batchProgress" hidden>
+    <h3 id="batchHeading"></h3>
+    <div id="batchQueue"></div>
+    <div class="controls">
+      <button id="batchResume" hidden>继续剩余队列</button>
+      <button id="batchCancel" hidden>停止批测</button>
+    </div>
+  </section>
+  <form id="batchForm">
+    <div class="controls"><strong>选择路线</strong><button id="batchS22" type="button">S22 回归套餐</button><span id="batchCount"></span></div>
+    <div id="batchRoutes"></div>
+    <label>目标<select id="batchTarget"></select></label>
+    <label id="batchOrderRow" hidden>测试订单号<input id="batchOrder" maxlength="96"></label>
+    <label>协议<select id="batchProfile"></select></label>
+    <label>音色<select id="batchVoice"></select></label>
+    <div class="packChoice">
+      <label>实拍照片集<select id="batchPhotoPack" aria-describedby="batchPhotoPackHint"><option value="">纯 3D（默认）</option></select></label>
+      <small id="batchPhotoPackHint"></small>
+    </div>
+    <label><input type="checkbox" id="batchApproach">从东门外走入开场<span hidden id="batchMid">，取消则从首个内区航点戴镜</span></label>
+    <label hidden><input type="checkbox" id="batchAutoCapture">低频备图（默认关）</label>
+    <label hidden id="batchDenseRow"><input type="checkbox" id="batchDense">未来密集信标（未标定压力场景，关闭仅出入口）</label>
+    <label><input type="checkbox" id="batchCommandless">免口令开场（入馆蓝牙与视觉触发）</label>
+    <small>勾选后不发送开场口令，用于观察入馆蓝牙和视觉能否触发导览。仅听到欢迎语时，全程讲解尚未开始。</small>
+    <p id="batchEstimate"></p>
+    <button id="batchStart" disabled>确认开始后台批测</button>
+  </form>
+</dialog>
+<dialog id="autopilotDialog" aria-labelledby="pilotTitle">
+  <form id="pilotForm">
+    <h2 id="pilotTitle">自动测试</h2>
+    <label>测试路线<select id="pilotRoute"></select></label>
+    <small id="pilotEstimate"></small>
+    <div class="packChoice">
+      <label>实拍照片集<select id="pilotPhotoPack" aria-describedby="pilotPhotoPackHint"><option value="">纯 3D（默认）</option></select></label>
+      <small id="pilotPhotoPackHint"></small>
+    </div>
+    <label hidden id="pilotEntryRow">戴镜入场<select id="pilotEntry"><option value="east_arrival">从东门外走入</option><option value="mid_visit_wear">中途戴镜，从首个内区航点开始</option></select></label>
+    <label hidden id="pilotDenseRow"><input type="checkbox" id="pilotDense">未来密集信标（未标定压力场景）</label>
+    <label><input type="checkbox" id="pilotApproach">从东门外走入开场</label>
+    <label><input type="checkbox" id="pilotCommandless">免口令开场（仅靠入馆蓝牙 + 视觉触发）</label>
+    <small>勾选后不发送开场口令，用于观察入馆蓝牙和视觉能否触发导览。仅听到欢迎语时，全程讲解尚未开始。</small>
+    <p id="pilotSummary"></p>
+    <p id="pilotWarning" role="alert" hidden></p>
+    <small>将连接真实导览服务并保存回放。按 WASD 或方向键可随时接管。</small>
+    <div class="controls"><button type="button" id="pilotCancel">取消</button>
+      <button id="pilotStart">开始自动测试</button></div>
+  </form>
+</dialog>
+<dialog id="setupDialog" aria-labelledby="setupTitle">
+  <aside id="config">
+    <h2 id="setupTitle">设置与调试<button id="closeSetup">关闭</button></h2>
+    <section id="caseTools" hidden>
+      <h3>冻结剧本 · 本机</h3>
+      <div class="controls"><select id="caseChoice" aria-label="冻结剧本"></select><button id="refreshCases">刷新</button></div>
+      <small id="caseHint" role="status"></small>
+      <div id="casePreview" hidden>
+        <label>只读预览 <output id="caseTime"></output><input type="range" id="caseSeek" min="0" step="1" value="0"></label>
+        <div id="caseEvents"></div>
+        <button id="caseView">查看 3D 与路线图</button>
+      </div>
+    </section>
+    <section id="realBar">
+      <h3>导览服务与音色</h3>
+      <div id="configReal">
+        <label>目标 <select id="target" aria-label="导览目标"><option value="demo" selected>内置零密钥双语演示脑 (Built-in Demo)</option><option value="custom_ws">自定义外部 WebSocket Agent (--agent-ws)</option></select></label>
+        <label id="agentWsRow" hidden>Agent WS <input id="agentWs" aria-label="Custom Agent WebSocket URL" placeholder="ws://127.0.0.1:8790/api/evorealm/v1/realtime/ws" maxlength="256"></label>
+        <label>协议 <select id="realProfile" aria-label="协议档位"><option value="glasses_v1_digital_twin" selected>V1 数字孪生</option></select></label>
+        <label>音色 <select aria-label="播报音色" id="voice"><option value="female-shaonv">女声（默认）</option><option value="tiexin_nanyou">男声</option></select></label>
+        <input id="order" aria-label="测试订单号" placeholder="已核实测试订单号" hidden maxlength="96">
+      </div>
+      <strong id="venueService"></strong>
+      <div id="twinSettings" hidden>
+        <label><input type="checkbox" id="commandless_start" checked>到位自动开讲，不发口令</label>
+        <label><input type="checkbox" id="on_demand_capture" checked>支持按需补拍</label>
+        <label><input type="checkbox" id="dense_beacons">未来密集信标（未标定压力场景）</label>
+        <small>关闭时按现网出入口 580 / 585 扫描，馆内中途戴镜可能无信标。</small>
+        <label><input type="checkbox" id="precisePhoto">手动拍照使用精确模式</label>
+        <label><input type="checkbox" id="motion_auto_recog" checked>停稳对准展品时自动识别</label>
+        <label><input type="checkbox" id="stop_while_speaking">测试在播并发停稳上报</label>
+        <details><summary>故障注入</summary>
+          <label><input type="checkbox" id="camera_busy">相机忙</label>
+          <label><input type="checkbox" id="silent_drop">按需补拍无响应</label>
+          <label>冷启动<select id="cold_start_ms"><option value="0">正常</option><option value="1000">1 秒</option><option value="2000">2 秒</option><option value="3000">3 秒</option></select></label>
+          <label>上传额外延迟（毫秒）<input type="number" id="upload_slow_ms" min="0" max="60000" step="1" value="0"></label>
+          <label><input type="checkbox" id="unbound_first">未绑定信标排第一</label>
+          <label><input type="checkbox" id="gps_stale_replay">重连时重放 20 分钟前的室外定位</label>
+        </details>
+      </div>
+      <label><input id="autoStart" type="checkbox" checked>启动时自动说「开始导览」</label>
+      <div class="controls"><button id="startTour" hidden>说「开始导览」</button><button id="discard" hidden>放弃本次实走</button></div>
+      <div id="remaining"></div>
+      <details id="technical"><summary>连接与技术详情</summary>
+        <div id="protocol"></div><div id="endpoint"></div><div id="budget"></div>
+      </details>
+    </section>
+    <h3>场景、路线与画面微调</h3>
+    <div id="routeTools">
+      <div id="authorTools">
+        <select aria-label="场地" id="venue"></select>
+        <select aria-label="路线" id="route"></select>
+        <button id="random">随机生成</button>
+        <div class="switch" role="group" aria-label="编辑视图">
+          <button data-editor="walk">← 返回 3D 实走</button><button data-editor="draw">2D 地图编排</button>
+        </div>
+      </div>
+    </div>
+    <div id="selection"><div><strong id="routeName"></strong><p id="routeInfo"></p></div>
+      <button id="modify">进入 2D 编排</button>
+    </div>
+    <div class="settings">
+    <label>导览任务<select id="task"><option value="">按路线设定</option><option>开始导览10分钟</option><option>开始导览15分钟</option><option>开始导览40分钟</option><option>开始导览55分钟</option></select></label>
+    <label hidden>采样条件<select id="condition"></select></label>
+    <label hidden>采样设备<select id="device"><option value="full_motion_ble">满血增强档</option><option value="v10_motion">增强运动档</option><option value="v10_legacy">现网基线 v10</option></select></label>
+    <label>人群密度<select id="density">
+      <option value="">沿用路线</option><option value="0.2">宽松 0.2</option>
+      <option value="0.5">常规 0.5</option><option value="0.80">拥挤 0.80</option>
+    </select></label>
+    </div>
+    <small class="walkOnly">WASD 移动 · 拖拽转头 · Shift 跑<span id="arcKeys"> · R 展开</span></small>
+    <div id="camera">
+      <select aria-label="视野" id="view"><option value="45">视野 45°</option><option selected value="48">视野 48°</option><option value="58">视野 58°</option><option value="75">视野 75°</option></select>
+      <select id="lighting" aria-label="展厅光照" title="一号坑 3D 光照 · 影响取景与抓拍">
+        <option value="normal">正常馆内</option><option value="bright">晴天强光</option><option value="dim">阴天暗光</option>
+      </select>
+      <label><input type="checkbox" id="bob" checked>步态晃动</label>
+    </div>
+    <div class="controls" id="extraControls">
+      <select id="photoSize" aria-label="照片大小"><option>480×270</option><option>720×720</option></select>
+      <button id="lock">锁定鼠标</button><button id="demoCard" aria-pressed="false">试演左右屏</button>
+    </div>
+    <div class="packChoice">
+      <label>实拍照片集<select id="photoPack" aria-describedby="photoPackHint"><option value="">纯 3D（默认）</option></select></label>
+      <small id="photoPackHint"></small>
+    </div>
+    <span id="coords"></span>
+    <button class="primary" id="execute">进入 3D 实走</button>
+    <div class="walkOnly">
+      <h3>录制与预设剧本</h3>
+      <button id="record">开始录制</button><button hidden id="direct">停止并进入实走</button>
+    </div>
+    <div class="walkOnly" id="markers" hidden aria-label="录制与实走快捷键">
+      <button data-code="KeyV">V 提问</button><button data-code="KeyP">P 拍照</button>
+      <button data-code="KeyT">T 停 30 秒</button><button data-code="KeyT" data-long>Shift+T 停 120 秒</button>
+      <button data-code="KeyX">X 模拟断网 / 恢复联网</button><button data-code="Digit1">1 简短</button>
+      <button data-code="Digit2">2 详细</button><button data-code="Digit3">3 安静</button>
+      <button data-code="Digit4">4 继续</button>
+    </div>
+        <details id="script" hidden><summary>剧本事件</summary>
+          <label><input type="checkbox" id="autoScript">自动触发预设剧本</label>
+          <select id="triggerMode" aria-label="剧本触发方式"><option value="time">按时间推进（只触发后续事件）</option><option value="position">按位置靠近 (2.5m)</option></select>
+          <div id="acousticList" role="log"></div><div id="scriptList"></div>
+        </details>
+    <h3>底层审计与抓包</h3>
+    <div id="auditSignals">
+      <details id="signal" open><summary>运动转化 <strong id="scores"><span id="violations"></span></strong></summary>
+        <div id="flags"></div><div id="rates"></div>
+      </details>
+      <details id="photo" open><summary>相机对照 <span id="phase"></span></summary>
+        <img id="frame" hidden alt="最近采集帧"><div id="still">等待抓拍</div>
+
+        <button id="shoot">抓拍当前视角</button><button id="batch">沿线采样</button>
+      </details>
+    </div>
+    <div id="identity"><strong id="origin"></strong><span id="source"></span><span id="profile"></span></div>
+        <details id="logs" hidden><summary>导览运行日志（只读脱敏）</summary><pre id="agentLog"></pre></details>
+        <details id="packets" hidden><summary>真实 WSS / 本地 WS 抓包</summary><pre id="wire"></pre></details>
+  </aside>
+</dialog>
+<footer>
+  <div id="transport">
+    <div class="focus">
+      <button id="prev" aria-label="后退一秒">−1 s</button>
+      <button id="play">播放</button>
+      <button id="next" aria-label="前进一秒">+1 s</button>
+    </div>
+    <strong id="clock"></strong>
+    <select id="rate" aria-label="倍速"><option value=".5">0.5×</option><option selected value="1">1×</option><option value="2">2×</option><option value="4">4×</option><option value="8">8×</option></select>
+    <div id="pinFilters" role="group" aria-label="异常分级">
+      <button id="pinRed" aria-pressed="true">红</button>
+      <button id="pinAmber" aria-pressed="true">黄</button>
+      <button id="pinInfo" aria-pressed="false">提示</button>
+    </div>
+    <button id="prevPin">上一条异常</button><button id="nextPin">下一条异常</button>
+    <span id="audio"></span>
+  </div>
+  <div id="line"><div id="pins"></div><canvas id="track" width="2000" height="16"></canvas><input aria-label="行程时间" id="seek" type="range" min="0" step=".01"></div>
+  <div id="legend"></div>
+</footer>
+<dialog id="generator">
+  <form id="generate">
+    <h2>随机测试路线<button type="button" id="cancelRandom">关闭</button></h2>
+    <label>策略<select id="strategy"></select></label>
+    <label>种子<input type="number" id="seed" min="0" max="4294967295" step="1" required value="4613"></label>
+    <p id="randomHint"></p>
+    <button type="button" id="reroll">换个种子</button>
+    <button class="primary">随机生成</button>
+  </form>
+</dialog>
+<dialog id="shotPreview">
+  <form method="dialog"><h2>最近拍摄图 <button>关闭</button></h2></form>
+  <img alt="最近拍摄图"><p id="shotCaption"></p>
+</dialog>
+<dialog id="pack">
+  <h2>虚拟相机 <button id="close">关闭</button></h2>
+  <p id="sampleSource"></p><img id="snapshot" alt="虚拟相机预览"><p id="attributes"></p>
+  <select id="sample" aria-label="采样时刻"></select> <a id="jpeg" download>下载 JPEG</a> <button id="upload" class="primary">上传帧包</button>
+</dialog>
+<script type="module" src="i18n.js"></script>
+<script type="module" src="app.js"></script>
+</body></html>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="118" height="38" viewBox="0 0 118 38" fill="none">
+  <rect x="0.75" y="0.75" width="116.5" height="36.5" rx="19" fill="#0C1120" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5"/>
+  <rect x="59" y="4" width="55" height="30" rx="15" fill="#6BFF4F"/>
+  <text x="31" y="24" text-anchor="middle" fill="#DCE4F5" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.5" font-weight="800">EN</text>
+  <text x="86" y="24" text-anchor="middle" fill="#071209" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.5" font-weight="800">中文</text>
+</svg>

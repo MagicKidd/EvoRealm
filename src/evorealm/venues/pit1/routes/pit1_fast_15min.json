@@ -1,0 +1,650 @@
+{
+  "schema_version": "tour_sim.route.v1",
+  "route_id": "pit1_fast_15min",
+  "venue_id": "pit1",
+  "title": "快逛两圈，三处短停",
+  "duration_s": 900,
+  "task_profile": {
+    "start_command": "开始导览15分钟"
+  },
+  "waypoints": [
+    {
+      "t_s": 0,
+      "x_m": 248,
+      "y_m": 36,
+      "yaw_deg": 180,
+      "pitch_deg": -11,
+      "gait": "STOPPED",
+      "crowd_density": 0.3,
+      "facing": "西",
+      "note": "高台速览"
+    },
+    {
+      "t_s": 35,
+      "x_m": 248,
+      "y_m": 36,
+      "yaw_deg": 180,
+      "pitch_deg": -11,
+      "gait": "STOPPED",
+      "crowd_density": 0.32,
+      "facing": "西",
+      "note": "看完前锋"
+    },
+    {
+      "t_s": 36,
+      "x_m": 248,
+      "y_m": 36,
+      "yaw_deg": 270,
+      "pitch_deg": 0,
+      "gait": "FAST_WALK",
+      "crowd_density": 0.27,
+      "facing": "北",
+      "note": "快走"
+    },
+    {
+      "t_s": 57,
+      "x_m": 248,
+      "y_m": 2.5,
+      "yaw_deg": 270,
+      "pitch_deg": 0,
+      "gait": "STOPPED",
+      "crowd_density": 0.25,
+      "facing": "北",
+      "note": "北廊"
+    },
+    {
+      "t_s": 58,
+      "x_m": 248,
+      "y_m": 2.5,
+      "yaw_deg": 180,
+      "pitch_deg": 0,
+      "gait": "FAST_WALK",
+      "crowd_density": 0.24,
+      "facing": "西",
+      "note": "直走"
+    },
+    {
+      "t_s": 118,
+      "x_m": 144,
+      "y_m": 2.5,
+      "yaw_deg": 180,
+      "pitch_deg": 0,
+      "gait": "STOPPED",
+      "crowd_density": 0.3,
+      "facing": "西",
+      "note": "中段短停"
+    },
+    {
+      "t_s": 119,
+      "x_m": 144,
+      "y_m": 2.5,
+      "yaw_deg": 90,
+      "pitch_deg": -16,
+      "gait": "STOPPED",
+      "crowd_density": 0.3,
+      "facing": "南",
+      "note": "隔梁"
+    },
+    {
+      "t_s": 140,
+      "x_m": 144,
+      "y_m": 2.5,
+      "yaw_deg": 90,
+      "pitch_deg": -16,
+      "gait": "STOPPED",
+      "crowd_density": 0.3,
+      "facing": "南",
+      "note": "转向西端"
+    },
+    {
+      "t_s": 141,
+      "x_m": 144,
+      "y_m": 2.5,
+      "yaw_deg": 180,
+      "pitch_deg": 0,
+      "gait": "FAST_WALK",
+      "crowd_density": 0.26,
+      "facing": "西",
+      "note": "快走"
+    },
+    {
+      "t_s": 215,
+      "x_m": 10.5,
+      "y_m": 2.5,
+      "yaw_deg": 180,
+      "pitch_deg": 0,
+      "gait": "STOPPED",
+      "crowd_density": 0.26,
+      "facing": "西",
+      "note": "修复区"
+    },
+    {
+      "t_s": 216,
+      "x_m": 10.5,
+      "y_m": 2.5,
+      "yaw_deg": 90,
+      "pitch_deg": 0,
+      "gait": "NORMAL_WALK",
+      "crowd_density": 0.35,
+      "facing": "南",
+      "note": "向南走"
+    },
+    {
+      "t_s": 254,
+      "x_m": 10.5,
+      "y_m": 37,
+      "yaw_deg": 90,
+      "pitch_deg": 0,
+      "gait": "STOPPED",
+      "crowd_density": 0.3,
+      "facing": "南",
+      "note": "中部停留"
+    },
+    {
+      "t_s": 255,
+      "x_m": 10.5,
+      "y_m": 37,
+      "yaw_deg": 0,
+      "pitch_deg": -18,
+      "gait": "STOPPED",
+      "crowd_density": 0.3,
+      "facing": "东",
+      "note": "看拼对"
+    },
+    {
+      "t_s": 276,
+      "x_m": 10.5,
+      "y_m": 37,
+      "yaw_deg": 0,
+      "pitch_deg": -18,
+      "gait": "STOPPED",
+      "crowd_density": 0.35,
+      "facing": "东",
+      "note": "向南走"
+    },
+    {
+      "t_s": 277,
+      "x_m": 10.5,
+      "y_m": 37,
+      "yaw_deg": 90,
+      "pitch_deg": 0,
+      "gait": "FAST_WALK",
+      "crowd_density": 0.33,
+      "facing": "南",
+      "note": "快走"
+    },
+    {
+      "t_s": 297,
+      "x_m": 10.5,
+      "y_m": 69.5,
+      "yaw_deg": 90,
+      "pitch_deg": 0,
+      "gait": "STOPPED",
+      "crowd_density": 0.3,
+      "facing": "南",
+      "note": "转弯"
+    },
+    {
+      "t_s": 298,
+      "x_m": 10.5,
+      "y_m": 69.5,
+      "yaw_deg": 0,
+      "pitch_deg": 0,
+      "gait": "FAST_WALK",
+      "crowd_density": 0.2,
+      "facing": "东",
+      "note": "快步返回"
+    },
+    {
+      "t_s": 427,
+      "x_m": 248,
+      "y_m": 69.5,
+      "yaw_deg": 0,
+      "pitch_deg": 0,
+      "gait": "STOPPED",
+      "crowd_density": 0.27,
+      "facing": "东",
+      "note": "东南角"
+    },
+    {
+      "t_s": 428,
+      "x_m": 248,
+      "y_m": 69.5,
+      "yaw_deg": 270,
+      "pitch_deg": 0,
+      "gait": "FAST_WALK",
+      "crowd_density": 0.24,
+      "facing": "北",
+      "note": "回到高台"
+    },
+    {
+      "t_s": 449,
+      "x_m": 248,
+      "y_m": 36,
+      "yaw_deg": 270,
+      "pitch_deg": 0,
+      "gait": "STOPPED",
+      "crowd_density": 0.3,
+      "facing": "北",
+      "note": "看向坑内"
+    },
+    {
+      "t_s": 450,
+      "x_m": 248,
+      "y_m": 36,
+      "yaw_deg": 180,
+      "pitch_deg": -11,
+      "gait": "STOPPED",
+      "crowd_density": 0.25,
+      "facing": "西",
+      "note": "回望"
+    },
+    {
+      "t_s": 485,
+      "x_m": 248,
+      "y_m": 36,
+      "yaw_deg": 180,
+      "pitch_deg": -11,
+      "gait": "STOPPED",
+      "crowd_density": 0.32,
+      "facing": "西",
+      "note": "看完前锋"
+    },
+    {
+      "t_s": 486,
+      "x_m": 248,
+      "y_m": 36,
+      "yaw_deg": 270,
+      "pitch_deg": 0,
+      "gait": "FAST_WALK",
+      "crowd_density": 0.27,
+      "facing": "北",
+      "note": "快走"
+    },
+    {
+      "t_s": 507,
+      "x_m": 248,
+      "y_m": 2.5,
+      "yaw_deg": 270,
+      "pitch_deg": 0,
+      "gait": "STOPPED",
+      "crowd_density": 0.25,
+      "facing": "北",
+      "note": "北廊"
+    },
+    {
+      "t_s": 508,
+      "x_m": 248,
+      "y_m": 2.5,
+      "yaw_deg": 180,
+      "pitch_deg": 0,
+      "gait": "FAST_WALK",
+      "crowd_density": 0.24,
+      "facing": "西",
+      "note": "直走"
+    },
+    {
+      "t_s": 568,
+      "x_m": 144,
+      "y_m": 2.5,
+      "yaw_deg": 180,
+      "pitch_deg": 0,
+      "gait": "STOPPED",
+      "crowd_density": 0.3,
+      "facing": "西",
+      "note": "中段短停"
+    },
+    {
+      "t_s": 569,
+      "x_m": 144,
+      "y_m": 2.5,
+      "yaw_deg": 90,
+      "pitch_deg": -16,
+      "gait": "STOPPED",
+      "crowd_density": 0.3,
+      "facing": "南",
+      "note": "隔梁"
+    },
+    {
+      "t_s": 590,
+      "x_m": 144,
+      "y_m": 2.5,
+      "yaw_deg": 90,
+      "pitch_deg": -16,
+      "gait": "STOPPED",
+      "crowd_density": 0.3,
+      "facing": "南",
+      "note": "转向西端"
+    },
+    {
+      "t_s": 591,
+      "x_m": 144,
+      "y_m": 2.5,
+      "yaw_deg": 180,
+      "pitch_deg": 0,
+      "gait": "FAST_WALK",
+      "crowd_density": 0.26,
+      "facing": "西",
+      "note": "快走"
+    },
+    {
+      "t_s": 665,
+      "x_m": 10.5,
+      "y_m": 2.5,
+      "yaw_deg": 180,
+      "pitch_deg": 0,
+      "gait": "STOPPED",
+      "crowd_density": 0.26,
+      "facing": "西",
+      "note": "修复区"
+    },
+    {
+      "t_s": 666,
+      "x_m": 10.5,
+      "y_m": 2.5,
+      "yaw_deg": 90,
+      "pitch_deg": 0,
+      "gait": "NORMAL_WALK",
+      "crowd_density": 0.35,
+      "facing": "南",
+      "note": "向南走"
+    },
+    {
+      "t_s": 704,
+      "x_m": 10.5,
+      "y_m": 37,
+      "yaw_deg": 90,
+      "pitch_deg": 0,
+      "gait": "STOPPED",
+      "crowd_density": 0.3,
+      "facing": "南",
+      "note": "中部停留"
+    },
+    {
+      "t_s": 705,
+      "x_m": 10.5,
+      "y_m": 37,
+      "yaw_deg": 0,
+      "pitch_deg": -18,
+      "gait": "STOPPED",
+      "crowd_density": 0.3,
+      "facing": "东",
+      "note": "看拼对"
+    },
+    {
+      "t_s": 726,
+      "x_m": 10.5,
+      "y_m": 37,
+      "yaw_deg": 0,
+      "pitch_deg": -18,
+      "gait": "STOPPED",
+      "crowd_density": 0.35,
+      "facing": "东",
+      "note": "向南走"
+    },
+    {
+      "t_s": 727,
+      "x_m": 10.5,
+      "y_m": 37,
+      "yaw_deg": 90,
+      "pitch_deg": 0,
+      "gait": "FAST_WALK",
+      "crowd_density": 0.33,
+      "facing": "南",
+      "note": "快走"
+    },
+    {
+      "t_s": 747,
+      "x_m": 10.5,
+      "y_m": 69.5,
+      "yaw_deg": 90,
+      "pitch_deg": 0,
+      "gait": "STOPPED",
+      "crowd_density": 0.3,
+      "facing": "南",
+      "note": "转弯"
+    },
+    {
+      "t_s": 748,
+      "x_m": 10.5,
+      "y_m": 69.5,
+      "yaw_deg": 0,
+      "pitch_deg": 0,
+      "gait": "FAST_WALK",
+      "crowd_density": 0.2,
+      "facing": "东",
+      "note": "快步返回"
+    },
+    {
+      "t_s": 877,
+      "x_m": 248,
+      "y_m": 69.5,
+      "yaw_deg": 0,
+      "pitch_deg": 0,
+      "gait": "STOPPED",
+      "crowd_density": 0.27,
+      "facing": "东",
+      "note": "东南角"
+    },
+    {
+      "t_s": 878,
+      "x_m": 248,
+      "y_m": 69.5,
+      "yaw_deg": 270,
+      "pitch_deg": 0,
+      "gait": "FAST_WALK",
+      "crowd_density": 0.24,
+      "facing": "北",
+      "note": "回到高台"
+    },
+    {
+      "t_s": 899,
+      "x_m": 248,
+      "y_m": 36,
+      "yaw_deg": 270,
+      "pitch_deg": 0,
+      "gait": "STOPPED",
+      "crowd_density": 0.3,
+      "facing": "北",
+      "note": "看向坑内"
+    },
+    {
+      "t_s": 900,
+      "x_m": 248,
+      "y_m": 36,
+      "yaw_deg": 180,
+      "pitch_deg": -11,
+      "gait": "STOPPED",
+      "crowd_density": 0.25,
+      "facing": "西",
+      "note": "回望"
+    }
+  ],
+  "events": [
+    {
+      "t_s": 4,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 31,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 35,
+      "kind": "turn_head",
+      "yaw_deg": 270,
+      "pitch_deg": 0,
+      "duration_s": 1
+    },
+    {
+      "t_s": 57,
+      "kind": "turn_head",
+      "yaw_deg": 180,
+      "pitch_deg": 0,
+      "duration_s": 1
+    },
+    {
+      "t_s": 89,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 118,
+      "kind": "turn_head",
+      "yaw_deg": 90,
+      "pitch_deg": -16,
+      "duration_s": 1
+    },
+    {
+      "t_s": 125,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 140,
+      "kind": "turn_head",
+      "yaw_deg": 180,
+      "pitch_deg": 0,
+      "duration_s": 1
+    },
+    {
+      "t_s": 215,
+      "kind": "turn_head",
+      "yaw_deg": 90,
+      "pitch_deg": 0,
+      "duration_s": 1
+    },
+    {
+      "t_s": 222,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 254,
+      "kind": "turn_head",
+      "yaw_deg": 0,
+      "pitch_deg": -18,
+      "duration_s": 1
+    },
+    {
+      "t_s": 260,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 276,
+      "kind": "turn_head",
+      "yaw_deg": 90,
+      "pitch_deg": 0,
+      "duration_s": 1
+    },
+    {
+      "t_s": 297,
+      "kind": "turn_head",
+      "yaw_deg": 0,
+      "pitch_deg": 0,
+      "duration_s": 1
+    },
+    {
+      "t_s": 312,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 427,
+      "kind": "turn_head",
+      "yaw_deg": 270,
+      "pitch_deg": 0,
+      "duration_s": 1
+    },
+    {
+      "t_s": 449,
+      "kind": "turn_head",
+      "yaw_deg": 180,
+      "pitch_deg": -11,
+      "duration_s": 1
+    },
+    {
+      "t_s": 470,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 485,
+      "kind": "turn_head",
+      "yaw_deg": 270,
+      "pitch_deg": 0,
+      "duration_s": 1
+    },
+    {
+      "t_s": 507,
+      "kind": "turn_head",
+      "yaw_deg": 180,
+      "pitch_deg": 0,
+      "duration_s": 1
+    },
+    {
+      "t_s": 568,
+      "kind": "turn_head",
+      "yaw_deg": 90,
+      "pitch_deg": -16,
+      "duration_s": 1
+    },
+    {
+      "t_s": 571,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 590,
+      "kind": "turn_head",
+      "yaw_deg": 180,
+      "pitch_deg": 0,
+      "duration_s": 1
+    },
+    {
+      "t_s": 665,
+      "kind": "turn_head",
+      "yaw_deg": 90,
+      "pitch_deg": 0,
+      "duration_s": 1
+    },
+    {
+      "t_s": 704,
+      "kind": "turn_head",
+      "yaw_deg": 0,
+      "pitch_deg": -18,
+      "duration_s": 1
+    },
+    {
+      "t_s": 706,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 726,
+      "kind": "turn_head",
+      "yaw_deg": 90,
+      "pitch_deg": 0,
+      "duration_s": 1
+    },
+    {
+      "t_s": 747,
+      "kind": "turn_head",
+      "yaw_deg": 0,
+      "pitch_deg": 0,
+      "duration_s": 1
+    },
+    {
+      "t_s": 806,
+      "kind": "photo_capture"
+    },
+    {
+      "t_s": 877,
+      "kind": "turn_head",
+      "yaw_deg": 270,
+      "pitch_deg": 0,
+      "duration_s": 1
+    },
+    {
+      "t_s": 899,
+      "kind": "turn_head",
+      "yaw_deg": 180,
+      "pitch_deg": -11,
+      "duration_s": 1
+    }
+  ],
+  "crowd_agents": []
+}
