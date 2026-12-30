@@ -44,6 +44,12 @@ dev = [
 [project.scripts]
 evorealm = "evorealm.cli:main"
 
+[project.urls]
+Homepage = "https://magickidd.github.io/EvoRealm/"
+Repository = "https://github.com/MagicKidd/EvoRealm"
+Documentation = "https://github.com/MagicKidd/EvoRealm/blob/main/docs/protocol.md"
+Issues = "https://github.com/MagicKidd/EvoRealm/issues"
+
 [tool.setuptools]
 package-dir = {"" = "src"}
 

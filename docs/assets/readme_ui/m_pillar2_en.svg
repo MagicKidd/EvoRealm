@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="344" viewBox="0 0 420 344" fill="none">
+  
+  <defs>
+    <pattern id="grid52" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M 52 0 L 0 0 0 52" fill="none" stroke="#FFFFFF" stroke-opacity="0.038" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="topGlow" cx="50%" cy="0%" r="72%">
+      <stop offset="0%" stop-color="#6BFF4F" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#6BFF4F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#101628"/>
+      <stop offset="100%" stop-color="#0B0F1C"/>
+    </linearGradient>
+    <linearGradient id="greenCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11221D"/>
+      <stop offset="100%" stop-color="#0C1322"/>
+    </linearGradient>
+    <linearGradient id="redCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#21131D"/>
+      <stop offset="100%" stop-color="#0D1220"/>
+    </linearGradient>
+    <linearGradient id="btnGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6BFF4F"/>
+      <stop offset="100%" stop-color="#8EFF75"/>
+    </linearGradient>
+    <clipPath id="shellClip"><path d="M 20.75,0.75 L 399.25,0.75 Q 419.25,0.75 419.25,20.75 L 419.25,323.25 Q 419.25,343.25 399.25,343.25 L 20.75,343.25 Q 0.75,343.25 0.75,323.25 L 0.75,20.75 Q 0.75,0.75 20.75,0.75 Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#shellClip)">
+    <rect x="0" y="0" width="420" height="344" fill="url(#cardBg)"/>
+    <rect x="0" y="0" width="420" height="344" fill="url(#grid52)"/>
+    <rect x="0" y="0" width="420" height="344" fill="url(#topGlow)"/>
+    
+    <text x="18" y="26" fill="#6BFF4F" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11" font-weight="800">02 · ZERO-SPOILER HUMAN ROLEPLAY</text>
+    <text x="18" y="50" fill="#F5F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="15.5" font-weight="800">Step Inside Blind and React on the Fly</text>
+    <rect x="18" y="66" width="384" height="118" rx="12" fill="url(#redCardBg)" stroke="#FF6B81" stroke-opacity="0.35"/>
+    <text x="30" y="88" fill="#FF9AA8" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.5" font-weight="800">✕ The Test Bot Secretly Reads the Whole Script</text>
+    <text x="30" y="112" fill="#D5C8D4" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.2">Peeking at Future Text:Reads fu</text>
+    <text x="30" y="136" fill="#D5C8D4" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.2">Polite Turn-Taking Only:Patient</text>
+    <rect x="18" y="196" width="384" height="132" rx="12" fill="url(#greenCardBg)" stroke="#6BFF4F" stroke-opacity="0.4"/>
+    <text x="30" y="218" fill="#8EFF75" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.5" font-weight="800">✓ Sees Only This Second · Hears Only Spoken Words</text>
+    <text x="30" y="244" fill="#D8ECE0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.6">Strictly Zero Future Spoilers:</text>
+    <text x="30" y="263" fill="#D8ECE0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.6">Locked to live human senses—only sees &amp; hears up to now.</text>
+    <text x="30" y="289" fill="#D8ECE0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.6">13 Spontaneous Reactions:</text>
+    <text x="30" y="308" fill="#D8ECE0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.6">Interrupts rambling, snaps photos to ask, speeds up, or mutes.</text>
+
+  </g>
+  <path d="M 20.75,0.75 L 399.25,0.75 Q 419.25,0.75 419.25,20.75 L 419.25,323.25 Q 419.25,343.25 399.25,343.25 L 20.75,343.25 Q 0.75,343.25 0.75,323.25 L 0.75,20.75 Q 0.75,0.75 20.75,0.75 Z" fill="none" stroke="#283652" stroke-width="1.5"/>
+</svg>

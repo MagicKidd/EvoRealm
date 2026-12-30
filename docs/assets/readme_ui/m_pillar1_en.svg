@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="386" viewBox="0 0 420 386" fill="none">
+  
+  <defs>
+    <pattern id="grid52" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M 52 0 L 0 0 0 52" fill="none" stroke="#FFFFFF" stroke-opacity="0.038" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="topGlow" cx="50%" cy="0%" r="72%">
+      <stop offset="0%" stop-color="#6BFF4F" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#6BFF4F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#101628"/>
+      <stop offset="100%" stop-color="#0B0F1C"/>
+    </linearGradient>
+    <linearGradient id="greenCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11221D"/>
+      <stop offset="100%" stop-color="#0C1322"/>
+    </linearGradient>
+    <linearGradient id="redCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#21131D"/>
+      <stop offset="100%" stop-color="#0D1220"/>
+    </linearGradient>
+    <linearGradient id="btnGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6BFF4F"/>
+      <stop offset="100%" stop-color="#8EFF75"/>
+    </linearGradient>
+    <clipPath id="shellClip"><path d="M 20.75,0.75 L 399.25,0.75 Q 419.25,0.75 419.25,20.75 L 419.25,365.25 Q 419.25,385.25 399.25,385.25 L 20.75,385.25 Q 0.75,385.25 0.75,365.25 L 0.75,20.75 Q 0.75,0.75 20.75,0.75 Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#shellClip)">
+    <rect x="0" y="0" width="420" height="386" fill="url(#cardBg)"/>
+    <rect x="0" y="0" width="420" height="386" fill="url(#grid52)"/>
+    <rect x="0" y="0" width="420" height="386" fill="url(#topGlow)"/>
+    
+    <text x="18" y="26" fill="#6BFF4F" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11" font-weight="800">01 · SCENARIO SCRIPT TESTING</text>
+    <text x="18" y="50" fill="#F5F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="15.5" font-weight="800">Just Tell Your Agent What to Test</text>
+    <rect x="18" y="66" width="384" height="106" rx="12" fill="#12182B" stroke="#2B3A56"/>
+    <text x="28" y="94" fill="#F4F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8" font-weight="600">“Walk forward for 5 minutes. Halfway through, have a crowd</text>
+    <text x="28" y="116" fill="#F4F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8" font-weight="600">step in front and block the camera, then ask what&#x27;s ahead.</text>
+    <text x="28" y="138" fill="#F4F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8" font-weight="600">Two minutes later, cut network 8s &amp; interrupt mid-answer.”</text>
+    <rect x="18" y="184" width="384" height="186" rx="12" fill="url(#greenCardBg)" stroke="#6BFF4F" stroke-opacity="0.35"/>
+    <text x="30" y="204" fill="#8EFF75" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.5" font-weight="800">What Your Coding Agent Builds Automatically</text>
+    
+    <text x="30" y="224" fill="#8EFF75" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.5" font-weight="800">• Compiles a Repeatable 3D Script:</text>
+    <text x="30" y="242" fill="#CED9EE" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.5">Turns plain words into exact 3D paths, crowds &amp; faults.</text>
+    <text x="30" y="270" fill="#8EFF75" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.5" font-weight="800">• 100% Identical Replay 10,000 Times:</text>
+    <text x="30" y="288" fill="#CED9EE" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.5">Compare before-fix vs. after-fix on the exact moment.</text>
+    <text x="30" y="316" fill="#8EFF75" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.5" font-weight="800">• 10 Ready-Made Scripts &amp; 2 Worlds:</text>
+    <text x="30" y="334" fill="#CED9EE" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.5">Included out of the box so your first test runs in 60s.</text>
+
+  </g>
+  <path d="M 20.75,0.75 L 399.25,0.75 Q 419.25,0.75 419.25,20.75 L 419.25,365.25 Q 419.25,385.25 399.25,385.25 L 20.75,385.25 Q 0.75,385.25 0.75,365.25 L 0.75,20.75 Q 0.75,0.75 20.75,0.75 Z" fill="none" stroke="#283652" stroke-width="1.5"/>
+</svg>

@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="296" viewBox="0 0 1040 296" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="292" viewBox="0 0 1040 292" fill="none">
   
   <defs>
     <pattern id="grid52" width="52" height="52" patternUnits="userSpaceOnUse">
       <path d="M 52 0 L 0 0 0 52" fill="none" stroke="#FFFFFF" stroke-opacity="0.038" stroke-width="1"/>
     </pattern>
-    <radialGradient id="topGlow" cx="50%" cy="0%" r="70%">
+    <radialGradient id="topGlow" cx="50%" cy="0%" r="72%">
       <stop offset="0%" stop-color="#6BFF4F" stop-opacity="0.13"/>
       <stop offset="100%" stop-color="#6BFF4F" stop-opacity="0"/>
     </radialGradient>
@@ -24,55 +24,58 @@
       <stop offset="0%" stop-color="#6BFF4F"/>
       <stop offset="100%" stop-color="#8EFF75"/>
     </linearGradient>
-    
+    <clipPath id="shellClip"><path d="M 20.75,0.75 L 1019.25,0.75 Q 1039.25,0.75 1039.25,20.75 L 1039.25,291.25 L 1039.25,291.25 L 0.75,291.25 L 0.75,291.25 L 0.75,20.75 Q 0.75,0.75 20.75,0.75 Z"/></clipPath>
   </defs>
-  <rect x="1" y="1" width="1038" height="294" rx="20" fill="url(#cardBg)" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5"/>
-  <rect x="1" y="1" width="1038" height="294" rx="20" fill="url(#grid52)"/>
-  <rect x="1" y="1" width="1038" height="294" rx="20" fill="url(#topGlow)"/>
-  
-  <text x="32" y="32" fill="#6BFF4F" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.5" font-weight="800" letter-spacing="1.2">CORE CAPABILITY 03 · SCRIPTS, AI VIRTUAL HUMANS, OR DIRECT CHARACTER CONTROL</text>
-  <text x="32" y="62" fill="#F5F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="20.5" font-weight="800">3. Recursive Self-Evolution: Find Flaws, Turn Into Exams, Patch &amp; Upgrade</text>
-  <text x="32" y="86" fill="#C2CEE6" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.8" font-weight="400">Inside the 3D physical world, beyond scenario scripts and AI virtual humans, you can also control the character yourself</text>
-  <text x="32" y="106" fill="#C2CEE6" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.8" font-weight="400">(walking, looking around, snapping photos, interrupting). Separate Tester, Blind Judge, and Coding Agent roles prevent self-praise:</text>
-  
-  <g transform="translate(32, 126)">
-    <rect x="0" y="0" width="226" height="104" rx="14" fill="#11211D" stroke="#6BFF4F" stroke-opacity="0.42" stroke-width="1.4"/>
-    <text x="14" y="23" fill="#6BFF4F" font-family='"SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="10.5" font-weight="800">STEP A</text>
-    <text x="14" y="46" fill="#F4F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="14" font-weight="800">Current Agent (Gen N)</text>
-    <text x="14" y="69" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8">Tested via scripts, AI humans,</text>
-    <text x="14" y="87" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8">or your direct character control</text>
-  </g>
-  <text x="269" y="183" text-anchor="middle" fill="#6BFF4F" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="17" font-weight="900">→
-    <animate attributeName="opacity" values="0.35;1;0.35" dur="1.6s" begin="0.0s" repeatCount="indefinite"/>
-  </text>
-  <g transform="translate(280, 126)">
-    <rect x="0" y="0" width="226" height="104" rx="14" fill="#12182B" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.4"/>
-    <text x="14" y="23" fill="#6BFF4F" font-family='"SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="10.5" font-weight="800">STEP B</text>
-    <text x="14" y="46" fill="#F4F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="14" font-weight="800">Blind Judge (No Excuses)</text>
-    <text x="14" y="69" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8">Wipes internal logs; scores</text>
-    <text x="14" y="87" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8">real UX &amp; pinpoints root cause</text>
-  </g>
-  <text x="517" y="183" text-anchor="middle" fill="#6BFF4F" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="17" font-weight="900">→
-    <animate attributeName="opacity" values="0.35;1;0.35" dur="1.6s" begin="0.35s" repeatCount="indefinite"/>
-  </text>
-  <g transform="translate(528, 126)">
-    <rect x="0" y="0" width="226" height="104" rx="14" fill="#12182B" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.4"/>
-    <text x="14" y="23" fill="#6BFF4F" font-family='"SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="10.5" font-weight="800">STEP C</text>
-    <text x="14" y="46" fill="#F4F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="14" font-weight="800">Save Failure as Exam</text>
-    <text x="14" y="69" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8">Locks the exact failure moment</text>
-    <text x="14" y="87" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8">into a permanent exam bank</text>
-  </g>
-  <text x="765" y="183" text-anchor="middle" fill="#6BFF4F" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="17" font-weight="900">→
-    <animate attributeName="opacity" values="0.35;1;0.35" dur="1.6s" begin="0.7s" repeatCount="indefinite"/>
-  </text>
-  <g transform="translate(776, 126)">
-    <rect x="0" y="0" width="226" height="104" rx="14" fill="#11211D" stroke="#6BFF4F" stroke-opacity="0.42" stroke-width="1.4"/>
-    <text x="14" y="23" fill="#6BFF4F" font-family='"SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="10.5" font-weight="800">STEP D</text>
-    <text x="14" y="46" fill="#F4F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="14" font-weight="800">Auto-Upgrade Gen N+1</text>
-    <text x="14" y="69" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8">Coding Agent patches code;</text>
-    <text x="14" y="87" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8">upgrades only if all exams pass</text>
-  </g>
-  <rect x="32" y="242" width="976" height="36" rx="11" fill="#0F1D1B" stroke="#6BFF4F" stroke-opacity="0.30" stroke-width="1.1"/>
-  <text x="520" y="265" text-anchor="middle" fill="#9CFF87" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.3" font-weight="700">↺ True Recursive Loop: Regressions roll back automatically; verified upgrades become the new baseline for the next round.</text>
+  <g clip-path="url(#shellClip)">
+    <rect x="0" y="0" width="1040" height="292" fill="url(#cardBg)"/>
+    <rect x="0" y="0" width="1040" height="292" fill="url(#grid52)"/>
+    <rect x="0" y="0" width="1040" height="292" fill="url(#topGlow)"/>
+    
+    <text x="32" y="32" fill="#6BFF4F" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.5" font-weight="800" letter-spacing="1.1">CORE CAPABILITY 03 · SCRIPTS, AI VIRTUAL HUMANS, OR DIRECT CHARACTER CONTROL</text>
+    <text x="32" y="61" fill="#F5F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="20" font-weight="800">3. Recursive Self-Evolution: Find Flaws, Lock Into Exams, Patch &amp; Upgrade</text>
+    <text x="32" y="85" fill="#C2CEE6" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.6" font-weight="400">Inside the 3D physical world, beyond scenario scripts and AI virtual humans, you can also control the character yourself</text>
+    <text x="32" y="105" fill="#C2CEE6" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.6" font-weight="400">(walking, looking around, snapping photos, interrupting). Separate Tester, Blind Judge, and Coding Agent roles prevent self-praise:</text>
+    
+    <g transform="translate(32, 124)">
+      <rect x="0" y="0" width="226" height="104" rx="14" fill="#11211D" stroke="#6BFF4F" stroke-opacity="0.45" stroke-width="1.3"/>
+      <text x="14" y="23" fill="#6BFF4F" font-family='"SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="10.5" font-weight="800">STEP A</text>
+      <text x="14" y="46" fill="#F4F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13.8" font-weight="800">Current Agent (Gen N)</text>
+      <text x="14" y="68" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.6">Tested via scripts, AI humans,</text>
+      <text x="14" y="86" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.6">or direct character control</text>
+    </g>
+    <text x="269" y="181" text-anchor="middle" fill="#6BFF4F" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="17" font-weight="900">→
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="1.6s" begin="0.0s" repeatCount="indefinite"/>
+    </text>
+    <g transform="translate(280, 124)">
+      <rect x="0" y="0" width="226" height="104" rx="14" fill="#12182B" stroke="#2A3955" stroke-opacity="1.0" stroke-width="1.3"/>
+      <text x="14" y="23" fill="#6BFF4F" font-family='"SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="10.5" font-weight="800">STEP B</text>
+      <text x="14" y="46" fill="#F4F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13.8" font-weight="800">Blind Judge (No Logs)</text>
+      <text x="14" y="68" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.6">Wipes internal logs; scores</text>
+      <text x="14" y="86" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.6">real UX &amp; pinpoints root cause</text>
+    </g>
+    <text x="517" y="181" text-anchor="middle" fill="#6BFF4F" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="17" font-weight="900">→
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="1.6s" begin="0.35s" repeatCount="indefinite"/>
+    </text>
+    <g transform="translate(528, 124)">
+      <rect x="0" y="0" width="226" height="104" rx="14" fill="#12182B" stroke="#2A3955" stroke-opacity="1.0" stroke-width="1.3"/>
+      <text x="14" y="23" fill="#6BFF4F" font-family='"SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="10.5" font-weight="800">STEP C</text>
+      <text x="14" y="46" fill="#F4F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13.8" font-weight="800">Save Failure as Exam</text>
+      <text x="14" y="68" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.6">Locks the exact failure moment</text>
+      <text x="14" y="86" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.6">into a permanent exam bank</text>
+    </g>
+    <text x="765" y="181" text-anchor="middle" fill="#6BFF4F" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="17" font-weight="900">→
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="1.6s" begin="0.7s" repeatCount="indefinite"/>
+    </text>
+    <g transform="translate(776, 124)">
+      <rect x="0" y="0" width="226" height="104" rx="14" fill="#11211D" stroke="#6BFF4F" stroke-opacity="0.45" stroke-width="1.3"/>
+      <text x="14" y="23" fill="#6BFF4F" font-family='"SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="10.5" font-weight="800">STEP D</text>
+      <text x="14" y="46" fill="#F4F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13.8" font-weight="800">Auto-Upgrade Gen N+1</text>
+      <text x="14" y="68" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.6">Coding Agent patches code;</text>
+      <text x="14" y="86" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.6">upgrades only if all exams pass</text>
+    </g>
+    <rect x="32" y="240" width="976" height="36" rx="11" fill="#0F1D1B" stroke="#6BFF4F" stroke-opacity="0.32" stroke-width="1.1"/>
+    <text x="520" y="263" text-anchor="middle" fill="#9CFF87" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12" font-weight="700">↺ True Recursive Loop: Regressions roll back automatically; verified upgrades become the new baseline for the next round.</text>
 
+  </g>
+  <path d="M 20.75,0.75 L 1019.25,0.75 Q 1039.25,0.75 1039.25,20.75 L 1039.25,291.25 L 1039.25,291.25 L 0.75,291.25 L 0.75,291.25 L 0.75,20.75 Q 0.75,0.75 20.75,0.75 Z" fill="none" stroke="#283652" stroke-width="1.5"/>
 </svg>

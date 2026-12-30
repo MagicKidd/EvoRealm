@@ -8,7 +8,7 @@
  * Zero obscure technical jargon in any title or copy.
  */
 const DEFAULT_GH_REPO = 'https://github.com/MagicKidd/EvoRealm'
-const ASSET_VER = 'v=14'
+const ASSET_VER = 'v=15'
 
 function resolveGithubRepoUrl() {
   try {
@@ -448,7 +448,7 @@ function setLandingLang(lang) {
   const stillAr = document.getElementById('stillAr')
   if (stillAr) stillAr.src = `assets/studio_ar_${activeLang}.jpg?${ASSET_VER}`
   const stillArc = document.getElementById('stillArc')
-  if (stillArc) stillArc.src = `assets/studio_arcui_${activeLang}.jpg?${ASSET_VER}`
+  if (stillArc) stillArc.src = `assets/studio_sf_${activeLang}.jpg?${ASSET_VER}`
   const urlBar = document.getElementById('demoUrlBar')
   if (urlBar) {
     urlBar.textContent =

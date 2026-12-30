@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="350" viewBox="0 0 420 350" fill="none">
+  
+  <defs>
+    <pattern id="grid52" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M 52 0 L 0 0 0 52" fill="none" stroke="#FFFFFF" stroke-opacity="0.038" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="topGlow" cx="50%" cy="0%" r="72%">
+      <stop offset="0%" stop-color="#6BFF4F" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#6BFF4F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#101628"/>
+      <stop offset="100%" stop-color="#0B0F1C"/>
+    </linearGradient>
+    <linearGradient id="greenCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11221D"/>
+      <stop offset="100%" stop-color="#0C1322"/>
+    </linearGradient>
+    <linearGradient id="redCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#21131D"/>
+      <stop offset="100%" stop-color="#0D1220"/>
+    </linearGradient>
+    <linearGradient id="btnGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6BFF4F"/>
+      <stop offset="100%" stop-color="#8EFF75"/>
+    </linearGradient>
+    <clipPath id="shellClip"><path d="M 18.75,0.75 L 401.25,0.75 Q 419.25,0.75 419.25,18.75 L 419.25,349.25 L 419.25,349.25 L 0.75,349.25 L 0.75,349.25 L 0.75,18.75 Q 0.75,0.75 18.75,0.75 Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#shellClip)">
+    <rect x="0" y="0" width="420" height="350" fill="url(#cardBg)"/>
+    <rect x="0" y="0" width="420" height="350" fill="url(#grid52)"/>
+    <rect x="0" y="0" width="420" height="350" fill="url(#topGlow)"/>
+    
+    <text x="18" y="26" fill="#6BFF4F" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11" font-weight="800">03 · 递归自我进化（支持亲自控角）</text>
+    <text x="18" y="50" fill="#F5F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="15.2" font-weight="800">剧本、AI 虚拟人或亲自控角 → 盲评改码闭环</text>
+    <text x="18" y="72" fill="#B9C6E0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.6">测试方、盲评裁判、改码 Agent 三权分立：</text>
+    
+    <g transform="translate(18, 94)">
+      <rect x="0" y="0" width="384" height="54" rx="11" fill="#11211D" stroke="#6BFF4F" stroke-opacity="0.45"/>
+      <text x="14" y="21" fill="#6BFF4F" font-family='"SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="10.5" font-weight="800">STEP A · 当前第 N 代 Agent</text>
+      <text x="14" y="40" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.4">剧本测试 / AI 虚拟人找茬，或你亲自操控角色进场实测</text>
+    </g>
+    <g transform="translate(18, 156)">
+      <rect x="0" y="0" width="384" height="54" rx="11" fill="#12182B" stroke="#2A3955" stroke-opacity="1"/>
+      <text x="14" y="21" fill="#6BFF4F" font-family='"SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="10.5" font-weight="800">STEP B · 盲评裁判（不听借口）</text>
+      <text x="14" y="40" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.4">抹掉后台日志，只看真实，人类体验打分并定位真因</text>
+    </g>
+    <g transform="translate(18, 218)">
+      <rect x="0" y="0" width="384" height="54" rx="11" fill="#12182B" stroke="#2A3955" stroke-opacity="1"/>
+      <text x="14" y="21" fill="#6BFF4F" font-family='"SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="10.5" font-weight="800">STEP C · 翻车点存为永久考题</text>
+      <text x="14" y="40" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.4">把露怯现场锁进考题库，考题越攒越厚不忘老教训</text>
+    </g>
+    <g transform="translate(18, 280)">
+      <rect x="0" y="0" width="384" height="54" rx="11" fill="#11211D" stroke="#6BFF4F" stroke-opacity="0.45"/>
+      <text x="14" y="21" fill="#6BFF4F" font-family='"SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="10.5" font-weight="800">STEP D · 自动改码升级 N+1 代</text>
+      <text x="14" y="40" fill="#C7D3EA" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.4">新毛病修好且老考题不丢分，才准升级，改坏自动退回</text>
+    </g>
+
+  </g>
+  <path d="M 18.75,0.75 L 401.25,0.75 Q 419.25,0.75 419.25,18.75 L 419.25,349.25 L 419.25,349.25 L 0.75,349.25 L 0.75,349.25 L 0.75,18.75 Q 0.75,0.75 18.75,0.75 Z" fill="none" stroke="#283652" stroke-width="1.5"/>
+</svg>

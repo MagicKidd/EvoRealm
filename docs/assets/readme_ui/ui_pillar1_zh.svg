@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="338" viewBox="0 0 1040 338" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="348" viewBox="0 0 1040 348" fill="none">
   
   <defs>
     <pattern id="grid52" width="52" height="52" patternUnits="userSpaceOnUse">
       <path d="M 52 0 L 0 0 0 52" fill="none" stroke="#FFFFFF" stroke-opacity="0.038" stroke-width="1"/>
     </pattern>
-    <radialGradient id="topGlow" cx="50%" cy="0%" r="70%">
+    <radialGradient id="topGlow" cx="50%" cy="0%" r="72%">
       <stop offset="0%" stop-color="#6BFF4F" stop-opacity="0.13"/>
       <stop offset="100%" stop-color="#6BFF4F" stop-opacity="0"/>
     </radialGradient>
@@ -24,36 +24,40 @@
       <stop offset="0%" stop-color="#6BFF4F"/>
       <stop offset="100%" stop-color="#8EFF75"/>
     </linearGradient>
-    
+    <clipPath id="shellClip"><path d="M 20.75,0.75 L 1019.25,0.75 Q 1039.25,0.75 1039.25,20.75 L 1039.25,327.25 Q 1039.25,347.25 1019.25,347.25 L 20.75,347.25 Q 0.75,347.25 0.75,327.25 L 0.75,20.75 Q 0.75,0.75 20.75,0.75 Z"/></clipPath>
   </defs>
-  <rect x="1" y="1" width="1038" height="336" rx="20" fill="url(#cardBg)" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5"/>
-  <rect x="1" y="1" width="1038" height="336" rx="20" fill="url(#grid52)"/>
-  <rect x="1" y="1" width="1038" height="336" rx="20" fill="url(#topGlow)"/>
-  
-  <text x="32" y="32" fill="#6BFF4F" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.5" font-weight="800" letter-spacing="1.2">核心重点 01 · 靠 Agent 驱动，不靠人点复杂界面</text>
-  <text x="32" y="62" fill="#F5F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="20.5" font-weight="800">一、仿真剧本测试：不用点复杂界面，直接用自然语言跟 Agent 说想测什么</text>
-  <text x="32" y="86" fill="#B9C6E0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13.2">传统三维仿真软件要学满屏按钮、拖时间轴；EvoRealm 从设计上就是给启动项目的编程 Agent 用的，而不是让人点菜单的。</text>
+  <g clip-path="url(#shellClip)">
+    <rect x="0" y="0" width="1040" height="348" fill="url(#cardBg)"/>
+    <rect x="0" y="0" width="1040" height="348" fill="url(#grid52)"/>
+    <rect x="0" y="0" width="1040" height="348" fill="url(#topGlow)"/>
+    
+    <text x="32" y="32" fill="#6BFF4F" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.5" font-weight="800" letter-spacing="1.1">核心重点 01 · 靠 Agent 驱动，不靠人点复杂界面</text>
+    <text x="32" y="61" fill="#F5F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="20" font-weight="800">一、仿真剧本测试：不用点复杂界面，直接用自然语言跟 Agent 说想测什么</text>
+    <text x="32" y="85" fill="#B9C6E0" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13">传统三维仿真软件要学满屏按钮、拖时间轴；EvoRealm 从设计上就是给启动项目的编程 Agent 用的，而不是让人点菜单的。</text>
 
-  <rect x="32" y="108" width="474" height="210" rx="16" fill="#12182B" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.2"/>
-  <rect x="50" y="124" width="264" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.08"/>
-  <text x="64" y="140" fill="#DCE6F8" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8" font-weight="700">你在 Claude Code / Codex 里说一句大白话</text>
-  <text x="50" y="176" fill="#F4F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13.8" font-weight="600">“帮我跑个测试：往前走 5 分钟，走到一半安排一群人</text>
-  <text x="50" y="200" fill="#F4F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13.8" font-weight="600">突然挡住镜头，这时候问它眼前是什么；过两分钟再断网</text>
-  <text x="50" y="224" fill="#F4F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13.8" font-weight="600">8 秒、并在它说话中途打断追问，看咱们 Agent 会不会露怯。”</text>
-  <text x="50" y="294" fill="#95A4C4" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.5">不用拖时间轴，不用手写配置；甚至能一句话让 Agent 生成全新三维街区或室内场景。</text>
+    <rect x="32" y="106" width="474" height="222" rx="16" fill="#12182B" stroke="#2B3A56" stroke-width="1.2"/>
+    <rect x="50" y="122" width="268" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.08"/>
+    <text x="64" y="138" fill="#DCE6F8" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.6" font-weight="700">你在 Claude Code / Codex 里说一句大白话</text>
+    <text x="50" y="174" fill="#F4F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13.4" font-weight="600">“帮我跑个测试：往前走 5 分钟，走到一半安排一群人</text>
+    <text x="50" y="197" fill="#F4F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13.4" font-weight="600">突然挡住镜头，这时候问它眼前是什么；过两分钟再断网</text>
+    <text x="50" y="220" fill="#F4F8FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13.4" font-weight="600">8 秒、并在它说话中途打断追问，看咱们 Agent 会不会露怯。”</text>
+    <text x="50" y="278" fill="#95A4C4" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.4" font-weight="400">不用拖时间轴、不用手写配置；甚至能一句话让 Agent</text>
+    <text x="50" y="296" fill="#95A4C4" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.4" font-weight="400">直接生成全新的三维街区、商场或室内场景。</text>
 
-  <rect x="526" y="108" width="482" height="210" rx="16" fill="url(#greenCardBg)" stroke="#6BFF4F" stroke-opacity="0.35" stroke-width="1.4"/>
-  <rect x="544" y="124" width="256" height="24" rx="12" fill="#6BFF4F" fill-opacity="0.16"/>
-  <text x="558" y="140" fill="#8EFF75" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8" font-weight="800">启动项目的 Agent 自动帮你完成的事</text>
-  
-  <circle cx="552" cy="172" r="3.5" fill="#6BFF4F"/>
-  <text x="564" y="176" fill="#8EFF75" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13" font-weight="800">自动生成可重复三维剧本：</text>
-  <text x="564" y="195" fill="#CED9EE" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.2">把大白话编译成精准路线、人群遮挡、断网与定时提问。</text>
-  <circle cx="552" cy="220" r="3.5" fill="#6BFF4F"/>
-  <text x="564" y="224" fill="#8EFF75" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13" font-weight="800">同一现场一万次分毫不差重放：</text>
-  <text x="564" y="243" fill="#CED9EE" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.2">改代码前后同场公平对比，彻底告别出门暴走没法复现。</text>
-  <circle cx="552" cy="268" r="3.5" fill="#6BFF4F"/>
-  <text x="564" y="272" fill="#8EFF75" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13" font-weight="800">开箱自带 10 套剧本 + 2 座三维世界：</text>
-  <text x="564" y="291" fill="#CED9EE" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.2">拉下代码第一分钟就能直接跑通全流程测试。</text>
+    <rect x="526" y="106" width="482" height="222" rx="16" fill="url(#greenCardBg)" stroke="#6BFF4F" stroke-opacity="0.35" stroke-width="1.4"/>
+    <rect x="544" y="122" width="256" height="24" rx="12" fill="#6BFF4F" fill-opacity="0.16"/>
+    <text x="558" y="138" fill="#8EFF75" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.6" font-weight="800">启动项目的 Agent 自动帮你完成的事</text>
+    
+    <circle cx="552" cy="172" r="3.5" fill="#6BFF4F"/>
+    <text x="564" y="176" fill="#8EFF75" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13" font-weight="800">自动生成可重复三维剧本：</text>
+    <text x="564" y="195" fill="#CED9EE" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12">把大白话编译成精准路线、人群遮挡、断网与定时提问。</text>
+    <circle cx="552" cy="222" r="3.5" fill="#6BFF4F"/>
+    <text x="564" y="226" fill="#8EFF75" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13" font-weight="800">同一现场一万次分毫不差重放：</text>
+    <text x="564" y="245" fill="#CED9EE" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12">改代码前后同场公平对比，彻底告别出门暴走没法复现。</text>
+    <circle cx="552" cy="272" r="3.5" fill="#6BFF4F"/>
+    <text x="564" y="276" fill="#8EFF75" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13" font-weight="800">开箱自带 10 套剧本 + 2 座三维世界：</text>
+    <text x="564" y="295" fill="#CED9EE" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12">拉下代码第一分钟就能直接跑通全流程测试。</text>
 
+  </g>
+  <path d="M 20.75,0.75 L 1019.25,0.75 Q 1039.25,0.75 1039.25,20.75 L 1039.25,327.25 Q 1039.25,347.25 1019.25,347.25 L 20.75,347.25 Q 0.75,347.25 0.75,327.25 L 0.75,20.75 Q 0.75,0.75 20.75,0.75 Z" fill="none" stroke="#283652" stroke-width="1.5"/>
 </svg>

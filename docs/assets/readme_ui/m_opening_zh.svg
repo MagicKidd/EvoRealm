@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="450" viewBox="0 0 420 450" fill="none">
+  
+  <defs>
+    <pattern id="grid52" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M 52 0 L 0 0 0 52" fill="none" stroke="#FFFFFF" stroke-opacity="0.038" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="topGlow" cx="50%" cy="0%" r="72%">
+      <stop offset="0%" stop-color="#6BFF4F" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#6BFF4F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#101628"/>
+      <stop offset="100%" stop-color="#0B0F1C"/>
+    </linearGradient>
+    <linearGradient id="greenCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11221D"/>
+      <stop offset="100%" stop-color="#0C1322"/>
+    </linearGradient>
+    <linearGradient id="redCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#21131D"/>
+      <stop offset="100%" stop-color="#0D1220"/>
+    </linearGradient>
+    <linearGradient id="btnGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6BFF4F"/>
+      <stop offset="100%" stop-color="#8EFF75"/>
+    </linearGradient>
+    <clipPath id="shellClip"><path d="M 20.75,0.75 L 399.25,0.75 Q 419.25,0.75 419.25,20.75 L 419.25,429.25 Q 419.25,449.25 399.25,449.25 L 20.75,449.25 Q 0.75,449.25 0.75,429.25 L 0.75,20.75 Q 0.75,0.75 20.75,0.75 Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#shellClip)">
+    <rect x="0" y="0" width="420" height="450" fill="url(#cardBg)"/>
+    <rect x="0" y="0" width="420" height="450" fill="url(#grid52)"/>
+    <rect x="0" y="0" width="420" height="450" fill="url(#topGlow)"/>
+    
+    <circle cx="24" cy="24" r="4.5" fill="#6BFF4F"/>
+    <text x="36" y="29" fill="#8EFF75" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.5" font-weight="800">Agent 驱动的三维现实训练场</text>
+    <text x="18" y="56" fill="#EEF3FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13.2" font-weight="600">给所有物理世界智能体（机器人、手机实时视觉、</text>
+    <text x="18" y="76" fill="#EEF3FF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13.2" font-weight="600">现场作业助手、智能穿戴）准备的 3D 实战训练场。</text>
+    <rect x="18" y="96" width="384" height="78" rx="12" fill="#101D20" stroke="#6BFF4F" stroke-opacity="0.32"/>
+    <rect x="18" y="96" width="4" height="78" rx="2" fill="#6BFF4F"/>
+    <text x="30" y="118" fill="#DCE6F7" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.2" font-weight="500">靠 Agent 驱动而非点菜单：用 Claude Code 或</text>
+    <text x="30" y="137" fill="#DCE6F7" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.2" font-weight="500">Codex 打开本项目，直接用自然语言说想测什么，</text>
+    <text x="30" y="156" fill="#DCE6F7" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="12.2" font-weight="500">自动生成剧本、零剧透代入实测并递归改码升级。</text>
+    
+    <g transform="translate(18, 186)">
+      <rect x="0" y="0" width="384" height="74" rx="12" fill="#12192D" stroke="#2A3955" stroke-width="1.2"/>
+      <text x="14" y="23" fill="#7DFF63" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13.5" font-weight="800">一 · 仿真剧本测试</text>
+      <text x="14" y="44" fill="#D5E0F5" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8">不用学复杂界面，跟 Agent 说句大白话</text>
+      <text x="14" y="61" fill="#D5E0F5" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8">就能自动编排三维路线与突发干扰开测</text>
+    </g>
+    <g transform="translate(18, 270)">
+      <rect x="0" y="0" width="384" height="74" rx="12" fill="#12192D" stroke="#2A3955" stroke-width="1.2"/>
+      <text x="14" y="23" fill="#7DFF63" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13.5" font-weight="800">二 · 零剧透真人代入</text>
+      <text x="14" y="44" fill="#D5E0F5" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8">虚拟真人不许偷看剧本，只凭眼前画面</text>
+      <text x="14" y="61" fill="#D5E0F5" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8">和刚听到的话像活人一样临场反应</text>
+    </g>
+    <g transform="translate(18, 354)">
+      <rect x="0" y="0" width="384" height="74" rx="12" fill="#12192D" stroke="#2A3955" stroke-width="1.2"/>
+      <text x="14" y="23" fill="#7DFF63" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13.5" font-weight="800">三 · 递归自我进化</text>
+      <text x="14" y="44" fill="#D5E0F5" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8">剧本、AI 虚拟人或亲自操控角色找茬</text>
+      <text x="14" y="61" fill="#D5E0F5" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.8">盲评存为永久考题、自动改码一代更比一代强</text>
+    </g>
+
+  </g>
+  <path d="M 20.75,0.75 L 399.25,0.75 Q 419.25,0.75 419.25,20.75 L 419.25,429.25 Q 419.25,449.25 399.25,449.25 L 20.75,449.25 Q 0.75,449.25 0.75,429.25 L 0.75,20.75 Q 0.75,0.75 20.75,0.75 Z" fill="none" stroke="#283652" stroke-width="1.5"/>
+</svg>

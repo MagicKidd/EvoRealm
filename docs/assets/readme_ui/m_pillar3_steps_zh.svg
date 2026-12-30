@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="330" viewBox="0 0 420 330" fill="none">
+  
+  <defs>
+    <pattern id="grid52" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M 52 0 L 0 0 0 52" fill="none" stroke="#FFFFFF" stroke-opacity="0.038" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="topGlow" cx="50%" cy="0%" r="72%">
+      <stop offset="0%" stop-color="#6BFF4F" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#6BFF4F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#101628"/>
+      <stop offset="100%" stop-color="#0B0F1C"/>
+    </linearGradient>
+    <linearGradient id="greenCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11221D"/>
+      <stop offset="100%" stop-color="#0C1322"/>
+    </linearGradient>
+    <linearGradient id="redCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#21131D"/>
+      <stop offset="100%" stop-color="#0D1220"/>
+    </linearGradient>
+    <linearGradient id="btnGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6BFF4F"/>
+      <stop offset="100%" stop-color="#8EFF75"/>
+    </linearGradient>
+    <clipPath id="shellClip"><path d="M 0.75,0.75 L 419.25,0.75 L 419.25,0.75 L 419.25,311.25 Q 419.25,329.25 401.25,329.25 L 18.75,329.25 Q 0.75,329.25 0.75,311.25 L 0.75,0.75 L 0.75,0.75 Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#shellClip)">
+    <rect x="0" y="0" width="420" height="330" fill="url(#cardBg)"/>
+    <rect x="0" y="0" width="420" height="330" fill="url(#grid52)"/>
+    <rect x="0" y="0" width="420" height="330" fill="url(#topGlow)"/>
+    
+    <g transform="translate(16, 12)">
+      <rect x="0" y="0" width="388" height="68" rx="12" fill="#12182B" stroke="#293854"/>
+      <text x="14" y="24" fill="#8EFF75" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13" font-weight="800">1 · 盲评打分，绝不听内部借口</text>
+      <text x="14" y="45" fill="#C6D2E9" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.3">评测前彻底抹掉内部日志，裁判只看真实画面</text>
+      <text x="14" y="60" fill="#C6D2E9" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.3">与听到的声音，彻底杜绝大模型“自我表扬”。</text>
+    </g>
+    <g transform="translate(16, 90)">
+      <rect x="0" y="0" width="388" height="68" rx="12" fill="#12182B" stroke="#293854"/>
+      <text x="14" y="24" fill="#8EFF75" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13" font-weight="800">2 · 一眼分清该修哪里</text>
+      <text x="14" y="45" fill="#C6D2E9" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.3">直接帮编程 Agent 分清是回答策略笨、视线被</text>
+      <text x="14" y="60" fill="#C6D2E9" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.3">人群挡住还硬编，还是断网恢复太慢。</text>
+    </g>
+    <g transform="translate(16, 168)">
+      <rect x="0" y="0" width="388" height="68" rx="12" fill="#12182B" stroke="#293854"/>
+      <text x="14" y="24" fill="#8EFF75" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13" font-weight="800">3 · 考题库越攒越厚，不忘老教训</text>
+      <text x="14" y="45" fill="#C6D2E9" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.3">无论是 AI 虚拟人还是你亲自操控角色抓出的问题，</text>
+      <text x="14" y="60" fill="#C6D2E9" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.3">都会自动锁进永久考题库，世代留存防复发。</text>
+    </g>
+    <g transform="translate(16, 246)">
+      <rect x="0" y="0" width="388" height="68" rx="12" fill="#12182B" stroke="#293854"/>
+      <text x="14" y="24" fill="#8EFF75" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13" font-weight="800">4 · 新老考题同场对比，真变强才升级</text>
+      <text x="14" y="45" fill="#C6D2E9" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.3">Claude Code 或 Codex 改码后与上一代同场过招：</text>
+      <text x="14" y="60" fill="#C6D2E9" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="11.3">修好新毛病且老考题一分不丢才准晋升。</text>
+    </g>
+  </g>
+  <path d="M 0.75,0.75 L 419.25,0.75 L 419.25,0.75 L 419.25,311.25 Q 419.25,329.25 401.25,329.25 L 18.75,329.25 Q 0.75,329.25 0.75,311.25 L 0.75,0.75 L 0.75,0.75 Z" fill="none" stroke="#283652" stroke-width="1.5"/>
+</svg>
