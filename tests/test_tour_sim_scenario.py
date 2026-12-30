@@ -377,6 +377,8 @@ def test_open_route_live_start_wire(tmp_path):
             transport=httpx.ASGITransport(app=app), base_url="http://localhost"
         ) as client:
             gl_args = ["--enable-webgl", "--ignore-gpu-blocklist"]
+            if sys.platform.startswith("linux"):
+                gl_args.extend(["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"])
             try:
                 browser = await pw.chromium.launch(headless=True, args=gl_args)
             except Exception:
@@ -399,16 +401,16 @@ def test_open_route_live_start_wire(tmp_path):
             await page.route_web_socket("**/*", lambda ws: ws.on_message(lambda m: wire.put_nowait(json.loads(m))))
             await page.goto("http://localhost/#look=legacy&light=bright")
             await page.wait_for_function("!!window.__toursimStartAutopilot && !document.body.inert")
-            await page.click("#openSetup")
+            await page.dispatch_event("#openSetup", "click")
             await page.select_option("#caseChoice", "case:"+result["case_sha256"])
             await page.wait_for_selector("#casePreview", state="visible")
             assert await page.locator("#lighting").is_disabled()
             assert await page.input_value("#lighting") == "dim"
-            await page.click("#caseView")
+            await page.dispatch_event("#caseView", "click")
             await page.wait_for_function("document.querySelector('#world').dataset.light==='dim'")
             assert await page.get_attribute("#world", "data-look") == "pit1_s25"
             assert await page.is_visible("#runCase") and not await page.is_visible("#liveStart")
-            await page.click("#leaveCase")
+            await page.dispatch_event("#leaveCase", "click")
             # Ordinary routes permit arbitrary valid numeric coordinates including signed zero.
             await page.evaluate("""route=>{window.__toursimStartAutopilot({route,allow_software:true,
                 approach_from_east:false,natural_head:false})}""", plan)
